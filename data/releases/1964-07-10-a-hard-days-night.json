@@ -1,0 +1,1355 @@
+{
+  "id": "a-hard-days-night",
+  "title": "A Hard Day's Night",
+  "type": "album",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1964-07-10",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "jpgr",
+        "locator": "PMC 1230 / PCS 3058",
+        "url": "https://jpgr.co.uk/pcs3058.html",
+        "accessed": "2026-08-09"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "A Hard Day's Night (album)",
+        "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "PMC 1230",
+  "catalogueNumbers": {
+    "mono": "PMC 1230",
+    "stereo": "PCS 3058"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/albums/1964-07-a-hard-days-night.jpeg",
+    "credit": "Robert Freeman",
+    "date": null,
+    "description": "Five-by-four grid of photobooth-style portraits of the four.",
+    "sourceUrl": null,
+    "rights": "cover art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "The only Beatles album written entirely by Lennon and McCartney, with no covers and no Harrison or Starkey composition. Four of its thirteen tracks had already been issued on the two 1964 singles; the A Hard Day's Night single came out the same day as the album.",
+  "tracks": [
+    {
+      "ref": "a-hard-days-night",
+      "position": 1,
+      "side": "A",
+      "duration": 154
+    },
+    {
+      "id": "i-should-have-known-better",
+      "position": 2,
+      "side": "A",
+      "title": "I Should Have Known Better",
+      "duration": 163,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'composed by John Lennon', credited to the partnership.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I Should Have Known Better",
+                "url": "https://en.wikipedia.org/wiki/I_Should_Have_Known_Better",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "One of several songs written to order for the film."
+      },
+      "recording": [
+        {
+          "date": "1964-02-25",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1230 / PCS 3058",
+              "url": "https://jpgr.co.uk/pcs3058.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1964-02-26",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1230 / PCS 3058",
+              "url": "https://jpgr.co.uk/pcs3058.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar",
+            "harmonica"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "twelve-string-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "if-i-fell",
+      "position": 3,
+      "side": "A",
+      "title": "If I Fell",
+      "duration": 139,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written primarily by John Lennon'.",
+            "confidence": "disputed",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "If I Fell",
+                "url": "https://en.wikipedia.org/wiki/If_I_Fell",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "McCartney: 'We wrote If I Fell together.'",
+            "confidence": "disputed",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "If I Fell",
+                "url": "https://en.wikipedia.org/wiki/If_I_Fell",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "The two accounts disagree on whether it was led or shared."
+      },
+      "recording": [
+        {
+          "date": "1964-02-27",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1230 / PCS 3058",
+              "url": "https://jpgr.co.uk/pcs3058.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "twelve-string-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "im-happy-just-to-dance-with-you",
+      "position": 4,
+      "side": "A",
+      "title": "I'm Happy Just to Dance with You",
+      "duration": 116,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": null,
+            "basis": "Sourced only as 'written by John Lennon and Paul McCartney'; no primary named.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I'm Happy Just to Dance with You",
+                "url": "https://en.wikipedia.org/wiki/I%27m_Happy_Just_to_Dance_with_You",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "Sourced only as 'written by John Lennon and Paul McCartney'; no primary named.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I'm Happy Just to Dance with You",
+                "url": "https://en.wikipedia.org/wiki/I%27m_Happy_Just_to_Dance_with_You",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Written for Harrison to sing."
+      },
+      "recording": [
+        {
+          "date": "1964-03-01",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1230 / PCS 3058",
+              "url": "https://jpgr.co.uk/pcs3058.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "harmony-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "bongos"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "and-i-love-her",
+      "position": 5,
+      "side": "A",
+      "title": "And I Love Her",
+      "duration": 150,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written primarily by Paul McCartney'. McCartney: 'the middle eight is mine... I wrote this on my own.'",
+            "confidence": "disputed",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "And I Love Her",
+                "url": "https://en.wikipedia.org/wiki/And_I_Love_Her",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": null,
+            "basis": "Lennon told Playboy his major contribution was the middle eight, which McCartney denies.",
+            "confidence": "disputed",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "And I Love Her",
+                "url": "https://en.wikipedia.org/wiki/And_I_Love_Her",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "A direct contradiction over one section: Lennon claims the middle eight outright, McCartney allows only that he \"probably helped\"."
+      },
+      "recording": [
+        {
+          "date": "1964-02-25",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1230 / PCS 3058",
+              "url": "https://jpgr.co.uk/pcs3058.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1964-02-26",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1230 / PCS 3058",
+              "url": "https://jpgr.co.uk/pcs3058.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1964-02-27",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "remake",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1230 / PCS 3058",
+              "url": "https://jpgr.co.uk/pcs3058.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "bongos",
+            "claves"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "tell-me-why",
+      "position": 6,
+      "side": "A",
+      "title": "Tell Me Why",
+      "duration": 129,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'it was written by John Lennon'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Tell Me Why (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/Tell_Me_Why_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Written in either Paris or New York; the sources do not agree which."
+      },
+      "recording": [
+        {
+          "date": "1964-02-27",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-8",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Eight takes.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1230 / PCS 3058",
+              "url": "https://jpgr.co.uk/pcs3058.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "twelve-string-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "piano"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "ref": "cant-buy-me-love",
+      "position": 7,
+      "side": "A",
+      "duration": 132
+    },
+    {
+      "id": "any-time-at-all",
+      "position": 1,
+      "side": "B",
+      "title": "Any Time at All",
+      "duration": 131,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'mainly composed by John Lennon'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Any Time at All",
+                "url": "https://en.wikipedia.org/wiki/Any_Time_at_All",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "Wrote the instrumental middle eight.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Any Time at All",
+                "url": "https://en.wikipedia.org/wiki/Any_Time_at_All",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Still unfinished when it was brought into the studio on 2 June 1964."
+      },
+      "recording": [
+        {
+          "date": "1964-06-02",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1230 / PCS 3058",
+              "url": "https://jpgr.co.uk/pcs3058.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar",
+            "piano"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ill-cry-instead",
+      "position": 2,
+      "side": "B",
+      "title": "I'll Cry Instead",
+      "duration": 104,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written entirely by Lennon', by both men's accounts.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I'll Cry Instead",
+                "url": "https://en.wikipedia.org/wiki/I%27ll_Cry_Instead",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1964-05",
+          "end": "1964-05",
+          "precision": "month",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "John C. Winn places the writing in May 1964, on holiday in Tahiti with Harrison. Rejected for the film by Richard Lester.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I'll Cry Instead",
+              "url": "https://en.wikipedia.org/wiki/I%27ll_Cry_Instead",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1964-06-01",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1230 / PCS 3058",
+              "url": "https://jpgr.co.uk/pcs3058.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "ref": "things-we-said-today",
+      "position": 3,
+      "side": "B",
+      "duration": 155
+    },
+    {
+      "id": "when-i-get-home",
+      "position": 4,
+      "side": "B",
+      "title": "When I Get Home",
+      "duration": 137,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by John Lennon', credited to Lennon-McCartney.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "When I Get Home",
+                "url": "https://en.wikipedia.org/wiki/When_I_Get_Home",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1964-06-02",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1230 / PCS 3058",
+              "url": "https://jpgr.co.uk/pcs3058.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar",
+            "piano"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "harmony-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "ref": "you-cant-do-that",
+      "position": 5,
+      "side": "B",
+      "duration": 155
+    },
+    {
+      "id": "ill-be-back",
+      "position": 6,
+      "side": "B",
+      "title": "I'll Be Back",
+      "duration": 144,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'a song written by John Lennon'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I'll Be Back (song)",
+                "url": "https://en.wikipedia.org/wiki/I%27ll_Be_Back_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "'some collaboration from Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I'll Be Back (song)",
+                "url": "https://en.wikipedia.org/wiki/I%27ll_Be_Back_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1964-06-01",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1230 / PCS 3058",
+              "url": "https://jpgr.co.uk/pcs3058.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (album)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The album ends on an unresolved chord, unusually for the period."
+    }
+  ]
+}
