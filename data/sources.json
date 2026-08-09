@@ -1,0 +1,41 @@
+{
+  "lewisohn-sessions": {
+    "type": "book",
+    "author": "Mark Lewisohn",
+    "title": "The Complete Beatles Recording Sessions: The Official Story of the Abbey Road Years 1962-1970",
+    "publisher": "Hamlyn",
+    "year": 1988,
+    "isbn": "978-0-600-55798-2",
+    "note": "Primary source for session dates, takes, studio and personnel. Written from EMI's own paperwork and tape boxes. Cite with a page number; locators must come from the book itself, not from secondary retellings."
+  },
+  "macdonald-revolution": {
+    "type": "book",
+    "author": "Ian MacDonald",
+    "title": "Revolution in the Head: The Beatles' Records and the Sixties",
+    "publisher": "Fourth Estate",
+    "year": 1994,
+    "isbn": "978-1-85702-099-1",
+    "note": "Song-by-song analysis with per-song personnel. Opinionated on authorship; treat attribution claims as 'reported' unless corroborated. Page numbers differ between the 1994, 1997 and 2005 editions - record which edition a locator refers to."
+  },
+  "miles-many-years": {
+    "type": "book",
+    "author": "Barry Miles",
+    "title": "Paul McCartney: Many Years From Now",
+    "publisher": "Secker & Warburg",
+    "year": 1997,
+    "isbn": "978-0-436-28022-1",
+    "note": "McCartney's account, from extensive interviews. The counterweight to Lennon's 1980 Playboy interview on disputed splits; cite both where they conflict."
+  },
+  "beatles-bible": {
+    "type": "website",
+    "title": "The Beatles Bible",
+    "url": "https://www.beatlesbible.com/",
+    "note": "Secondary, but thorough and itself sourced. Always record the specific page URL and an accessed date."
+  },
+  "wikipedia": {
+    "type": "website",
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/",
+    "note": "Tertiary. Acceptable for uncontroversial facts such as catalogue numbers and release dates; not sufficient on its own for authorship splits or personnel."
+  }
+}

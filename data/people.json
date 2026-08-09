@@ -1,0 +1,48 @@
+{
+  "john-lennon": {
+    "name": "John Lennon",
+    "fullName": "John Winston Lennon",
+    "beatle": true,
+    "pronouns": "he/him",
+    "born": "1940-10-09",
+    "died": "1980-12-08"
+  },
+  "paul-mccartney": {
+    "name": "Paul McCartney",
+    "fullName": "James Paul McCartney",
+    "beatle": true,
+    "pronouns": "he/him",
+    "born": "1942-06-18"
+  },
+  "george-harrison": {
+    "name": "George Harrison",
+    "beatle": true,
+    "pronouns": "he/him",
+    "born": "1943-02-25",
+    "died": "2001-11-29"
+  },
+  "ringo-starr": {
+    "name": "Ringo Starr",
+    "fullName": "Richard Starkey",
+    "beatle": true,
+    "pronouns": "he/him",
+    "born": "1940-07-07",
+    "note": "Songwriting credits appear as 'Richard Starkey'; the writing category is 'starkey'."
+  },
+  "george-martin": {
+    "name": "George Martin",
+    "beatle": false,
+    "pronouns": "he/him",
+    "born": "1926-01-03",
+    "died": "2016-03-08",
+    "note": "Producer of every Beatles release in scope except Let It Be, which Phil Spector reproduced."
+  },
+  "norman-smith": {
+    "name": "Norman Smith",
+    "beatle": false,
+    "pronouns": "he/him",
+    "born": "1923-02-22",
+    "died": "2008-03-03",
+    "note": "Balance engineer, 1962 to Rubber Soul."
+  }
+}

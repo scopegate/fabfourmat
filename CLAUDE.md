@@ -221,7 +221,7 @@ Two tiers, to avoid retyping a book's details 200 times:
        "author": "Mark Lewisohn",
        "title": "The Complete Beatles Recording Sessions",
        "year": 1988,
-       "isbn": "978-0600553847"
+       "isbn": "978-0-600-55798-2"
      },
      "beatles-bible": {
        "type": "website",
