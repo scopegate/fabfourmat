@@ -338,5 +338,13 @@
   "timbales": {
     "name": "Timbales",
     "family": "percussion"
+  },
+  "african-drum": {
+    "name": "African drum",
+    "family": "percussion"
+  },
+  "packing-case": {
+    "name": "Packing case",
+    "family": "percussion"
   }
 }

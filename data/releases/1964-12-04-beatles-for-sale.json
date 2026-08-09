@@ -1,0 +1,1993 @@
+{
+  "id": "beatles-for-sale",
+  "title": "Beatles for Sale",
+  "type": "album",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1964-12-04",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "jpgr",
+        "locator": "PMC 1240 / PCS 3062",
+        "url": "https://jpgr.co.uk/pcs3062.html",
+        "accessed": "2026-08-09"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Beatles for Sale",
+        "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "PMC 1240",
+  "catalogueNumbers": {
+    "mono": "PMC 1240",
+    "stereo": "PCS 3062"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/albums/1964-12-beatles-for-sale.jpeg",
+    "credit": "Robert Freeman",
+    "date": null,
+    "description": "Autumnal outdoor portrait of the four looking exhausted, in Hyde Park.",
+    "sourceUrl": null,
+    "rights": "cover art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "Made in gaps between tours across four months, and the covers come back after an album without any: six of the fourteen. I'll Follow the Sun is the oldest song here by a distance, written when McCartney was about sixteen.",
+  "tracks": [
+    {
+      "id": "no-reply",
+      "position": 1,
+      "side": "A",
+      "title": "No Reply",
+      "duration": 135,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written mainly by John Lennon'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "No Reply (song)",
+                "url": "https://en.wikipedia.org/wiki/No_Reply_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "Gave 'some assistance' finishing it in London.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "No Reply (song)",
+                "url": "https://en.wikipedia.org/wiki/No_Reply_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1964-05",
+          "end": null,
+          "precision": "month",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Begun in Tahiti in May 1964 and finished in London.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "No Reply (song)",
+              "url": "https://en.wikipedia.org/wiki/No_Reply_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1964-09-30",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1240 / PCS 3062",
+              "url": "https://jpgr.co.uk/pcs3062.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "im-a-loser",
+      "position": 2,
+      "side": "A",
+      "title": "I'm a Loser",
+      "duration": 150,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by John Lennon'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I'm a Loser",
+                "url": "https://en.wikipedia.org/wiki/I%27m_a_Loser",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Lennon’s first song under the influence of Dylan, by his own account."
+      },
+      "recording": [
+        {
+          "date": "1964-08-14",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1240 / PCS 3062",
+              "url": "https://jpgr.co.uk/pcs3062.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar",
+            "harmonica"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "babys-in-black",
+      "position": 3,
+      "side": "A",
+      "title": "Baby's in Black",
+      "duration": 124,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": null,
+            "basis": "'co-written by John Lennon and Paul McCartney'; no primary named.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Baby's in Black",
+                "url": "https://en.wikipedia.org/wiki/Baby%27s_in_Black",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "'co-written by John Lennon and Paul McCartney'; no primary named.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Baby's in Black",
+                "url": "https://en.wikipedia.org/wiki/Baby%27s_in_Black",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1964-08-11",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1240 / PCS 3062",
+              "url": "https://jpgr.co.uk/pcs3062.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "rock-and-roll-music",
+      "position": 4,
+      "side": "A",
+      "title": "Rock and Roll Music",
+      "duration": 151,
+      "writing": {
+        "category": "cover",
+        "credit": "Chuck Berry",
+        "shares": [
+          {
+            "person": "chuck-berry",
+            "primary": true,
+            "percent": 100,
+            "basis": "Sole writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Beatles for Sale",
+                "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Deliberately not recorded: composition dates for songs written outside the group are out of scope. Berry released the original in 1957.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1964-10-18",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1240 / PCS 3062",
+              "url": "https://jpgr.co.uk/pcs3062.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "piano"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ill-follow-the-sun",
+      "position": 5,
+      "side": "A",
+      "title": "I'll Follow the Sun",
+      "duration": 109,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written and sung by Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I'll Follow the Sun",
+                "url": "https://en.wikipedia.org/wiki/I%27ll_Follow_the_Sun",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1958",
+          "end": null,
+          "precision": "year",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "McCartney: 'I wrote that in my front parlour in Forthlin Road. I was about 16' - which puts it around 1958, six years before it was recorded.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I'll Follow the Sun",
+              "url": "https://en.wikipedia.org/wiki/I%27ll_Follow_the_Sun",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1964-10-18",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1240 / PCS 3062",
+              "url": "https://jpgr.co.uk/pcs3062.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "harmony-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "packing-case"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Starr plays a packing case rather than a drum kit."
+    },
+    {
+      "id": "mr-moonlight",
+      "position": 6,
+      "side": "A",
+      "title": "Mr. Moonlight",
+      "duration": 158,
+      "writing": {
+        "category": "cover",
+        "credit": "Roy Lee Johnson",
+        "shares": [
+          {
+            "person": "roy-lee-johnson",
+            "primary": true,
+            "percent": 100,
+            "basis": "Sole writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Beatles for Sale",
+                "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Deliberately not recorded: composition dates for songs written outside the group are out of scope. Recorded by Dr. Feelgood and the Interns in 1962.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1964-08-14",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1240 / PCS 3062",
+              "url": "https://jpgr.co.uk/pcs3062.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1964-10-18",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "remake",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1240 / PCS 3062",
+              "url": "https://jpgr.co.uk/pcs3062.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "hammond-organ"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "african-drum"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "kansas-city-hey-hey-hey-hey",
+      "position": 7,
+      "side": "A",
+      "title": "Kansas City / Hey-Hey-Hey-Hey!",
+      "duration": 158,
+      "writing": {
+        "category": "cover",
+        "credit": "Jerry Leiber, Mike Stoller, Richard Penniman",
+        "shares": [
+          {
+            "person": "jerry-leiber",
+            "primary": false,
+            "percent": null,
+            "basis": "Co-writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Beatles for Sale",
+                "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "mike-stoller",
+            "primary": false,
+            "percent": null,
+            "basis": "Co-writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Beatles for Sale",
+                "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "richard-penniman",
+            "primary": false,
+            "percent": null,
+            "basis": "Co-writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Beatles for Sale",
+                "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Deliberately not recorded: composition dates for songs written outside the group are out of scope. A medley of the Leiber and Stoller song with Little Richard’s own Hey-Hey-Hey-Hey!",
+          "cite": []
+        },
+        "notes": "No sourced apportionment between the writers, so no percentages are recorded."
+      },
+      "recording": [
+        {
+          "date": "1964-10-18",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1240 / PCS 3062",
+              "url": "https://jpgr.co.uk/pcs3062.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "backing-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "eight-days-a-week",
+      "position": 1,
+      "side": "B",
+      "title": "Eight Days a Week",
+      "duration": 163,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by Paul McCartney and John Lennon based on McCartney's original idea'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Eight Days a Week",
+                "url": "https://en.wikipedia.org/wiki/Eight_Days_a_Week",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": null,
+            "basis": "Worked it up with McCartney from that idea.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Eight Days a Week",
+                "url": "https://en.wikipedia.org/wiki/Eight_Days_a_Week",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "The title came from a chauffeur driving McCartney to Weybridge who said he was 'working eight days a week'."
+      },
+      "recording": [
+        {
+          "date": "1964-10-06",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1240 / PCS 3062",
+              "url": "https://jpgr.co.uk/pcs3062.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1964-10-18",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1240 / PCS 3062",
+              "url": "https://jpgr.co.uk/pcs3062.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The first pop record to open with a fade-in."
+    },
+    {
+      "id": "words-of-love",
+      "position": 2,
+      "side": "B",
+      "title": "Words of Love",
+      "duration": 124,
+      "writing": {
+        "category": "cover",
+        "credit": "Buddy Holly",
+        "shares": [
+          {
+            "person": "buddy-holly",
+            "primary": true,
+            "percent": 100,
+            "basis": "Sole writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Beatles for Sale",
+                "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Deliberately not recorded: composition dates for songs written outside the group are out of scope. Holly released the original in 1957.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1964-10-18",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1240 / PCS 3062",
+              "url": "https://jpgr.co.uk/pcs3062.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "packing-case"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The only Buddy Holly song the group released, despite his being the model for the whole enterprise."
+    },
+    {
+      "id": "honey-dont",
+      "position": 3,
+      "side": "B",
+      "title": "Honey Don't",
+      "duration": 177,
+      "writing": {
+        "category": "cover",
+        "credit": "Carl Perkins",
+        "shares": [
+          {
+            "person": "carl-perkins",
+            "primary": true,
+            "percent": 100,
+            "basis": "Sole writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Beatles for Sale",
+                "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Deliberately not recorded: composition dates for songs written outside the group are out of scope. Perkins released it in 1956 as the B-side of Blue Suede Shoes.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1964-10-26",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1240 / PCS 3062",
+              "url": "https://jpgr.co.uk/pcs3062.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "lead-vocal",
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "rhythm-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "every-little-thing",
+      "position": 4,
+      "side": "B",
+      "title": "Every Little Thing",
+      "duration": 124,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Every Little Thing (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/Every_Little_Thing_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Accounts differ on where it was written: McCartney’s biography says Jane Asher’s house in London, others say Atlantic City on the August 1964 tour. One writer reconciles them as begun in London and finished with Lennon in Atlantic City."
+      },
+      "recording": [
+        {
+          "date": "1964-09-29",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1240 / PCS 3062",
+              "url": "https://jpgr.co.uk/pcs3062.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1964-09-30",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "remake",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1240 / PCS 3062",
+              "url": "https://jpgr.co.uk/pcs3062.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "timpani"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "i-dont-want-to-spoil-the-party",
+      "position": 5,
+      "side": "B",
+      "title": "I Don't Want to Spoil the Party",
+      "duration": 153,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by John Lennon'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I Don't Want to Spoil the Party",
+                "url": "https://en.wikipedia.org/wiki/I_Don%27t_Want_to_Spoil_the_Party",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1964-09-29",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1240 / PCS 3062",
+              "url": "https://jpgr.co.uk/pcs3062.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "tambourine"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "what-youre-doing",
+      "position": 6,
+      "side": "B",
+      "title": "What You're Doing",
+      "duration": 150,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by Paul McCartney', credited to the partnership.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "What You're Doing",
+                "url": "https://en.wikipedia.org/wiki/What_You%27re_Doing",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1964-08-30",
+          "end": null,
+          "precision": "day",
+          "circa": false,
+          "confidence": "reported",
+          "notes": "Written in Atlantic City on 30 August 1964, just after the end of the world tour.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "What You're Doing",
+              "url": "https://en.wikipedia.org/wiki/What_You%27re_Doing",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1964-09-29",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1240 / PCS 3062",
+              "url": "https://jpgr.co.uk/pcs3062.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1964-09-30",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1240 / PCS 3062",
+              "url": "https://jpgr.co.uk/pcs3062.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1964-10-26",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "remake",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1240 / PCS 3062",
+              "url": "https://jpgr.co.uk/pcs3062.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "harmony-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "twelve-string-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "everybodys-trying-to-be-my-baby",
+      "position": 7,
+      "side": "B",
+      "title": "Everybody's Trying to Be My Baby",
+      "duration": 146,
+      "writing": {
+        "category": "cover",
+        "credit": "Carl Perkins",
+        "shares": [
+          {
+            "person": "carl-perkins",
+            "primary": true,
+            "percent": 100,
+            "basis": "Sole writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Beatles for Sale",
+                "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Deliberately not recorded: composition dates for songs written outside the group are out of scope. Perkins recorded it for Sun in 1957, adapting a 1930s Rex Griffin song.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1964-10-18",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1240 / PCS 3062",
+              "url": "https://jpgr.co.uk/pcs3062.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "rhythm-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Beatles for Sale",
+              "url": "https://en.wikipedia.org/wiki/Beatles_for_Sale",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    }
+  ]
+}

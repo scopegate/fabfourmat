@@ -536,5 +536,36 @@
     "beatle": false,
     "type": "ensemble",
     "note": "Strings and brass arranged by George Martin. Individual players not named in the source consulted."
+  },
+  "roy-lee-johnson": {
+    "name": "Roy Lee Johnson",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "jerry-leiber": {
+    "name": "Jerry Leiber",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "mike-stoller": {
+    "name": "Mike Stoller",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "richard-penniman": {
+    "name": "Richard Penniman",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Performed as Little Richard."
+  },
+  "buddy-holly": {
+    "name": "Buddy Holly",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "carl-perkins": {
+    "name": "Carl Perkins",
+    "beatle": false,
+    "pronouns": "he/him"
   }
 }
