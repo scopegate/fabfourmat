@@ -199,6 +199,43 @@
 
   .swatch { width: 10px; height: 10px; border-radius: 50%; flex: 0 0 auto; }
 
+  .controls { display: flex; align-items: center; gap: 0.75rem; }
+
+  .controls button {
+    font: 500 0.6875rem/1 var(--mono);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-2);
+    background: transparent;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 0.4rem 0.6rem;
+    cursor: pointer;
+  }
+
+  .controls button[aria-pressed="true"] {
+    border-color: var(--flag);
+    color: var(--flag);
+  }
+
+  .zoom {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    font: 500 0.6875rem/1 var(--mono);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .zoom input { width: 6rem; accent-color: var(--accent); }
+
+  /* "show gaps" inverts the emphasis: songs whose writing date was never established come
+     forward, everything settled recedes. Covers are excluded - their composition dates are
+     out of scope, so they are not gaps. */
+  #fig1[data-gaps="true"] .lane:not([data-gap="true"]) { opacity: 0.12; }
+  #fig1[data-gaps="true"] .lane[data-gap="true"] .stub { stroke: var(--flag) !important; }
+
   .stage { display: flex; align-items: stretch; }
   .chart-col { flex: 1 1 auto; min-width: 0; }
   .scroller { overflow-x: auto; position: relative; }
@@ -260,6 +297,12 @@
 
   .sleeve-btn[aria-pressed="true"] .sleeve-name { color: var(--ink); font-weight: 600; }
 
+  .sleeve-date {
+    font: 500 0.6875rem/1 var(--mono);
+    color: var(--muted);
+    margin-top: -0.35rem;
+  }
+
   /* track detail panel */
   .panel {
     flex: 0 0 264px;
@@ -314,8 +357,10 @@
   .lane * { transition: opacity 200ms ease; }
   .lane[data-dim="true"] { opacity: 0.16; }
   .hit { fill: transparent; cursor: pointer; }
-  /* SVG ignores `outline` inconsistently, so focus is drawn as a stroke on the hit rect. */
-  .hit:focus-visible { outline: none; stroke: var(--accent); stroke-width: 2; }
+  /* The UA draws a 5px amber `outline: auto` on focused SVG shapes, which reads as an error
+     state and swamps a 2.5px mark. Suppress it on :focus (not :focus-visible, which does not
+     match here) and draw our own as a stroke, which SVG honours reliably. */
+  .hit:focus { outline: none; stroke: var(--accent); stroke-width: 2; }
 
   @media (prefers-reduced-motion: reduce) {
     .lane, .sleeve-art { transition: none; }
@@ -407,8 +452,17 @@
       ring is where that release lands on the axis.
     </p>
     <p>
-      Where a song appears on more than one release with the same recording, the ring sits on the
-      <strong>first</strong> of them, and every appearance is listed in the panel.
+      Where the <strong>same master</strong> comes out again later — a single's A-side turning up
+      on an album, or the reverse — a <strong>dotted tail</strong> runs on from the first ring to a
+      second ring at the reissue date. Dotted because nothing happened to the recording in between:
+      it is the same tape, issued twice, and a solid line would claim work that never took place.
+      Three of the fourteen entered songs do this, all of them singles picked up by
+      <em>Please Please Me</em>.
+    </p>
+    <p>
+      That gives dottedness exactly two meanings, and they can never be confused because they sit
+      on opposite sides of the mark: <strong>dots to the left of the first session</strong> are an
+      unknown writing date, <strong>dots to the right of the first ring</strong> are a reissue.
     </p>
 
     <h3>A row is a master, not a song</h3>
@@ -470,6 +524,14 @@
       <span>Release date</span>
     </div>
     <div class="key-row">
+      <svg width="56" height="16" aria-hidden="true">
+        <circle cx="8" cy="8" r="5" fill="var(--surface)" stroke="var(--w-paul)" stroke-width="2.5"></circle>
+        <line x1="14" y1="8" x2="40" y2="8" stroke="var(--w-paul)" stroke-width="2" stroke-dasharray="2 4" stroke-linecap="round"></line>
+        <circle cx="46" cy="8" r="5" fill="var(--surface)" stroke="var(--w-paul)" stroke-width="2.5"></circle>
+      </svg>
+      <span>Reissued — same master, out again</span>
+    </div>
+    <div class="key-row">
       <svg width="40" height="16" aria-hidden="true"><line x1="2" y1="8" x2="34" y2="8" stroke="var(--w-cover)" stroke-width="2.5"></line></svg>
       <span>Cover — written outside the group</span>
     </div>
@@ -499,6 +561,13 @@
   <figure>
     <div class="fig-head">
       <span class="fig-title">Fig. 1 — real data · click a sleeve, hover a track, click a track</span>
+      <div class="controls">
+        <button type="button" id="gaps-toggle" aria-pressed="false">show gaps</button>
+        <label class="zoom">
+          <span>zoom</span>
+          <input type="range" id="zoom" min="1" max="4" step="0.25" value="1" aria-label="Horizontal zoom">
+        </label>
+      </div>
       <div class="legend">
         <span><i class="swatch" style="background:var(--w-john)"></i>John</span>
         <span><i class="swatch" style="background:var(--w-paul)"></i>Paul</span>
@@ -575,6 +644,12 @@
       The hit area is the width of <strong>that track</strong>, padded a few pixels each side —
       not the width of its row. Rows are shared, so a full-width target would hand every pointer to
       whichever track happened to be in that lane, which is what the first pass did.
+    </p>
+    <p>
+      It also stops at the composition dot, or at the first session where there isn't one, and
+      deliberately excludes the dotted lead-in. On a cover that stub is most of the mark's
+      apparent width, so including it made the target reach a long way left of anything you could
+      see — the lead-in is a statement about what we don't know, not something to aim at.
     </p>
   </section>
 
@@ -762,7 +837,7 @@
       <div class="decision">
         <span class="num">D5</span>
         <div class="col">
-          <h2>Should the view have a “show gaps” mode?</h2>
+          <h2>Should the view have a “show gaps” mode? <em>Settled — yes, built</em></h2>
           <p>
             The dataset has two audiences and they want opposite things from the same marks.
             A <strong>reader</strong> wants missing data to stay out of the way: the dotted stub
@@ -780,11 +855,22 @@
             that distinction explicitly.
           </p>
           <p>
-            <span class="rec">rec</span> <strong>Yes, as a toggle, default off.</strong> It inverts
-            the emphasis rather than adding a view: unresearched writing dates light up, everything
-            established recedes. On today’s data that is most of the screen, which is exactly the
-            point — it would tell you at a glance that writing dates are the gating work, and give
-            you somewhere to click. Cheap, because the marks already carry confidence.
+            It is now the <strong>show gaps</strong> button on Fig. 1, default off. It inverts the
+            emphasis rather than adding a view: unresearched writing dates light up in the flag
+            colour, everything settled recedes to 12%. Three rows survive on today’s data — both
+            <em>Love Me Do</em> masters and <em>There’s a Place</em>.
+          </p>
+          <p>
+            Covers are deliberately <strong>not</strong> gaps. Their composition dates are out of
+            scope, so they stay dimmed with everything else rather than padding the queue with work
+            nobody intends to do. That distinction is the reason the data records “not researched”
+            separately from “not found”.
+          </p>
+          <p>
+            The <strong>zoom</strong> slider alongside it stretches the time axis without touching
+            mark sizes — the SVG viewBox and its rendered width change together, so lines stay 2.5px
+            and text stays legible at every step. It is the desktop stand-in for the pinch gesture
+            described under Mobile.
           </p>
         </div>
       </div>
@@ -877,53 +963,17 @@
     const pop = document.getElementById("pop1");
     const panel = document.getElementById("panel1");
     const rail = document.getElementById("rail1");
+    const gapsBtn = document.getElementById("gaps-toggle");
+    const zoomInput = document.getElementById("zoom");
 
-    const W = 960, H = 300, padL = 34, padR = 40, topPad = 26, botPad = 18;
+    const BASE_W = 960, H = 300, padL = 34, padR = 40, topPad = 26, botPad = 18;
+    const laneH = 15, GAP = 26, STUB = 74;
     const t0 = Date.UTC(1961, 10, 1), t1 = Date.UTC(1963, 3, 15);
-    const x = (t) => padL + ((t - t0) / (t1 - t0)) * (W - padL - padR);
-    const laneH = 15;
 
-    for (let y = 1962; y <= 1963; y++) {
-      for (let m = 0; m < 12; m += 3) {
-        const t = Date.UTC(y, m, 1);
-        if (t < t0 || t > t1) continue;
-        svg.appendChild(el("line", {
-          x1: x(t), x2: x(t), y1: topPad - 4, y2: H - botPad,
-          class: "gridline", "stroke-opacity": m === 0 ? 1 : 0.4,
-        }));
-        const label = el("text", { x: x(t) + 4, y: topPad - 10, class: "axis-label" });
-        label.textContent = m === 0 ? String(y) : ["", "APR", "JUL", "OCT"][m / 3];
-        svg.appendChild(label);
-      }
-    }
-
-    // geometry per track. A writing date before the axis window (A Taste of Honey, 1960)
-    // is clamped to the left edge and flagged, rather than silently drawn off-canvas.
-    const geom = new Map();
-    for (const tr of TRACKS) {
-      const sessions = tr.ss.map(earliest).sort((a, b) => a - b);
-      const start = tr.ws ? earliest(tr.ws) : sessions[0];
-      const offScale = start < t0;
-      // The line runs on to the release date. Without it a cover with one session and no
-      // writing date has no span at all and collapses to a single dot.
-      const released = Object.keys(tr.on)
-        .map((id) => earliest(RELEASES.find((r) => r.id === id).d))
-        .sort((a, b) => a - b)[0];
-      const x0 = offScale ? padL : x(start);
-      geom.set(tr, {
-        x0,
-        // Leftmost ink, including the dotted lead-in on a track with no writing date. Lane
-        // packing and the hit area both key off this, so the stub can't collide with, or
-        // steal clicks from, whatever sits to its left in the same row.
-        xLead: tr.ws ? x0 : Math.max(4, x0 - 74),
-        x1: x(sessions[sessions.length - 1]),
-        xr: x(released),
-        sessions, start, released, offScale,
-      });
-    }
-
-    // greedy lane packing: first lane with clear room to the left
-    const GAP = 26;
+    const relDate = (id) => earliest(RELEASES.find((r) => r.id === id).d);
+    // A song whose writing date was never established. Covers are excluded: their
+    // composition dates are deliberately out of scope, so they are decisions, not gaps.
+    const isGap = (tr) => !tr.ws && tr.w !== "cover";
 
     // A song's masters are packed into adjacent lanes as one block, so they can share a
     // single composition dot and fork down to their own recording and release lanes.
@@ -932,210 +982,269 @@
       if (!groups.has(tr.s)) groups.set(tr.s, []);
       groups.get(tr.s).push(tr);
     }
-    const lead = (block) => Math.min(...block.map((t) => geom.get(t).xLead));
-    const blocks = [...groups.values()].sort((a, b) => lead(a) - lead(b));
-
-    const laneEnds = [];
-    const packRow = new Map();
-    for (const block of blocks) {
-      const from = lead(block);
-      let base = 0;
-      // first run of `block.length` consecutive lanes that are all clear at this x
-      while (!block.every((_, i) => (laneEnds[base + i] ?? -Infinity) + GAP < from)) base += 1;
-      block.forEach((tr, i) => {
-        packRow.set(tr, base + i);
-        laneEnds[base + i] = geom.get(tr).xr;
-      });
+    const shared = new Map();
+    for (const [songId, block] of groups) {
+      if (block.length > 1 && block[0].ws) shared.set(songId, block);
     }
-    const rows = laneEnds.length;
-    const plotTop = topPad + 6;
 
-    // selected tracks drop to the bottom, in running order
+    let zoom = Number(zoomInput.value);
+    let selected = null;
+    let W, x, geom, packRow, rowCount, nodes, forks;
     const bottomRow = new Map();
+
+    function measure() {
+      W = Math.round(BASE_W * zoom);
+      x = (t) => padL + ((t - t0) / (t1 - t0)) * (W - padL - padR);
+
+      geom = new Map();
+      for (const tr of TRACKS) {
+        const sessions = tr.ss.map(earliest).sort((a, b) => a - b);
+        const start = tr.ws ? earliest(tr.ws) : sessions[0];
+        const offScale = start < t0;
+        const x0 = offScale ? padL : x(start);
+        // Every release carrying this master, in order. The first gets the solid line's
+        // ring; any later one is a reissue and gets a dotted tail out to it.
+        const rings = Object.keys(tr.on).map(relDate).sort((a, b) => a - b).map(x);
+        geom.set(tr, {
+          x0,
+          // Leftmost ink, including the dotted lead-in. Lane packing keys off this so the
+          // stub cannot collide with whatever sits to its left in the same row.
+          xLead: tr.ws ? x0 : Math.max(4, x0 - STUB),
+          xr: rings[0],
+          xrLast: rings[rings.length - 1],
+          rings,
+          sessions,
+          offScale,
+        });
+      }
+
+      const lead = (block) => Math.min(...block.map((t) => geom.get(t).xLead));
+      const blocks = [...groups.values()].sort((a, b) => lead(a) - lead(b));
+      const laneEnds = [];
+      packRow = new Map();
+      for (const block of blocks) {
+        const from = lead(block);
+        let base = 0;
+        while (!block.every((_, i) => (laneEnds[base + i] ?? -Infinity) + GAP < from)) base += 1;
+        block.forEach((tr, i) => {
+          packRow.set(tr, base + i);
+          laneEnds[base + i] = geom.get(tr).xrLast;
+        });
+      }
+      rowCount = laneEnds.length;
+    }
+
+    const plotTop = topPad + 6;
+    const yPacked = (tr) => plotTop + packRow.get(tr) * laneH;
+    const yDropped = (tr, n) => H - botPad - 8 - (n - 1 - bottomRow.get(tr)) * laneH;
+
     const rebuildBottom = (id) => {
       bottomRow.clear();
       if (!id) return;
-      // Running order on the selected release - which differs between releases for a
-      // song that appears on more than one.
+      // Running order on the selected release, which differs between releases for a song
+      // that appears on more than one.
       TRACKS.filter((t) => id in t.on)
         .sort((a, b) => a.on[id].localeCompare(b.on[id], undefined, { numeric: true }))
         .forEach((t, i) => bottomRow.set(t, i));
     };
 
-    const yPacked = (tr) => plotTop + packRow.get(tr) * laneH;
-    const yDropped = (tr, n) => H - botPad - 8 - (n - 1 - bottomRow.get(tr)) * laneH;
+    function build() {
+      measure();
+      svg.replaceChildren();
+      svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      // 1:1 with the viewBox, so zooming spreads the dates without fattening the strokes.
+      svg.style.width = `${W}px`;
 
-    const nodes = new Map();
-    const defs = el("defs", {});
-    svg.appendChild(defs);
+      const defs = el("defs", {});
+      svg.appendChild(defs);
 
-    // Songs whose masters share one composition dot: more than one row, and a writing date
-    // for that dot to sit on. The dot is drawn once in its own layer and forks down to each
-    // master's lane, because the song was written once however many times it was recorded.
-    const shared = new Map();
-    for (const [songId, block] of groups) {
-      if (block.length > 1 && block[0].ws) shared.set(songId, block);
-    }
-    const forkLayer = el("g", { id: "fork-layer" });
-    svg.appendChild(forkLayer);
-
-    // Joint Lennon–McCartney: a red/blue barbershop stripe used as the line's stroke, and
-    // dots cut in half along the same 45° so the mark reads as one song by two people
-    // rather than as two overlapping songs.
-    const stripe = el("pattern", {
-      id: "joint-stripe", width: 5, height: 5,
-      patternUnits: "userSpaceOnUse", patternTransform: "rotate(45)",
-    });
-    stripe.appendChild(el("rect", { width: 2.5, height: 5, fill: "var(--w-john)" }));
-    stripe.appendChild(el("rect", { x: 2.5, width: 2.5, height: 5, fill: "var(--w-paul)" }));
-    defs.appendChild(stripe);
-
-    for (const r of [3.5, 5.5]) {
-      const clip = el("clipPath", { id: `clip-dot-${r}` });
-      clip.appendChild(el("circle", { cx: 0, cy: 0, r }));
-      defs.appendChild(clip);
-    }
-
-    // A dot for one writer, or split diagonally for two.
-    const dot = (cx, r, writer, col) => {
-      if (!WRITER[writer].split) return el("circle", { cx, cy: 0, r, fill: col });
-      const g = el("g", { transform: `translate(${cx} 0)`, "clip-path": `url(#clip-dot-${r})` });
-      g.appendChild(el("rect", { x: -r, y: -r, width: r * 2, height: r * 2, fill: "var(--w-john)" }));
-      g.appendChild(el("path", { d: `M ${-r} ${r} L ${r} ${-r} L ${r} ${r} Z`, fill: "var(--w-paul)" }));
-      return g;
-    };
-
-    for (const tr of TRACKS) {
-      const g = geom.get(tr);
-      const col = WRITER[tr.w].col;
-      const lane = el("g", { class: "lane", "data-releases": Object.keys(tr.on).join(" ") });
-
-      if (!tr.ws) {
-        // No writing date: a dotted line fading in from the left says the composition
-        // date is indeterminate and deliberately not placed anywhere on the axis.
-        const gid = `fade-${tr.t.replace(/\W/g, "")}-${tr.ss[0]}`;
-        // A gradient stop cannot take a paint server, so a joint track fades in on Lennon's
-        // red and picks up the stripe once the solid line starts.
-        const fadeCol = WRITER[tr.w].split ? "var(--w-john)" : col;
-        const grad = el("linearGradient", { id: gid });
-        grad.appendChild(el("stop", { offset: "0", "stop-color": fadeCol, "stop-opacity": "0" }));
-        grad.appendChild(el("stop", { offset: "1", "stop-color": fadeCol, "stop-opacity": "0.85" }));
-        defs.appendChild(grad);
-        lane.appendChild(el("line", {
-          x1: g.xLead, x2: g.x0, y1: 0, y2: 0,
-          stroke: `url(#${gid})`, "stroke-width": 2.5, "stroke-dasharray": "1 4",
-          "stroke-linecap": "round",
-        }));
-      }
-
-      lane.appendChild(el("line", {
-        // Solid from the first session to the release, whoever wrote it. Only the stretch
-        // before the first session is ever dotted, and only because it is unknown.
-        x1: g.x0, x2: g.xr, y1: 0, y2: 0, stroke: col, "stroke-width": 2.5,
-      }));
-
-      if (tr.ws && g.offScale && !shared.has(tr.s)) {
-        // chevron: "this starts earlier than the view shows"
-        lane.appendChild(el("path", {
-          d: `M ${g.x0 + 7} -5.5 L ${g.x0 + 0.5} 0 L ${g.x0 + 7} 5.5`,
-          fill: "none", stroke: col, "stroke-width": 2.5,
-          "stroke-linecap": "round", "stroke-linejoin": "round",
-        }));
-      } else if (tr.ws && !shared.has(tr.s)) {
-        lane.appendChild(dot(g.x0, 5.5, tr.w, col));
-      }
-
-      // Every session gets a small dot. The large end circle only means "final master of a
-      // span that started somewhere known" - a track with no writing date has no such span,
-      // so it stays as session dots and never grows a terminal circle it hasn't earned.
-      // Every session is a small dot; the release is an open ring, so the three kinds of
-      // date on a line stay tellable apart at a glance.
-      g.sessions.forEach((s) => lane.appendChild(dot(x(s), 3.5, tr.w, col)));
-      lane.appendChild(el("circle", {
-        cx: g.xr, cy: 0, r: 5, fill: "var(--surface)",
-        stroke: WRITER[tr.w].split ? "var(--w-paul)" : col, "stroke-width": 2.5,
-      }));
-
-      // The hit area is the track's own extent, not the whole row. Lanes are shared, so a
-      // full-width target would hand every pointer to whichever track happens to sit in
-      // that row - which is exactly the bug this replaces.
-      const hitX = g.xLead - 7;
-      const hit = el("rect", {
-        x: hitX, y: -laneH / 2, width: Math.max(20, g.xr + 7 - hitX), height: laneH,
-        class: "hit", tabindex: "0", role: "button",
-        "aria-label": `${tr.t}${tr.m ? `, ${tr.m}` : ""}, ${WRITER[tr.w].name}`,
+      const stripe = el("pattern", {
+        id: "joint-stripe", width: 5, height: 5,
+        patternUnits: "userSpaceOnUse", patternTransform: "rotate(45)",
       });
-      const show = () => {
-        pop.textContent = tr.m ? `${tr.t} — ${tr.m}` : tr.t;
-        pop.dataset.show = "true";
-        const box = svg.getBoundingClientRect();
-        const scale = box.width / W;
-        pop.style.left = `${((g.x0 + g.x1) / 2) * scale}px`;
-        pop.style.top = `${(Number(lane.dataset.y) || 0) * scale}px`;
+      stripe.appendChild(el("rect", { width: 2.5, height: 5, fill: "var(--w-john)" }));
+      stripe.appendChild(el("rect", { x: 2.5, width: 2.5, height: 5, fill: "var(--w-paul)" }));
+      defs.appendChild(stripe);
+
+      for (const r of [3.5, 5.5]) {
+        const clip = el("clipPath", { id: `clip-dot-${r}` });
+        clip.appendChild(el("circle", { cx: 0, cy: 0, r }));
+        defs.appendChild(clip);
+      }
+
+      // A dot for one writer, or split diagonally at 45 degrees for two.
+      const dot = (cx, r, writer, col) => {
+        if (!WRITER[writer].split) return el("circle", { cx, cy: 0, r, fill: col });
+        const g = el("g", { transform: `translate(${cx} 0)`, "clip-path": `url(#clip-dot-${r})` });
+        g.appendChild(el("rect", { x: -r, y: -r, width: r * 2, height: r * 2, fill: "var(--w-john)" }));
+        g.appendChild(el("path", { d: `M ${-r} ${r} L ${r} ${-r} L ${r} ${r} Z`, fill: "var(--w-paul)" }));
+        return g;
       };
-      hit.addEventListener("pointerenter", show);
-      hit.addEventListener("focus", show);
-      hit.addEventListener("pointerleave", () => (pop.dataset.show = "false"));
-      hit.addEventListener("blur", () => (pop.dataset.show = "false"));
-      const open = () => {
-        // Reaching outside the current selection drops it - you have changed the subject.
-        if (selected && !(selected in tr.on)) clearSelection();
-        panel.hidden = false;
-        panel.innerHTML = "";
-        const h = document.createElement("h4");
-        h.textContent = tr.t;
-        const who = document.createElement("p");
-        who.className = "who";
-        who.style.color = WRITER[tr.w].split ? "var(--w-john)" : WRITER[tr.w].col;
-        who.textContent = WRITER[tr.w].name;
-        const dl = document.createElement("dl");
-        const appearances = Object.entries(tr.on).map(([id, pos]) => {
-          const rel = RELEASES.find((r) => r.id === id);
-          return `${pos} · ${rel.t} (${rel.ty}), ${rel.d}`;
-        });
-        const rowsOut = [
-          ["Written", fmt(tr.ws)],
-          ...(tr.m ? [["Master", tr.m]] : []),
-          ["Sessions", tr.ss.join(", ")],
-          [appearances.length > 1 ? "Appears on" : "Released", appearances.join("\n")],
-        ];
-        for (const [k, v] of rowsOut) {
-          const dt = document.createElement("dt"); dt.textContent = k;
-          const dd = document.createElement("dd"); dd.textContent = v;
-          dl.append(dt, dd);
+
+      const ring = (cx, col) => el("circle", {
+        cx, cy: 0, r: 5, fill: "var(--surface)", stroke: col, "stroke-width": 2.5,
+      });
+
+      // grid: quarters, labelled at each year
+      for (let y = 1961; y <= 1963; y++) {
+        for (let m = 0; m < 12; m += 3) {
+          const t = Date.UTC(y, m, 1);
+          if (t < t0 || t > t1) continue;
+          svg.appendChild(el("line", {
+            x1: x(t), x2: x(t), y1: topPad - 4, y2: H - botPad,
+            class: "gridline", "stroke-opacity": m === 0 ? 1 : 0.4,
+          }));
+          const label = el("text", { x: x(t) + 4, y: topPad - 10, class: "axis-label" });
+          label.textContent = m === 0 ? String(y) : ["", "APR", "JUL", "OCT"][m / 3];
+          svg.appendChild(label);
         }
-        panel.append(h, who, dl);
-      };
-      hit.addEventListener("click", open);
-      hit.addEventListener("keydown", (e) => {
-        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
-      });
-      lane.appendChild(hit);
+      }
 
-      svg.appendChild(lane);
-      nodes.set(tr, lane);
-    }
+      const forkLayer = el("g", { id: "fork-layer" });
+      svg.appendChild(forkLayer);
 
-    // One composition dot per shared song, with a stem forking down to each master's lane.
-    const forks = new Map();
-    for (const [songId, block] of shared) {
-      const g = geom.get(block[0]);
-      const col = WRITER[block[0].w].col;
-      const fork = el("g", { class: "lane" });
-      const stem = el("line", { x1: g.x0, x2: g.x0, y1: 0, y2: 0, stroke: col, "stroke-width": 2.5 });
-      fork.appendChild(stem);
-      fork.appendChild(g.offScale
-        ? el("path", {
+      nodes = new Map();
+      for (const tr of TRACKS) {
+        const g = geom.get(tr);
+        const col = WRITER[tr.w].col;
+        const strokeCol = WRITER[tr.w].split ? "var(--w-paul)" : col;
+        const lane = el("g", {
+          class: "lane",
+          "data-releases": Object.keys(tr.on).join(" "),
+          "data-gap": String(isGap(tr)),
+        });
+
+        if (!tr.ws) {
+          // No writing date: a dotted line fading in from the left says the composition
+          // date is indeterminate and deliberately not placed anywhere on the axis.
+          const gid = `fade-${tr.t.replace(/\W/g, "")}-${tr.ss[0]}`;
+          const fadeCol = WRITER[tr.w].split ? "var(--w-john)" : col;
+          const grad = el("linearGradient", { id: gid });
+          grad.appendChild(el("stop", { offset: "0", "stop-color": fadeCol, "stop-opacity": "0" }));
+          grad.appendChild(el("stop", { offset: "1", "stop-color": fadeCol, "stop-opacity": "0.85" }));
+          defs.appendChild(grad);
+          lane.appendChild(el("line", {
+            x1: g.xLead, x2: g.x0, y1: 0, y2: 0, class: "stub",
+            stroke: `url(#${gid})`, "stroke-width": 2.5, "stroke-dasharray": "1 4",
+            "stroke-linecap": "round",
+          }));
+        }
+
+        // Solid from the first session to the first release, whoever wrote it. Only the
+        // stretch before the first session is ever dotted, and only because it is unknown.
+        lane.appendChild(el("line", {
+          x1: g.x0, x2: g.xr, y1: 0, y2: 0, stroke: col, "stroke-width": 2.5,
+        }));
+
+        // Reissue: this same master out again on a later release. Dotted, because nothing
+        // happened to the recording in between - it is the same tape, issued twice.
+        if (g.rings.length > 1) {
+          lane.appendChild(el("line", {
+            x1: g.xr, x2: g.xrLast, y1: 0, y2: 0, class: "reissue",
+            stroke: strokeCol, "stroke-width": 2, "stroke-dasharray": "2 4",
+            "stroke-linecap": "round", "stroke-opacity": 0.85,
+          }));
+        }
+
+        if (tr.ws && g.offScale && !shared.has(tr.s)) {
+          lane.appendChild(el("path", {
             d: `M ${g.x0 + 7} -5.5 L ${g.x0 + 0.5} 0 L ${g.x0 + 7} 5.5`,
             fill: "none", stroke: col, "stroke-width": 2.5,
             "stroke-linecap": "round", "stroke-linejoin": "round",
-          })
-        : dot(g.x0, 5.5, block[0].w, col));
-      forkLayer.appendChild(fork);
-      forks.set(songId, { fork, stem, block });
+          }));
+        } else if (tr.ws && !shared.has(tr.s)) {
+          lane.appendChild(dot(g.x0, 5.5, tr.w, col));
+        }
+
+        g.sessions.forEach((s) => lane.appendChild(dot(x(s), 3.5, tr.w, col)));
+        g.rings.forEach((cx) => lane.appendChild(ring(cx, strokeCol)));
+
+        // The hit area is the mark itself - from the composition dot or first session out
+        // to the last ring. It deliberately excludes the dotted stub, which is a statement
+        // about what we don't know rather than something to aim at.
+        const hitX = g.x0 - 7;
+        const hit = el("rect", {
+          x: hitX, y: -laneH / 2, width: Math.max(20, g.xrLast + 7 - hitX), height: laneH,
+          class: "hit", tabindex: "0", role: "button",
+          "aria-label": `${tr.t}${tr.m ? `, ${tr.m}` : ""}, ${WRITER[tr.w].name}`,
+        });
+
+        const show = () => {
+          pop.textContent = tr.m ? `${tr.t} — ${tr.m}` : tr.t;
+          pop.dataset.show = "true";
+          const box = svg.getBoundingClientRect();
+          const scale = box.width / W;
+          pop.style.left = `${((g.x0 + g.xrLast) / 2) * scale}px`;
+          pop.style.top = `${(Number(lane.dataset.y) || 0) * scale}px`;
+        };
+        hit.addEventListener("pointerenter", show);
+        hit.addEventListener("focus", show);
+        hit.addEventListener("pointerleave", () => (pop.dataset.show = "false"));
+        hit.addEventListener("blur", () => (pop.dataset.show = "false"));
+
+        const open = () => {
+          // Reaching outside the current selection drops it - you changed the subject.
+          if (selected && !(selected in tr.on)) clearSelection();
+          panel.hidden = false;
+          panel.innerHTML = "";
+          const h = document.createElement("h4");
+          h.textContent = tr.t;
+          const who = document.createElement("p");
+          who.className = "who";
+          who.style.color = WRITER[tr.w].split ? "var(--w-john)" : WRITER[tr.w].col;
+          who.textContent = WRITER[tr.w].name;
+          const dl = document.createElement("dl");
+          const appearances = Object.entries(tr.on)
+            .sort((a, b) => relDate(a[0]) - relDate(b[0]))
+            .map(([id, position]) => {
+              const rel = RELEASES.find((r) => r.id === id);
+              return `${position} · ${rel.t} (${rel.ty}), ${rel.d}`;
+            });
+          const rowsOut = [
+            ["Written", tr.w === "cover" && !tr.ws ? "out of scope (cover)" : fmt(tr.ws)],
+            ...(tr.m ? [["Master", tr.m]] : []),
+            ["Sessions", tr.ss.join(", ")],
+            [appearances.length > 1 ? "Issued on" : "Released", appearances.join("\n")],
+          ];
+          for (const [k, v] of rowsOut) {
+            const dt = document.createElement("dt"); dt.textContent = k;
+            const dd = document.createElement("dd"); dd.textContent = v;
+            dl.append(dt, dd);
+          }
+          panel.append(h, who, dl);
+        };
+        hit.addEventListener("click", open);
+        hit.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
+        });
+        lane.appendChild(hit);
+
+        svg.appendChild(lane);
+        nodes.set(tr, lane);
+      }
+
+      // One composition dot per shared song, with a stem forking down into each master.
+      forks = new Map();
+      for (const [songId, block] of shared) {
+        const g = geom.get(block[0]);
+        const col = WRITER[block[0].w].col;
+        const fork = el("g", { class: "lane" });
+        const stem = el("line", { x1: g.x0, x2: g.x0, y1: 0, y2: 0, stroke: col, "stroke-width": 2.5 });
+        fork.appendChild(stem);
+        fork.appendChild(g.offScale
+          ? el("path", {
+              d: `M ${g.x0 + 7} -5.5 L ${g.x0 + 0.5} 0 L ${g.x0 + 7} 5.5`,
+              fill: "none", stroke: col, "stroke-width": 2.5,
+              "stroke-linecap": "round", "stroke-linejoin": "round",
+            })
+          : dot(g.x0, 5.5, block[0].w, col));
+        forkLayer.appendChild(fork);
+        forks.set(songId, { fork, stem, block });
+      }
+
+      layout();
     }
 
-    let selected = null;
     function layout() {
       const n = bottomRow.size;
       for (const [tr, lane] of nodes) {
@@ -1145,8 +1254,6 @@
         lane.setAttribute("transform", `translate(0 ${y})`);
         lane.setAttribute("data-dim", String(Boolean(selected) && !mine));
       }
-      // The stem spans whatever lanes its masters ended up in, and counts as selected when
-      // any one of them is - the composition is part of every master's story.
       for (const { fork, stem, block } of forks.values()) {
         // With a release selected, the dot travels with the master that release carries
         // rather than stretching a stem across the chart to a row that stayed put.
@@ -1168,7 +1275,6 @@
       layout();
     }
 
-    // Empty plot background also clears it.
     svg.addEventListener("click", (e) => {
       if (e.target === svg) { clearSelection(); panel.hidden = true; }
     });
@@ -1179,7 +1285,7 @@
       btn.className = "sleeve-btn";
       btn.setAttribute("aria-pressed", "false");
       btn.dataset.release = r.id;
-      btn.innerHTML = `<span class="sleeve-art">${r.ty}</span><span class="sleeve-name">${r.t}</span>`;
+      btn.innerHTML = `<span class="sleeve-art">${r.ty}</span><span class="sleeve-name">${r.t}</span><span class="sleeve-date">${r.d}</span>`;
       btn.addEventListener("click", () => {
         selected = selected === r.id ? null : r.id;
         rebuildBottom(selected);
@@ -1190,7 +1296,18 @@
       rail.appendChild(btn);
     }
 
-    layout();
+    gapsBtn.addEventListener("click", () => {
+      const on = gapsBtn.getAttribute("aria-pressed") !== "true";
+      gapsBtn.setAttribute("aria-pressed", String(on));
+      svg.dataset.gaps = String(on);
+    });
+
+    zoomInput.addEventListener("input", () => {
+      zoom = Number(zoomInput.value);
+      build();
+    });
+
+    build();
   })();
 
   (function fig2() {

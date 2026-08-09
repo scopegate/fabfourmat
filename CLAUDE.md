@@ -391,9 +391,19 @@ implementation:
   song's masters pack into adjacent lanes and share **one** composition dot, forked down
   into each lane — the song was written once however many times it was recorded. Selecting
   a release moves that dot to the master being shown.
-- **Only the unknown stretch is dotted.** From the first session to the release the line is
-  solid, covers included; the dotted fade is exclusively "we don't know when this was
-  written". Dottedness means one thing.
+- **Solid to the first release, dotted onward to a reissue.** The solid line runs from the
+  first session to the ring on the release that first carried this master. Where the *same
+  master* comes out again later — a single's A-side turning up on an album, or the reverse —
+  a **dotted tail** runs on to a second ring at that date. Dotted because nothing happened
+  to the recording in between: it is the same tape, issued twice, and drawing it solid would
+  claim work that never took place. Every release carrying the master gets a ring.
+- **The dotted lead-in is the only other dotted mark**, and means "we don't know when this
+  was written". The two never appear on the same side of a mark, so there is no ambiguity:
+  dots to the left of the first session are unknown writing, dots to the right of the first
+  ring are a reissue.
+- **The hit area is the mark, not the row, and not the lead-in.** It runs from the
+  composition dot (or first session) to the last ring. The dotted stub is a statement about
+  what we don't know, not something to aim at.
 - **Reaching outside a selection drops it.** Clicking a track not on the selected release
   clears the release and opens that track; clicking empty background clears it too.
 - **The hit area is the track's own horizontal extent**, lead-in included, not the width of
