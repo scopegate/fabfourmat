@@ -314,6 +314,7 @@
   .lane * { transition: opacity 200ms ease; }
   .lane[data-dim="true"] { opacity: 0.16; }
   .hit { fill: transparent; cursor: pointer; }
+  .hit:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 
   @media (prefers-reduced-motion: reduce) {
     .lane, .sleeve-art { transition: none; }
@@ -389,8 +390,8 @@
     <p>
       One horizontal line per track. It starts at a <strong>large circle for the writing date</strong>,
       passes through a <strong>small dot for every recording session</strong>, and ends at a
-      <strong>large circle on the final session</strong>. The line’s length is the gap between
-      conception and finished master — short and clumped in 1963, stretched and overlapping by 1967.
+      <strong>open ring on the release date</strong>. Three kinds of date, three marks, tellable
+      apart at a glance and without leaning on colour to do it.
     </p>
     <p>
       The writing circle is plotted at the <strong>earliest possible date</strong> the sources allow.
@@ -398,9 +399,16 @@
       means “no earlier than here”, which is the only claim the data actually supports.
     </p>
     <p>
-      The timeline carries writing and recording only. Release dates live on the rail below and in
-      the panel, so nothing on the axis has to stretch out to a release month that would otherwise
-      dominate the line length.
+      The release ring is what stops a track collapsing. A cover with no writing date and a single
+      session — which is most of <em>Please Please Me</em>’s covers — would otherwise be one dot and
+      nothing else. Carrying the line on to the release gives it the span it genuinely has:
+      recorded here, out there. The rail below stays the place you <em>select</em> a release; the
+      ring is where that release lands on the axis.
+    </p>
+    <p>
+      Where a song appears on more than one release, the ring sits on the <strong>first</strong> of
+      them — <em>Love Me Do</em> rings at the single in October 1962, not at the album five months
+      later. Every appearance is listed in the panel.
     </p>
   </section>
 
@@ -418,12 +426,33 @@
       <span>Writing date — not established</span>
     </div>
     <div class="key-row">
-      <svg width="40" height="16" aria-hidden="true"><circle cx="8" cy="8" r="3.5" fill="var(--w-paul)"></circle><circle cx="24" cy="8" r="5.5" fill="var(--w-paul)"></circle></svg>
-      <span>Sessions, then the final master</span>
+      <svg width="40" height="16" aria-hidden="true"><circle cx="8" cy="8" r="3.5" fill="var(--w-paul)"></circle><circle cx="22" cy="8" r="3.5" fill="var(--w-paul)"></circle></svg>
+      <span>Recording sessions</span>
+    </div>
+    <div class="key-row">
+      <svg width="40" height="16" aria-hidden="true"><circle cx="10" cy="8" r="5" fill="var(--surface)" stroke="var(--w-paul)" stroke-width="2.5"></circle></svg>
+      <span>Release date</span>
     </div>
     <div class="key-row">
       <svg width="40" height="16" aria-hidden="true"><line x1="2" y1="8" x2="34" y2="8" stroke="var(--w-cover)" stroke-width="2.5" stroke-dasharray="1 3"></line></svg>
       <span>Cover — written outside the group</span>
+    </div>
+    <div class="key-row">
+      <svg width="64" height="16" aria-hidden="true">
+        <defs>
+          <pattern id="k-stripe" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+            <rect width="3.5" height="7" fill="var(--w-john)"></rect>
+            <rect x="3.5" width="3.5" height="7" fill="var(--w-paul)"></rect>
+          </pattern>
+          <clipPath id="k-clip"><circle cx="49" cy="8" r="5.5"></circle></clipPath>
+        </defs>
+        <line x1="2" y1="8" x2="40" y2="8" stroke="url(#k-stripe)" stroke-width="3"></line>
+        <g clip-path="url(#k-clip)">
+          <rect x="43" y="2" width="12" height="12" fill="var(--w-john)"></rect>
+          <path d="M 43 14 L 55 2 L 55 14 Z" fill="var(--w-paul)"></path>
+        </g>
+      </svg>
+      <span>John and Paul, jointly</span>
     </div>
     <div class="key-row">
       <svg width="40" height="16" aria-hidden="true"><path d="M 12 3 L 5 8 L 12 13" fill="none" stroke="var(--w-cover)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path><line x1="12" y1="8" x2="36" y2="8" stroke="var(--w-cover)" stroke-width="2.5"></line></svg>
@@ -522,12 +551,11 @@
     </p>
     <ul>
       <li><strong>Known</strong> — the circle sits on the earliest possible day the source supports.</li>
-      <li><strong>Not established</strong> — a dotted line fading away to the left of the first
-        session, reading as “starts somewhere back there, and we are not going to pretend to know
-        where”. These tracks show their <strong>recording sessions as small dots and never grow the
-        large terminal circle</strong>: that circle means “the end of a span that began somewhere
-        known”, and a song with no writing date has not earned one. This is most covers, and it is
-        why the whole cover block reads differently at a glance.</li>
+      <li><strong>Not established</strong> — no filled circle, and a dotted line fading away to the
+        left of the first session: “starts somewhere back there, and we are not going to pretend to
+        know where”. The sessions and the release ring are still drawn, so the track keeps a real
+        span; it just has no beginning. This is most covers, and it is why the cover block reads
+        differently at a glance.</li>
       <li><strong>Earlier than the visible window</strong> — a chevron pinned to the left edge.
         Plotting the real data turned this up immediately: <em>A Taste of Honey</em> was written in
         1960 for a Broadway run and recorded in 1963, so its line has nowhere to start. It will
@@ -587,6 +615,21 @@
       popover and the panel both name the writer. If it does start to bite, the cheapest fix is
       moving Ringo off yellow rather than restaging the other three.
     </p>
+
+    <h3>Two writers, one song</h3>
+    <p>
+      Where the sources name no primary writer, the line becomes a <strong>red and blue barbershop
+      stripe</strong> and every dot on it is <strong>split at 45°</strong>, on the same diagonal as
+      the stripe. It reads as one song by two people rather than two songs overlapping, and unlike
+      a gradient it holds up at a 2.5px stroke and in a 3.5px dot, where a blend would just turn
+      muddy purple.
+    </p>
+    <p>
+      Neutral grey was the obvious alternative and is worse: grey already means “cover”, and
+      “jointly, and documented as such” is a different claim from “we don’t know”. The stripe is
+      also the one mark that reads correctly under colourblindness without help — it is a texture,
+      not a hue.
+    </p>
   </section>
 
   <hr>
@@ -603,13 +646,21 @@
       <div class="decision">
         <span class="num">D1</span>
         <div class="col">
-          <h2>What colour is a joint Lennon–McCartney song?</h2>
+          <h2>Which songs actually get the joint treatment?</h2>
           <p>
-            <span class="rec">rec</span> Where the sources refuse to name a primary writer —
-            <em>Misery</em>, by both men’s accounts — a <strong>red-to-blue gradient along the
-            line</strong>. It encodes “both of them” honestly and is unmistakable against a solid
-            red or blue. The plainer alternative is neutral grey, but that reads as “unknown” when
-            the truth is “jointly, and documented as such”.
+            Settled: barbershop stripes on the line, dots split at 45°, in the key above. What is
+            not settled is <strong>which songs qualify</strong>, and right now the answer is none —
+            every Lennon–McCartney song in the dataset has a primary writer recorded, so the mark
+            has nothing to draw.
+          </p>
+          <p>
+            <span class="rec">rec</span> <strong><em>Misery</em> should lose its primary.</strong>
+            It currently records Lennon as primary with confidence <code>disputed</code>, which
+            picks a side: Lennon called it “more a John song”, McCartney said “I don’t think either
+            one of us dominated”. When the sources disagree about whether there <em>is</em> a
+            primary, asserting one is the thing the no-fabrication rule exists to stop. Striping it
+            says “they disagree, and both accounts are in the panel”. This is a data change, so
+            it’s yours to approve rather than mine to make.
           </p>
         </div>
       </div>
@@ -617,11 +668,12 @@
       <div class="decision">
         <span class="num">D2</span>
         <div class="col">
-          <h2>Where does the release date go?</h2>
+          <h2>Does the release date also go under the sleeve?</h2>
           <p>
-            <span class="rec">rec</span> The rail is evenly spaced, so release dates no longer have
-            a position. Put the date <strong>in the sleeve caption under the name</strong>, small and
-            muted. Otherwise the one date every visitor expects to see is buried in a panel.
+            <span class="rec">rec</span> <strong>Yes, small and muted under the name.</strong> The
+            ring puts the release on the axis, but the rail is evenly spaced and carries no dates at
+            all, so scanning the sleeves tells you nothing about when. One line of muted mono under
+            each name fixes that without competing with the artwork.
           </p>
         </div>
       </div>
@@ -730,7 +782,8 @@
     george: { name: "George Harrison", col: "var(--w-george)" },
     ringo: { name: "Ringo Starr", col: "var(--w-ringo)" },
     cover: { name: "Cover", col: "var(--w-cover)" },
-    joint: { name: "Lennon–McCartney, jointly", col: "var(--w-cover)" },
+    // No primary writer in the sources: barbershop stripes along the line, dots split at 45°.
+    joint: { name: "Lennon–McCartney, jointly", col: "url(#joint-stripe)", split: true },
   };
 
   const SVG = "http://www.w3.org/2000/svg";
@@ -780,10 +833,16 @@
       const sessions = tr.ss.map(earliest).sort((a, b) => a - b);
       const start = tr.ws ? earliest(tr.ws) : sessions[0];
       const offScale = start < t0;
+      // The line runs on to the release date. Without it a cover with one session and no
+      // writing date has no span at all and collapses to a single dot.
+      const released = Object.keys(tr.on)
+        .map((id) => earliest(RELEASES.find((r) => r.id === id).d))
+        .sort((a, b) => a - b)[0];
       geom.set(tr, {
         x0: offScale ? padL : x(start),
         x1: x(sessions[sessions.length - 1]),
-        sessions, start, offScale,
+        xr: x(released),
+        sessions, start, released, offScale,
       });
     }
 
@@ -796,7 +855,7 @@
       const g = geom.get(tr);
       let lane = laneEnds.findIndex((end) => end + GAP < g.x0);
       if (lane === -1) { lane = laneEnds.length; laneEnds.push(-Infinity); }
-      laneEnds[lane] = g.x1;
+      laneEnds[lane] = g.xr;
       packRow.set(tr, lane);
     }
     const rows = laneEnds.length;
@@ -821,6 +880,32 @@
     const defs = el("defs", {});
     svg.appendChild(defs);
 
+    // Joint Lennon–McCartney: a red/blue barbershop stripe used as the line's stroke, and
+    // dots cut in half along the same 45° so the mark reads as one song by two people
+    // rather than as two overlapping songs.
+    const stripe = el("pattern", {
+      id: "joint-stripe", width: 5, height: 5,
+      patternUnits: "userSpaceOnUse", patternTransform: "rotate(45)",
+    });
+    stripe.appendChild(el("rect", { width: 2.5, height: 5, fill: "var(--w-john)" }));
+    stripe.appendChild(el("rect", { x: 2.5, width: 2.5, height: 5, fill: "var(--w-paul)" }));
+    defs.appendChild(stripe);
+
+    for (const r of [3.5, 5.5]) {
+      const clip = el("clipPath", { id: `clip-dot-${r}` });
+      clip.appendChild(el("circle", { cx: 0, cy: 0, r }));
+      defs.appendChild(clip);
+    }
+
+    // A dot for one writer, or split diagonally for two.
+    const dot = (cx, r, writer, col) => {
+      if (!WRITER[writer].split) return el("circle", { cx, cy: 0, r, fill: col });
+      const g = el("g", { transform: `translate(${cx} 0)`, "clip-path": `url(#clip-dot-${r})` });
+      g.appendChild(el("rect", { x: -r, y: -r, width: r * 2, height: r * 2, fill: "var(--w-john)" }));
+      g.appendChild(el("path", { d: `M ${-r} ${r} L ${r} ${-r} L ${r} ${r} Z`, fill: "var(--w-paul)" }));
+      return g;
+    };
+
     for (const tr of TRACKS) {
       const g = geom.get(tr);
       const col = WRITER[tr.w].col;
@@ -830,9 +915,12 @@
         // No writing date: a dotted line fading in from the left says the composition
         // date is indeterminate and deliberately not placed anywhere on the axis.
         const gid = `fade-${tr.t.replace(/\W/g, "")}`;
+        // A gradient stop cannot take a paint server, so a joint track fades in on Lennon's
+        // red and picks up the stripe once the solid line starts.
+        const fadeCol = WRITER[tr.w].split ? "var(--w-john)" : col;
         const grad = el("linearGradient", { id: gid });
-        grad.appendChild(el("stop", { offset: "0", "stop-color": col, "stop-opacity": "0" }));
-        grad.appendChild(el("stop", { offset: "1", "stop-color": col, "stop-opacity": "0.85" }));
+        grad.appendChild(el("stop", { offset: "0", "stop-color": fadeCol, "stop-opacity": "0" }));
+        grad.appendChild(el("stop", { offset: "1", "stop-color": fadeCol, "stop-opacity": "0.85" }));
         defs.appendChild(grad);
         lane.appendChild(el("line", {
           x1: Math.max(4, g.x0 - 74), x2: g.x0, y1: 0, y2: 0,
@@ -842,7 +930,7 @@
       }
 
       lane.appendChild(el("line", {
-        x1: g.x0, x2: g.x1, y1: 0, y2: 0, stroke: col, "stroke-width": 2.5,
+        x1: g.x0, x2: g.xr, y1: 0, y2: 0, stroke: col, "stroke-width": 2.5,
         ...(tr.w === "cover" ? { "stroke-dasharray": "1 3.5" } : {}),
       }));
 
@@ -854,14 +942,19 @@
           "stroke-linecap": "round", "stroke-linejoin": "round",
         }));
       } else if (tr.ws) {
-        lane.appendChild(el("circle", { cx: g.x0, cy: 0, r: 5.5, fill: col }));
+        lane.appendChild(dot(g.x0, 5.5, tr.w, col));
       }
 
       // Every session gets a small dot. The large end circle only means "final master of a
       // span that started somewhere known" - a track with no writing date has no such span,
       // so it stays as session dots and never grows a terminal circle it hasn't earned.
-      g.sessions.forEach((s) => lane.appendChild(el("circle", { cx: x(s), cy: 0, r: 3.5, fill: col })));
-      if (tr.ws) lane.appendChild(el("circle", { cx: g.x1, cy: 0, r: 5.5, fill: col }));
+      // Every session is a small dot; the release is an open ring, so the three kinds of
+      // date on a line stay tellable apart at a glance.
+      g.sessions.forEach((s) => lane.appendChild(dot(x(s), 3.5, tr.w, col)));
+      lane.appendChild(el("circle", {
+        cx: g.xr, cy: 0, r: 5, fill: "var(--surface)",
+        stroke: WRITER[tr.w].split ? "var(--w-paul)" : col, "stroke-width": 2.5,
+      }));
 
       const hit = el("rect", {
         x: 0, y: -laneH / 2, width: W, height: laneH, class: "hit", tabindex: "0",
@@ -886,7 +979,7 @@
         h.textContent = tr.t;
         const who = document.createElement("p");
         who.className = "who";
-        who.style.color = WRITER[tr.w].col;
+        who.style.color = WRITER[tr.w].split ? "var(--w-john)" : WRITER[tr.w].col;
         who.textContent = WRITER[tr.w].name;
         const dl = document.createElement("dl");
         const appearances = Object.entries(tr.on).map(([id, pos]) => {

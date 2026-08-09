@@ -339,9 +339,13 @@ view — the primary visualisation. Open it in a browser: it carries a working w
 built from the real entered data, not a picture of one. Settled there and binding on
 implementation:
 
-- **The track mark.** A line per track: large circle at the writing date, small dots at
-  every recording session, large circle on the final session. The timeline carries writing
-  and recording only.
+- **The track mark.** A line per track: filled circle at the writing date, small dots at
+  every recording session, open ring on the release date. Three kinds of date, three marks,
+  distinguishable without colour. Where a song appears on several releases the ring sits on
+  the first.
+- **Jointly written Lennon–McCartney songs** — no primary in the sources — take a red/blue
+  barbershop stripe on the line and dots split at 45°, on the same diagonal. Not a gradient:
+  a blend goes muddy at a 2.5px stroke. Not grey: grey already means "cover".
 - **Writing dates plot at the earliest possible day.** "Early 1962" is 1 January 1962. The
   mark means "no earlier than here", which is the only claim the data supports.
 - **No writing date → no terminal circle.** A dotted line fades in from the left and the
