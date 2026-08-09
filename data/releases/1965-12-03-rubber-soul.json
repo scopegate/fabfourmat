@@ -1,0 +1,2152 @@
+{
+  "id": "rubber-soul",
+  "title": "Rubber Soul",
+  "type": "album",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1965-12-03",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "jpgr",
+        "locator": "PMC 1267 / PCS 3075",
+        "url": "https://jpgr.co.uk/pcs3075.html",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "PMC 1267",
+  "catalogueNumbers": {
+    "mono": "PMC 1267",
+    "stereo": "PCS 3075"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/albums/1965-12-rubber-soul.jpeg",
+    "credit": "Robert Freeman",
+    "date": null,
+    "description": "Stretched, distorted colour portrait of the four against foliage.",
+    "sourceUrl": null,
+    "rights": "cover art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "Fourteen originals and no covers, made in nine weeks to a Christmas deadline. It carries the two sharpest authorship disputes in the catalogue - In My Life and Norwegian Wood - and Starr's first writing credit.",
+  "tracks": [
+    {
+      "id": "drive-my-car",
+      "position": 1,
+      "side": "A",
+      "title": "Drive My Car",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written primarily by Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Drive My Car (song)",
+                "url": "https://en.wikipedia.org/wiki/Drive_My_Car_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": null,
+            "basis": "'lyrical contributions from John Lennon'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Drive My Car (song)",
+                "url": "https://en.wikipedia.org/wiki/Drive_My_Car_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1965-10-13",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar",
+            "piano",
+            "slide-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Drive My Car (song)",
+              "url": "https://en.wikipedia.org/wiki/Drive_My_Car_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "tambourine"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Drive My Car (song)",
+              "url": "https://en.wikipedia.org/wiki/Drive_My_Car_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "harmony-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Drive My Car (song)",
+              "url": "https://en.wikipedia.org/wiki/Drive_My_Car_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "cowbell"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Drive My Car (song)",
+              "url": "https://en.wikipedia.org/wiki/Drive_My_Car_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "norwegian-wood",
+      "position": 2,
+      "side": "A",
+      "title": "Norwegian Wood (This Bird Has Flown)",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written mainly by John Lennon'. In 1970 he allowed McCartney the middle eight; by 1980 it was 'my song completely'.",
+            "confidence": "disputed",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Norwegian Wood (This Bird Has Flown)",
+                "url": "https://en.wikipedia.org/wiki/Norwegian_Wood_(This_Bird_Has_Flown)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "McCartney claims the opening couplet jointly, plus the middle eight, the title and the fire.",
+            "confidence": "disputed",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Norwegian Wood (This Bird Has Flown)",
+                "url": "https://en.wikipedia.org/wiki/Norwegian_Wood_(This_Bird_Has_Flown)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1965-01",
+          "end": null,
+          "precision": "month",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Begun on holiday in St Moritz in January 1965.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Norwegian Wood (This Bird Has Flown)",
+              "url": "https://en.wikipedia.org/wiki/Norwegian_Wood_(This_Bird_Has_Flown)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": "Lennon’s account of his own share grew between 1970 and 1980, which is the pattern McCartney disputes across several songs."
+      },
+      "recording": [
+        {
+          "date": "1965-10-12",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1965-10-21",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "remake",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "note": "Vocal double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Norwegian Wood (This Bird Has Flown)",
+              "url": "https://en.wikipedia.org/wiki/Norwegian_Wood_(This_Bird_Has_Flown)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Norwegian Wood (This Bird Has Flown)",
+              "url": "https://en.wikipedia.org/wiki/Norwegian_Wood_(This_Bird_Has_Flown)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "twelve-string-guitar",
+            "sitar"
+          ],
+          "note": "Sitar double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Norwegian Wood (This Bird Has Flown)",
+              "url": "https://en.wikipedia.org/wiki/Norwegian_Wood_(This_Bird_Has_Flown)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "tambourine",
+            "bass-drum",
+            "maracas",
+            "finger-cymbals"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Norwegian Wood (This Bird Has Flown)",
+              "url": "https://en.wikipedia.org/wiki/Norwegian_Wood_(This_Bird_Has_Flown)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The first sitar on a pop record."
+    },
+    {
+      "id": "you-wont-see-me",
+      "position": 3,
+      "side": "A",
+      "title": "You Won't See Me",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "You Won't See Me",
+                "url": "https://en.wikipedia.org/wiki/You_Won%27t_See_Me",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1965-11-11",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar",
+            "piano"
+          ],
+          "note": "Vocal double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "You Won't See Me",
+              "url": "https://en.wikipedia.org/wiki/You_Won%27t_See_Me",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "backing-vocal",
+            "tambourine"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "You Won't See Me",
+              "url": "https://en.wikipedia.org/wiki/You_Won%27t_See_Me",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "You Won't See Me",
+              "url": "https://en.wikipedia.org/wiki/You_Won%27t_See_Me",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "hi-hat"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "You Won't See Me",
+              "url": "https://en.wikipedia.org/wiki/You_Won%27t_See_Me",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "mal-evans",
+          "instruments": [
+            "hammond-organ"
+          ],
+          "role": "guest",
+          "note": "The road manager, holding a single note.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "You Won't See Me",
+              "url": "https://en.wikipedia.org/wiki/You_Won%27t_See_Me",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "nowhere-man",
+      "position": 4,
+      "side": "A",
+      "title": "Nowhere Man",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by John Lennon'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Nowhere Man (song)",
+                "url": "https://en.wikipedia.org/wiki/Nowhere_Man_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Lennon: 'I'd spent five hours that morning trying to write a song that was meaningful and good, and I finally gave up and lay down. Then Nowhere Man came, words and music, the whole damn thing as I lay down.'"
+      },
+      "recording": [
+        {
+          "date": "1965-10-21",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1965-10-22",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "remake",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar",
+            "lead-guitar"
+          ],
+          "note": "Vocal double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Nowhere Man (song)",
+              "url": "https://en.wikipedia.org/wiki/Nowhere_Man_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Nowhere Man (song)",
+              "url": "https://en.wikipedia.org/wiki/Nowhere_Man_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "harmony-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Nowhere Man (song)",
+              "url": "https://en.wikipedia.org/wiki/Nowhere_Man_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Nowhere Man (song)",
+              "url": "https://en.wikipedia.org/wiki/Nowhere_Man_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "think-for-yourself",
+      "position": 5,
+      "side": "A",
+      "title": "Think for Yourself",
+      "duration": null,
+      "writing": {
+        "category": "harrison",
+        "credit": "George Harrison",
+        "shares": [
+          {
+            "person": "george-harrison",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by George Harrison'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Think for Yourself",
+                "url": "https://en.wikipedia.org/wiki/Think_for_Yourself",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1965-11-08",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Think for Yourself",
+              "url": "https://en.wikipedia.org/wiki/Think_for_Yourself",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "harmony-vocal",
+            "organ",
+            "rhythm-guitar"
+          ],
+          "note": "Vox Continental.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Think for Yourself",
+              "url": "https://en.wikipedia.org/wiki/Think_for_Yourself",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar",
+            "fuzz-bass"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Think for Yourself",
+              "url": "https://en.wikipedia.org/wiki/Think_for_Yourself",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "tambourine",
+            "maracas"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Think for Yourself",
+              "url": "https://en.wikipedia.org/wiki/Think_for_Yourself",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The first fuzz bass on a Beatles record."
+    },
+    {
+      "id": "the-word",
+      "position": 6,
+      "side": "A",
+      "title": "The Word",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "Lennon: 'mainly mine'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Word (song)",
+                "url": "https://en.wikipedia.org/wiki/The_Word_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "Co-written.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Word (song)",
+                "url": "https://en.wikipedia.org/wiki/The_Word_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1965-11-10",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Word (song)",
+              "url": "https://en.wikipedia.org/wiki/The_Word_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "backing-vocal",
+            "bass-guitar",
+            "piano"
+          ],
+          "note": "Falsetto, double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Word (song)",
+              "url": "https://en.wikipedia.org/wiki/The_Word_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar"
+          ],
+          "note": "Double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Word (song)",
+              "url": "https://en.wikipedia.org/wiki/The_Word_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "maracas"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Word (song)",
+              "url": "https://en.wikipedia.org/wiki/The_Word_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "harmonium"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Word (song)",
+              "url": "https://en.wikipedia.org/wiki/The_Word_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "michelle",
+      "position": 7,
+      "side": "A",
+      "title": "Michelle",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'composed principally by Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Michelle (song)",
+                "url": "https://en.wikipedia.org/wiki/Michelle_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": null,
+            "basis": "Co-wrote the middle eight; suggested the 'I love you' bridge after hearing Nina Simone's I Put a Spell on You.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Michelle (song)",
+                "url": "https://en.wikipedia.org/wiki/Michelle_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Began life years earlier as a wordless party piece in a Chet Atkins finger-picking style; Lennon pushed McCartney to make a real song of it for this album."
+      },
+      "recording": [
+        {
+          "date": "1965-11-03",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "backing-vocal",
+            "acoustic-guitar",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Michelle (song)",
+              "url": "https://en.wikipedia.org/wiki/Michelle_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "backing-vocal",
+            "acoustic-guitar"
+          ],
+          "note": "Nylon-string.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Michelle (song)",
+              "url": "https://en.wikipedia.org/wiki/Michelle_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "acoustic-guitar",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Michelle (song)",
+              "url": "https://en.wikipedia.org/wiki/Michelle_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Michelle (song)",
+              "url": "https://en.wikipedia.org/wiki/Michelle_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "what-goes-on",
+      "position": 1,
+      "side": "B",
+      "title": "What Goes On",
+      "duration": null,
+      "writing": {
+        "category": "other",
+        "credit": "Lennon-McCartney-Starkey",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "Wrote it in early 1959.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "What Goes On (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/What_Goes_On_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "ringo-starr",
+            "primary": false,
+            "percent": null,
+            "basis": "Contributed lyrics; musicologists point to 'Waiting for the tides of time'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "What Goes On (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/What_Goes_On_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1959",
+          "end": null,
+          "precision": "year",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Lennon wrote it in early 1959, six years before it was recorded.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "What Goes On (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/What_Goes_On_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": "The only Beatles song credited to Lennon-McCartney-Starkey, which is why its category is \"other\" rather than the partnership. McCartney is on the credit but no source describes what he contributed, so he is not listed as a sharer."
+      },
+      "recording": [
+        {
+          "date": "1965-11-04",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "lead-vocal",
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "What Goes On (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/What_Goes_On_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "harmony-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "What Goes On (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/What_Goes_On_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "What Goes On (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/What_Goes_On_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "What Goes On (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/What_Goes_On_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Starr's only writing credit until Don't Pass Me By."
+    },
+    {
+      "id": "girl",
+      "position": 2,
+      "side": "B",
+      "title": "Girl",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by John Lennon'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Girl (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/Girl_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1965-11-11",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Girl (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Girl_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "backing-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Girl (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Girl_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "acoustic-guitar",
+            "twelve-string-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Girl (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Girl_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Girl (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Girl_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "im-looking-through-you",
+      "position": 3,
+      "side": "B",
+      "title": "I'm Looking Through You",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I'm Looking Through You",
+                "url": "https://en.wikipedia.org/wiki/I%27m_Looking_Through_You",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1965-10-24",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1965-11-06",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "remake",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1965-11-10",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "remake",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "note": "Vocal double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I'm Looking Through You",
+              "url": "https://en.wikipedia.org/wiki/I%27m_Looking_Through_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "harmony-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I'm Looking Through You",
+              "url": "https://en.wikipedia.org/wiki/I%27m_Looking_Through_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar",
+            "tambourine"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I'm Looking Through You",
+              "url": "https://en.wikipedia.org/wiki/I%27m_Looking_Through_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "matchbox",
+            "hammond-organ"
+          ],
+          "note": "Tapped a matchbox for percussion.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I'm Looking Through You",
+              "url": "https://en.wikipedia.org/wiki/I%27m_Looking_Through_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Remade twice; the third attempt is the released version."
+    },
+    {
+      "id": "in-my-life",
+      "position": 4,
+      "side": "B",
+      "title": "In My Life",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "Wrote the lyric, and claimed most of the melody, allowing McCartney only the harmony and the middle eight.",
+            "confidence": "disputed",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "In My Life",
+                "url": "https://en.wikipedia.org/wiki/In_My_Life",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "Says he wrote the entire melody, citing Smokey Robinson as the model.",
+            "confidence": "disputed",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "In My Life",
+                "url": "https://en.wikipedia.org/wiki/In_My_Life",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "The sharpest authorship dispute in the catalogue. In 1977 this was the only song on a list Lennon claimed that McCartney contested - the other being Eleanor Rigby, by McCartney’s own account."
+      },
+      "recording": [
+        {
+          "date": "1965-10-18",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1965-10-22",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Martin’s piano solo, played at half speed and sped up to sound like a harpsichord.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "note": "Vocal double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "In My Life",
+              "url": "https://en.wikipedia.org/wiki/In_My_Life",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "In My Life",
+              "url": "https://en.wikipedia.org/wiki/In_My_Life",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "harmony-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "In My Life",
+              "url": "https://en.wikipedia.org/wiki/In_My_Life",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "In My Life",
+              "url": "https://en.wikipedia.org/wiki/In_My_Life",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "piano",
+            "tambourine"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "In My Life",
+              "url": "https://en.wikipedia.org/wiki/In_My_Life",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "wait",
+      "position": 5,
+      "side": "B",
+      "title": "Wait",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "McCartney later claimed it as entirely his work.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Wait (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/Wait_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1965-06-17",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Cut during the Help! sessions and left off that album.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1965-11-11",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Overdubbed five months later when Rubber Soul needed one more track for the Christmas release.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "note": "Double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Wait (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Wait_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "note": "Double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Wait (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Wait_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Wait (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Wait_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "maracas",
+            "tambourine"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Wait (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Wait_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "A Help! outtake rescued to fill the album, which is why its first session predates the rest by five months."
+    },
+    {
+      "id": "if-i-needed-someone",
+      "position": 6,
+      "side": "B",
+      "title": "If I Needed Someone",
+      "duration": null,
+      "writing": {
+        "category": "harrison",
+        "credit": "George Harrison",
+        "shares": [
+          {
+            "person": "george-harrison",
+            "primary": true,
+            "percent": null,
+            "basis": "Sole writer.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "If I Needed Someone",
+                "url": "https://en.wikipedia.org/wiki/If_I_Needed_Someone",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1965-10-16",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1965-10-18",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "twelve-string-guitar"
+          ],
+          "note": "Vocal double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "If I Needed Someone",
+              "url": "https://en.wikipedia.org/wiki/If_I_Needed_Someone",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "harmony-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "If I Needed Someone",
+              "url": "https://en.wikipedia.org/wiki/If_I_Needed_Someone",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "If I Needed Someone",
+              "url": "https://en.wikipedia.org/wiki/If_I_Needed_Someone",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "tambourine"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "If I Needed Someone",
+              "url": "https://en.wikipedia.org/wiki/If_I_Needed_Someone",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "harmonium"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "If I Needed Someone",
+              "url": "https://en.wikipedia.org/wiki/If_I_Needed_Someone",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "run-for-your-life",
+      "position": 7,
+      "side": "B",
+      "title": "Run for Your Life",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written primarily by John Lennon'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Run for Your Life (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/Run_for_Your_Life_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1965-10-12",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1267 / PCS 3075",
+              "url": "https://jpgr.co.uk/pcs3075.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "twelve-string-guitar",
+            "slide-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Run for Your Life (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Run_for_Your_Life_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Run for Your Life (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Run_for_Your_Life_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "harmony-vocal",
+            "rhythm-guitar",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Run for Your Life (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Run_for_Your_Life_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "tambourine"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Run for Your Life (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Run_for_Your_Life_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Lennon repeatedly named it the song of his he liked least."
+    }
+  ]
+}

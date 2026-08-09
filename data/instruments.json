@@ -354,5 +354,21 @@
   "snare-drum": {
     "name": "Snare drum",
     "family": "percussion"
+  },
+  "fuzz-bass": {
+    "name": "Fuzz bass",
+    "family": "bass"
+  },
+  "matchbox": {
+    "name": "Matchbox",
+    "family": "percussion"
+  },
+  "finger-cymbals": {
+    "name": "Finger cymbals",
+    "family": "percussion"
+  },
+  "bass-drum": {
+    "name": "Bass drum",
+    "family": "percussion"
   }
 }
