@@ -3,7 +3,7 @@
 
 import type { Catalogue, Song } from '../types';
 
-export type Writer = 'john' | 'paul' | 'george' | 'ringo' | 'cover' | 'joint';
+export type Writer = 'john' | 'paul' | 'george' | 'ringo' | 'cover';
 
 const BEATLE_WRITER: Record<string, Writer> = {
   'john-lennon': 'john',
@@ -27,7 +27,8 @@ export interface Row {
   masterLabel: string | null;
   /** True when the song has more than one master, so the composition dot is shared. */
   multiMaster: boolean;
-  writer: Writer;
+  /** One entry is a solid colour; more than one stripes at 45 degrees. */
+  writers: Writer[];
   writingStart: string | null;
   sessions: string[];
   /** Every release carrying this master, earliest first. */
@@ -46,12 +47,47 @@ export function earliest(value: string | null | undefined): number | null {
   return Date.UTC(y, (m ?? 1) - 1, d ?? 1);
 }
 
-export function writerOf(song: Song, people: Catalogue['registries']['people']): Writer {
-  if (song.writing.category === 'cover') return 'cover';
+const WRITER_ORDER: Writer[] = ['john', 'paul', 'george', 'ringo'];
+/** Surnames as they appear in a printed credit line. */
+const CREDIT_SURNAME: Record<string, Writer> = {
+  lennon: 'john',
+  mccartney: 'paul',
+  harrison: 'george',
+  starkey: 'ringo',
+  starr: 'ringo',
+};
+
+/**
+ * The writers a mark is striped with, in canonical order. One entry means a solid colour.
+ *
+ * Normally this is the evidenced authorship: the primary writer where sources name one,
+ * otherwise every Beatle with a share. The exception is `category: "other"`, where the
+ * printed credit is itself the notable fact - What Goes On is the only Lennon-McCartney-
+ * Starkey song in the catalogue, and a solid red mark would hide that. There the credit
+ * line drives the stripe. Tallies still count `primary`, so the chart shows the credit
+ * while the counts follow the evidence.
+ */
+export function writersOf(song: Song, people: Catalogue['registries']['people']): Writer[] {
+  if (song.writing.category === 'cover') return ['cover'];
+
+  if (song.writing.category === 'other') {
+    const credit = song.writing.credit.toLowerCase();
+    const named = WRITER_ORDER.filter((w) =>
+      Object.entries(CREDIT_SURNAME).some(([surname, writer]) => writer === w && credit.includes(surname))
+    );
+    if (named.length > 1) return named;
+  }
+
   const primary = song.writing.shares.find((s) => s.primary);
-  if (!primary) return 'joint';
-  if (!people[primary.person]?.beatle) return 'cover';
-  return BEATLE_WRITER[primary.person] ?? 'joint';
+  if (primary) {
+    if (!people[primary.person]?.beatle) return ['cover'];
+    return [BEATLE_WRITER[primary.person] ?? 'cover'];
+  }
+
+  const shared = WRITER_ORDER.filter((w) =>
+    song.writing.shares.some((s) => people[s.person]?.beatle && BEATLE_WRITER[s.person] === w)
+  );
+  return shared.length ? shared : ['cover'];
 }
 
 export function buildRows(catalogue: Catalogue): Row[] {
@@ -67,7 +103,7 @@ export function buildRows(catalogue: Catalogue): Row[] {
 
   const rows: Row[] = [];
   for (const song of Object.values(songs)) {
-    const writer = writerOf(song, registries.people);
+    const writers = writersOf(song, registries.people);
     for (const master of song.masters) {
       const appearances = master.usedOn
         .map((releaseId) => ({
@@ -84,11 +120,11 @@ export function buildRows(catalogue: Catalogue): Row[] {
         title: song.title,
         masterLabel: song.masters.length > 1 ? master.label ?? master.id : null,
         multiMaster: song.masters.length > 1,
-        writer,
+        writers,
         writingStart: song.writing.written.start,
         sessions: [...master.sessions].sort(),
         appearances,
-        isGap: !song.writing.written.start && writer !== 'cover',
+        isGap: !song.writing.written.start && !writers.includes('cover'),
       });
     }
   }

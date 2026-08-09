@@ -380,9 +380,16 @@ implementation:
   every recording session, open ring on the release date. Three kinds of date, three marks,
   distinguishable without colour. Where a song appears on several releases the ring sits on
   the first.
-- **Jointly written Lennon–McCartney songs** — no primary in the sources — take a red/blue
-  barbershop stripe on the line and dots split at 45°, on the same diagonal. Not a gradient:
-  a blend goes muddy at a 2.5px stroke. Not grey: grey already means "cover".
+- **A song with more than one writer stripes at 45°** in each of their colours, with its
+  dots banded on the same diagonal. Two writers gives the red/blue diagonal split; three
+  gives three bands. Not a gradient: a blend goes muddy at a 2.5px stroke. Not grey: grey
+  already means "cover".
+- **Which writers get striped** is normally the evidenced authorship — the primary where
+  sources name one, otherwise every Beatle with a share. The exception is
+  `category: "other"`, where the *printed credit* drives the stripe, because there the
+  credit is the notable fact: *What Goes On* is the only Lennon–McCartney–Starkey song in
+  the catalogue and a solid red mark would hide that. Tallies always count `primary`, so
+  the chart can show the credit while the counts follow the evidence.
 - **Writing dates plot at the earliest possible day.** "Early 1962" is 1 January 1962. The
   mark means "no earlier than here", which is the only claim the data supports.
 - **No writing date → no terminal circle.** A dotted line fades in from the left and the

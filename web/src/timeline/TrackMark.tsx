@@ -1,27 +1,39 @@
 import { memo, useState } from 'react';
 import { motion } from 'motion/react';
 
-import type { Row, RowGeometry } from './layout';
+import type { Row, RowGeometry, Writer } from './layout';
 
 // One drawn master. Three kinds of date, three marks: filled circle for writing, small dots
 // for sessions, open rings for releases. Dotted appears exactly twice and never ambiguously
 // - to the left of the first session it means "writing date unknown", to the right of the
 // first ring it means "same tape, issued again".
+//
+// A song with more than one writer stripes at 45 degrees in each of their colours, and its
+// dots are banded on the same diagonal. Two writers gives the diagonal split; three gives
+// three bands. What Goes On, the only Lennon-McCartney-Starkey song, is the three-band case.
 
 const LANE_HEIGHT = 15;
 
-export const colourFor = (writer: Row['writer']) =>
-  writer === 'joint' ? 'url(#joint-stripe)' : `var(--w-${writer})`;
+/** Stable id for the pattern painting a given combination of writers. */
+export const stripeId = (writers: Writer[]) => `tl-stripe-${writers.join('-')}`;
 
-/** Paint servers can't be used for a stroke that needs a solid fallback, so joint gets blue. */
-const solidFor = (writer: Row['writer']) => (writer === 'joint' ? 'var(--w-paul)' : `var(--w-${writer})`);
+export const paintFor = (writers: Writer[]) =>
+  writers.length === 1 ? `var(--w-${writers[0]})` : `url(#${stripeId(writers)})`;
 
-function Dot({ cx, r, writer }: { cx: number; r: number; writer: Row['writer'] }) {
-  if (writer !== 'joint') return <circle cx={cx} cy={0} r={r} fill={colourFor(writer)} />;
+/** Paint servers cannot be used where a solid stroke is needed, so fall back to the first. */
+export const solidFor = (writers: Writer[]) => `var(--w-${writers[0]})`;
+
+/** A dot: solid for one writer, banded at 45 degrees for several. */
+function Dot({ cx, r, writers }: { cx: number; r: number; writers: Writer[] }) {
+  if (writers.length === 1) return <circle cx={cx} cy={0} r={r} fill={`var(--w-${writers[0]})`} />;
+  const band = (r * 2) / writers.length;
   return (
     <g transform={`translate(${cx} 0)`} clipPath={`url(#tl-clip-${r})`}>
-      <rect x={-r} y={-r} width={r * 2} height={r * 2} fill="var(--w-john)" />
-      <path d={`M ${-r} ${r} L ${r} ${-r} L ${r} ${r} Z`} fill="var(--w-paul)" />
+      <g transform="rotate(-45)">
+        {writers.map((w, i) => (
+          <rect key={w} x={-r + i * band} y={-r * 1.6} width={band} height={r * 3.2} fill={`var(--w-${w})`} />
+        ))}
+      </g>
     </g>
   );
 }
@@ -41,8 +53,8 @@ interface Props {
 function TrackMarkImpl({ row, geo, y, dimmed, suppressComposition, onHover, onSelect, reduceMotion }: Props) {
   // `:focus` does not reliably match on SVG shapes, so focus is tracked explicitly.
   const [focused, setFocused] = useState(false);
-  const colour = colourFor(row.writer);
-  const solid = solidFor(row.writer);
+  const paint = paintFor(row.writers);
+  const solid = solidFor(row.writers);
   const hitX = geo.x0 - 7;
   const hitWidth = Math.max(20, geo.xLastRelease + 7 - hitX);
   const label = `${row.title}${row.masterLabel ? `, ${row.masterLabel}` : ''}`;
@@ -63,14 +75,14 @@ function TrackMarkImpl({ row, geo, y, dimmed, suppressComposition, onHover, onSe
           x2={geo.x0}
           y1={0}
           y2={0}
-          stroke={`url(#tl-fade-${row.writer})`}
+          stroke={`url(#tl-fade-${row.writers[0]})`}
           strokeWidth={2.5}
           strokeDasharray="1 4"
           strokeLinecap="round"
         />
       )}
 
-      <line x1={geo.x0} x2={geo.xFirstRelease} y1={0} y2={0} stroke={colour} strokeWidth={2.5} />
+      <line x1={geo.x0} x2={geo.xFirstRelease} y1={0} y2={0} stroke={paint} strokeWidth={2.5} />
 
       {geo.rings.length > 1 && (
         <line
@@ -98,12 +110,12 @@ function TrackMarkImpl({ row, geo, y, dimmed, suppressComposition, onHover, onSe
             strokeLinejoin="round"
           />
         ) : (
-          <Dot cx={geo.x0} r={5.5} writer={row.writer} />
+          <Dot cx={geo.x0} r={5.5} writers={row.writers} />
         )
       )}
 
       {geo.sessions.map((cx, i) => (
-        <Dot key={i} cx={cx} r={3.5} writer={row.writer} />
+        <Dot key={i} cx={cx} r={3.5} writers={row.writers} />
       ))}
 
       {geo.rings.map((cx, i) => (

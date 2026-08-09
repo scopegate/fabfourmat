@@ -4,8 +4,8 @@ import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 
 import { artworkUrl, useCatalogue, useInstruments, usePeople, useStudios } from '../catalogue';
 import type { Release } from '../types';
-import { buildRows, domainOf, packRows, yearTicks, type Row } from './layout';
-import { LANE_HEIGHT, TrackMark, colourFor } from './TrackMark';
+import { buildRows, domainOf, packRows, yearTicks, type Row, type Writer } from './layout';
+import { LANE_HEIGHT, TrackMark, paintFor, stripeId } from './TrackMark';
 
 const BASE_WIDTH = 960;
 const PAD_L = 34;
@@ -13,7 +13,7 @@ const PAD_R = 40;
 const TOP_PAD = 30;
 const BOT_PAD = 18;
 
-const WRITERS: { key: Row['writer']; label: string }[] = [
+const WRITERS: { key: Writer; label: string }[] = [
   { key: 'john', label: 'John' },
   { key: 'paul', label: 'Paul' },
   { key: 'george', label: 'George' },
@@ -69,6 +69,15 @@ export default function Timeline() {
     if (drop === undefined) return TOP_PAD + geometry.get(row.key)!.row * LANE_HEIGHT;
     return height - BOT_PAD - 8 - (dropped.size - 1 - drop) * LANE_HEIGHT;
   };
+
+  // Every distinct multi-writer combination on screen needs its own stripe pattern.
+  const stripeCombos = useMemo(() => {
+    const seen = new Map<string, Writer[]>();
+    for (const row of rows) {
+      if (row.writers.length > 1) seen.set(row.writers.join('-'), row.writers);
+    }
+    return [...seen.values()];
+  }, [rows]);
 
   // A song's masters share one composition dot, drawn once by the first of them.
   const compositionOwner = useMemo(() => {
@@ -150,25 +159,31 @@ export default function Timeline() {
               }}
             >
               <defs>
-                <pattern
-                  id="joint-stripe"
-                  width={5}
-                  height={5}
-                  patternUnits="userSpaceOnUse"
-                  patternTransform="rotate(45)"
-                >
-                  <rect width={2.5} height={5} fill="var(--w-john)" />
-                  <rect x={2.5} width={2.5} height={5} fill="var(--w-paul)" />
-                </pattern>
+                {/* One pattern per combination of writers actually on screen. Bands are
+                    2.5px so the stripe still reads on a 2.5px stroke. */}
+                {stripeCombos.map((writers) => (
+                  <pattern
+                    key={writers.join('-')}
+                    id={stripeId(writers)}
+                    width={2.5 * writers.length}
+                    height={5}
+                    patternUnits="userSpaceOnUse"
+                    patternTransform="rotate(45)"
+                  >
+                    {writers.map((w, i) => (
+                      <rect key={w} x={i * 2.5} width={2.5} height={5} fill={`var(--w-${w})`} />
+                    ))}
+                  </pattern>
+                ))}
                 {[3.5, 5.5].map((r) => (
                   <clipPath key={r} id={`tl-clip-${r}`}>
                     <circle cx={0} cy={0} r={r} />
                   </clipPath>
                 ))}
-                {WRITERS.concat({ key: 'joint', label: 'Joint' }).map((w) => (
+                {WRITERS.map((w) => (
                   <linearGradient key={w.key} id={`tl-fade-${w.key}`}>
-                    <stop offset="0" stopColor={`var(--w-${w.key === 'joint' ? 'john' : w.key})`} stopOpacity={0} />
-                    <stop offset="1" stopColor={`var(--w-${w.key === 'joint' ? 'john' : w.key})`} stopOpacity={0.85} />
+                    <stop offset="0" stopColor={`var(--w-${w.key})`} stopOpacity={0} />
+                    <stop offset="1" stopColor={`var(--w-${w.key})`} stopOpacity={0.85} />
                   </linearGradient>
                 ))}
               </defs>
@@ -201,7 +216,7 @@ export default function Timeline() {
                       x2={geo.x0}
                       y1={0}
                       y2={Math.max(...ys) - top}
-                      stroke={colourFor(block[0].writer)}
+                      stroke={paintFor(block[0].writers)}
                       strokeWidth={2.5}
                       initial={false}
                       animate={{ y: top }}
@@ -344,14 +359,15 @@ function Panel({
   ];
   const unique = [...new Map(cites.map((c) => [`${c.source}|${c.locator ?? c.url ?? ''}`, c])).values()];
 
-  const written = row.writer === 'cover' && !row.writingStart ? 'out of scope (cover)' : row.writingStart ?? 'not established';
+  const isCover = row.writers.includes('cover');
+  const written = isCover && !row.writingStart ? 'out of scope (cover)' : row.writingStart ?? 'not established';
 
   return (
     <>
       <div className="tl-panel-head">
         <div>
           <h2>{song.title}</h2>
-          <p className="tl-who" style={{ color: `var(--w-${row.writer === 'joint' ? 'john' : row.writer})` }}>
+          <p className="tl-who" style={{ color: `var(--w-${row.writers[0]})` }}>
             {song.writing.credit}
           </p>
         </div>
