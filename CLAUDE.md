@@ -66,8 +66,12 @@ scripts/                # build/validation helpers
 
 `YYYY-MM-DD-<slug>.json`, using the **UK release date** and a kebab-case slug of the title.
 The date prefix makes the directory sort chronologically, which is the order the visualiser
-presents by default. Singles use the A-side title as the slug
-(`1963-08-23-she-loves-you.json`).
+presents by default. Singles use the A-side title with a `-single` suffix
+(`1963-08-23-she-loves-you-single.json`) — always, not only when it would collide, so the
+release type is readable from the path and there is no case-by-case judgement to make.
+
+The slug must equal the release `id`; the validator enforces both that and the date prefix
+against `releaseDate.value`.
 
 ## Data model
 
@@ -189,6 +193,7 @@ An array — songs were frequently recorded across multiple sessions, and the sp
     "takes": "1-9",
     "producer": "george-martin",
     "engineer": "norman-smith",
+    "secondEngineer": "richard-langham",
     "confidence": "documented",
     "cite": [{ "source": "lewisohn-sessions", "locator": "p. 24" }]
   }
@@ -306,10 +311,22 @@ node scripts/build-index.mjs
 ## Working on this repo
 
 - **One release per commit** when entering data, so a bad source can be reverted cleanly.
-- **Validate before committing.** `scripts/validate.mjs` should check: unique song ids,
-  every `ref` resolves, `shares` sum to 100, instruments and people exist in their
-  registries, every `cite.source` exists in `sources.json`, dates are ISO and within
-  1957–1970 for writing/recording and 1963–1970 for release.
+- **Validate before committing:**
+
+  ```bash
+  node scripts/validate.mjs
+  ```
+
+  It checks unique release and song ids, that every `ref` resolves *and points backwards in
+  time* (a ref to a song defined on a later release means the definition is in the wrong
+  file), controlled vocabularies, that people and instruments exist in their registries,
+  that every `cite.source` exists in `sources.json`, that `percent` values are all-or-none
+  and sum to 100, that at most one sharer is `primary`, that `confidence: "unknown"` really
+  does carry a null, that no session postdates its release or predates the song's writing,
+  and that covers are not credited to Beatles. Errors exit 1; warnings (missing artwork,
+  an uncited book page, an unreferenced person) do not. `--quiet` suppresses warnings.
+- **Keep the registries tight.** A person is added to `people.json` when a release actually
+  references them, not in advance — the validator warns about entries nothing points at.
 - **Artwork**: one front cover per release at `assets/artwork/<release-id>.jpg`, longest
   edge ~1400px. Record provenance in the release's `artwork` block. These are copyrighted
   covers used editorially — keep them low-res, keep the credit, and don't ship them as a

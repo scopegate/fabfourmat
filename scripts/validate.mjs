@@ -1,0 +1,397 @@
+#!/usr/bin/env node
+// Validates the release files against the rules in CLAUDE.md.
+// No dependencies. Exits 1 if any error is found; warnings do not fail the run.
+//
+//   node scripts/validate.mjs [--quiet]
+
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { join, dirname, basename } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const releasesDir = join(root, 'data', 'releases');
+
+const CONFIDENCE = ['documented', 'reported', 'disputed', 'unknown'];
+const PRECISION = ['day', 'month', 'year', 'decade'];
+const CATEGORY = ['lennon-mccartney', 'harrison', 'starkey', 'cover', 'other'];
+const RELEASE_TYPE = ['album', 'ep', 'single'];
+const ACTIVITY = ['basic track', 'overdub', 'vocal', 'mixing', 'remake'];
+const ROLE = ['beatle', 'guest', 'session', 'producer'];
+const REF_KEYS = ['ref', 'position', 'side', 'duration', 'note'];
+
+// The catalogue opens with the Love Me Do single and closes with Let It Be.
+const RELEASE_WINDOW = ['1962-10-01', '1970-12-31'];
+const SESSION_WINDOW = ['1957-01-01', '1970-12-31'];
+
+const issues = [];
+const err = (file, path, message) => issues.push({ level: 'error', file, path, message });
+const warn = (file, path, message) => issues.push({ level: 'warning', file, path, message });
+
+const isPartialDate = (v) => typeof v === 'string' && /^\d{4}(-\d{2}(-\d{2})?)?$/.test(v);
+const isFullDate = (v) => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v);
+const inWindow = (v, [lo, hi]) => v >= lo.slice(0, v.length) && v <= hi.slice(0, v.length);
+
+function readJson(path) {
+  try {
+    return JSON.parse(readFileSync(path, 'utf8'));
+  } catch (e) {
+    err(basename(path), '', `does not parse: ${e.message}`);
+    return null;
+  }
+}
+
+// ---------------------------------------------------------------- registries
+
+const people = readJson(join(root, 'data', 'people.json')) ?? {};
+const instruments = readJson(join(root, 'data', 'instruments.json')) ?? {};
+const sources = readJson(join(root, 'data', 'sources.json')) ?? {};
+
+const files = readdirSync(releasesDir)
+  .filter((f) => f.endsWith('.json'))
+  .sort();
+
+if (files.length === 0) err('data/releases', '', 'no release files found');
+
+// ------------------------------------------------------------------- helpers
+
+function checkPerson(file, path, id) {
+  if (typeof id !== 'string') return err(file, path, `person must be a string id, got ${JSON.stringify(id)}`);
+  if (!(id in people)) err(file, path, `person "${id}" is not in people.json`);
+}
+
+function checkConfidence(file, path, value) {
+  if (!CONFIDENCE.includes(value)) {
+    err(file, path, `confidence "${value}" is not one of ${CONFIDENCE.join(', ')}`);
+  }
+}
+
+function checkCite(file, path, cite, { required = true } = {}) {
+  if (!Array.isArray(cite)) {
+    if (required) err(file, path, 'missing cite array');
+    return;
+  }
+  if (required && cite.length === 0) err(file, path, 'cite array is empty');
+  cite.forEach((c, i) => {
+    const at = `${path}.cite[${i}]`;
+    if (!c || typeof c !== 'object') return err(file, at, 'citation must be an object');
+    if (!c.source) return err(file, at, 'citation has no source');
+    if (!(c.source in sources)) err(file, at, `source "${c.source}" is not in sources.json`);
+    const registered = sources[c.source];
+    if (registered?.type === 'website') {
+      if (!c.url) warn(file, at, `web source "${c.source}" cited without a specific url`);
+      if (!c.accessed) warn(file, at, `web source "${c.source}" cited without an accessed date`);
+      else if (!isFullDate(c.accessed)) err(file, at, `accessed "${c.accessed}" is not YYYY-MM-DD`);
+    }
+    if (registered?.type === 'book' && !c.locator) {
+      warn(file, at, `book source "${c.source}" cited without a page locator`);
+    }
+  });
+}
+
+// A dated, sourced value: { value | start/end, precision, confidence, cite }
+function checkDateBlock(file, path, block, { full = false, window = SESSION_WINDOW } = {}) {
+  if (!block || typeof block !== 'object') return err(file, path, 'missing date block');
+  checkConfidence(file, path, block.confidence);
+  checkCite(file, path, block.cite, { required: block.confidence !== 'unknown' });
+
+  const fields = 'value' in block ? ['value'] : ['start', 'end'];
+  for (const f of fields) {
+    const v = block[f];
+    if (v === null || v === undefined) {
+      if (block.confidence !== 'unknown' && f !== 'end') {
+        warn(file, `${path}.${f}`, `is null but confidence is "${block.confidence}" rather than "unknown"`);
+      }
+      continue;
+    }
+    const ok = full ? isFullDate(v) : isPartialDate(v);
+    if (!ok) {
+      err(file, `${path}.${f}`, `"${v}" is not ${full ? 'YYYY-MM-DD' : 'YYYY, YYYY-MM or YYYY-MM-DD'}`);
+      continue;
+    }
+    if (!inWindow(v, window)) {
+      err(file, `${path}.${f}`, `"${v}" falls outside ${window[0]}..${window[1]}`);
+    }
+  }
+
+  if (block.confidence === 'unknown') {
+    for (const f of fields) {
+      if (block[f] !== null && block[f] !== undefined) {
+        err(file, `${path}.${f}`, `confidence is "unknown" so the value must be null, got "${block[f]}"`);
+      }
+    }
+  }
+
+  if (block.precision !== null && block.precision !== undefined && !PRECISION.includes(block.precision)) {
+    err(file, `${path}.precision`, `"${block.precision}" is not one of ${PRECISION.join(', ')}`);
+  }
+  if (block.start && block.end && block.end < block.start) {
+    err(file, path, `end "${block.end}" precedes start "${block.start}"`);
+  }
+}
+
+// ---------------------------------------------------------------- validation
+
+const songHome = new Map(); // song id -> { file, releaseId, date }
+const songSessions = new Map(); // song id -> Set of recording dates
+const refs = []; // { file, path, id, date }
+const releaseIds = new Map();
+
+for (const filename of files) {
+  const file = `data/releases/${filename}`;
+  const release = readJson(join(releasesDir, filename));
+  if (!release) continue;
+
+  // -- filename must encode the release date and slug
+  const m = filename.match(/^(\d{4}-\d{2}-\d{2})-(.+)\.json$/);
+  if (!m) {
+    err(file, '', 'filename must be YYYY-MM-DD-<slug>.json');
+  } else {
+    const [, filedate, slug] = m;
+    if (release.id !== slug) err(file, 'id', `"${release.id}" does not match the filename slug "${slug}"`);
+    if (release.releaseDate?.value !== filedate) {
+      err(file, 'releaseDate.value', `"${release.releaseDate?.value}" does not match the filename date "${filedate}"`);
+    }
+  }
+
+  if (releaseIds.has(release.id)) {
+    err(file, 'id', `duplicate release id "${release.id}", also in ${releaseIds.get(release.id)}`);
+  } else {
+    releaseIds.set(release.id, file);
+  }
+
+  if (!RELEASE_TYPE.includes(release.type)) {
+    err(file, 'type', `"${release.type}" is not one of ${RELEASE_TYPE.join(', ')}`);
+  }
+  if (!release.title) err(file, 'title', 'missing');
+  if (!release.market) err(file, 'market', 'missing');
+
+  checkDateBlock(file, 'releaseDate', release.releaseDate, { full: true, window: RELEASE_WINDOW });
+  if (release.stereoReleaseDate) {
+    checkDateBlock(file, 'stereoReleaseDate', release.stereoReleaseDate, { full: true, window: RELEASE_WINDOW });
+  }
+  if (release.producer) checkPerson(file, 'producer', release.producer);
+
+  if (release.artwork?.file) {
+    if (!existsSync(join(root, release.artwork.file))) {
+      err(file, 'artwork.file', `"${release.artwork.file}" does not exist`);
+    }
+  } else {
+    warn(file, 'artwork', 'no artwork file yet');
+  }
+
+  const releaseDate = release.releaseDate?.value ?? '9999-99-99';
+
+  if (!Array.isArray(release.tracks) || release.tracks.length === 0) {
+    err(file, 'tracks', 'missing or empty');
+    continue;
+  }
+
+  const seen = new Map(); // "side:position" -> track label
+  release.tracks.forEach((track, i) => {
+    const path = `tracks[${i}]`;
+
+    const key = `${track.side ?? '-'}:${track.position}`;
+    if (seen.has(key)) err(file, path, `duplicate position ${key}, already used by ${seen.get(key)}`);
+    seen.set(key, track.ref ?? track.id ?? path);
+    if (!Number.isInteger(track.position)) err(file, `${path}.position`, 'missing or not an integer');
+
+    // -- reference to a song defined on an earlier release
+    if (track.ref) {
+      const extra = Object.keys(track).filter((k) => !REF_KEYS.includes(k));
+      if (extra.length) {
+        err(file, path, `ref carries fields that belong on the song: ${extra.join(', ')}`);
+      }
+      refs.push({ file, path, id: track.ref, date: releaseDate });
+      return;
+    }
+
+    // -- full song definition
+    if (!track.id) return err(file, `${path}.id`, 'missing (a track needs either id or ref)');
+    if (!track.title) err(file, `${path}.title`, 'missing');
+    if (songHome.has(track.id)) {
+      err(file, `${path}.id`, `song "${track.id}" is already defined in ${songHome.get(track.id).file}`);
+    } else {
+      songHome.set(track.id, { file, releaseId: release.id, date: releaseDate });
+    }
+    if (track.duration !== null && track.duration !== undefined && !Number.isInteger(track.duration)) {
+      err(file, `${path}.duration`, 'must be an integer number of seconds, or null');
+    }
+
+    // writing
+    const w = track.writing;
+    if (!w) {
+      err(file, `${path}.writing`, 'missing');
+    } else {
+      if (!CATEGORY.includes(w.category)) {
+        err(file, `${path}.writing.category`, `"${w.category}" is not one of ${CATEGORY.join(', ')}`);
+      }
+      if (!w.credit) err(file, `${path}.writing.credit`, 'missing');
+
+      if (!Array.isArray(w.shares) || w.shares.length === 0) {
+        err(file, `${path}.writing.shares`, 'missing or empty');
+      } else {
+        let primaries = 0;
+        const percents = [];
+        w.shares.forEach((s, j) => {
+          const sp = `${path}.writing.shares[${j}]`;
+          checkPerson(file, `${sp}.person`, s.person);
+          checkConfidence(file, sp, s.confidence);
+          checkCite(file, sp, s.cite);
+          if (s.primary === true) primaries += 1;
+          if (s.percent !== null && s.percent !== undefined) {
+            if (typeof s.percent !== 'number' || s.percent <= 0 || s.percent > 100) {
+              err(file, `${sp}.percent`, `"${s.percent}" must be a number in 1..100, or null`);
+            } else {
+              percents.push(s.percent);
+            }
+          }
+          if ((s.percent === null || s.percent === undefined) && !s.basis) {
+            warn(file, sp, 'has no percent and no basis, so records nothing about the contribution');
+          }
+        });
+        if (primaries > 1) {
+          err(file, `${path}.writing.shares`, `${primaries} sharers marked primary, at most one is allowed`);
+        }
+        if (percents.length) {
+          if (percents.length !== w.shares.length) {
+            err(file, `${path}.writing.shares`, 'percent is set on some shares but not all; set it on all or none');
+          } else {
+            const total = percents.reduce((a, b) => a + b, 0);
+            if (total !== 100) err(file, `${path}.writing.shares`, `percents sum to ${total}, not 100`);
+          }
+        }
+        // A cover whose sharers are all Beatles, or an original with none, is a miscategorisation.
+        const anyBeatle = w.shares.some((s) => people[s.person]?.beatle);
+        if (w.category === 'cover' && anyBeatle) {
+          err(file, `${path}.writing`, 'category is "cover" but a Beatle is listed as a writer');
+        }
+        if (w.category !== 'cover' && w.category !== 'other' && !anyBeatle) {
+          err(file, `${path}.writing`, `category is "${w.category}" but no Beatle is listed as a writer`);
+        }
+      }
+
+      if (w.written) checkDateBlock(file, `${path}.writing.written`, w.written);
+      else err(file, `${path}.writing.written`, 'missing (use nulls with confidence "unknown" if unestablished)');
+    }
+
+    // recording
+    if (!Array.isArray(track.recording) || track.recording.length === 0) {
+      err(file, `${path}.recording`, 'missing or empty');
+    } else {
+      const dates = new Set();
+      track.recording.forEach((r, j) => {
+        const rp = `${path}.recording[${j}]`;
+        checkDateBlock(file, rp, { value: r.date, precision: r.precision, confidence: r.confidence, cite: r.cite }, { full: true });
+        if (r.date) {
+          if (dates.has(r.date)) warn(file, rp, `duplicate session date "${r.date}"`);
+          dates.add(r.date);
+          if (r.date > releaseDate) err(file, `${rp}.date`, `session "${r.date}" postdates the release "${releaseDate}"`);
+        }
+        if (!ACTIVITY.includes(r.activity)) {
+          err(file, `${rp}.activity`, `"${r.activity}" is not one of ${ACTIVITY.join(', ')}`);
+        }
+        if (!r.studio) warn(file, `${rp}.studio`, 'missing');
+        if (r.producer) checkPerson(file, `${rp}.producer`, r.producer);
+        if (r.engineer) checkPerson(file, `${rp}.engineer`, r.engineer);
+        if (r.secondEngineer) checkPerson(file, `${rp}.secondEngineer`, r.secondEngineer);
+      });
+      songSessions.set(track.id, dates);
+
+      const written = track.writing?.written?.start;
+      const firstSession = [...dates].sort()[0];
+      if (written && firstSession && written.slice(0, 7) > firstSession.slice(0, 7)) {
+        err(file, path, `written "${written}" is after the first recording session "${firstSession}"`);
+      }
+    }
+
+    // personnel
+    if (!Array.isArray(track.personnel) || track.personnel.length === 0) {
+      err(file, `${path}.personnel`, 'missing or empty');
+    } else {
+      track.personnel.forEach((p, j) => {
+        const pp = `${path}.personnel[${j}]`;
+        checkPerson(file, `${pp}.person`, p.person);
+        checkConfidence(file, pp, p.confidence);
+        checkCite(file, pp, p.cite);
+        if (!Array.isArray(p.instruments) || p.instruments.length === 0) {
+          err(file, `${pp}.instruments`, 'missing or empty');
+        } else {
+          p.instruments.forEach((inst) => {
+            if (!(inst in instruments)) {
+              err(file, `${pp}.instruments`, `"${inst}" is not in instruments.json`);
+            }
+          });
+        }
+        if (p.role && !ROLE.includes(p.role)) {
+          err(file, `${pp}.role`, `"${p.role}" is not one of ${ROLE.join(', ')}`);
+        }
+        if (p.master) {
+          const dates = songSessions.get(track.id);
+          if (dates && !dates.has(p.master)) {
+            err(file, `${pp}.master`, `"${p.master}" is not one of this song's session dates`);
+          }
+        }
+      });
+    }
+  });
+}
+
+// -- refs resolve, and resolve backwards in time
+for (const { file, path, id, date } of refs) {
+  const home = songHome.get(id);
+  if (!home) {
+    err(file, path, `ref "${id}" does not resolve to any defined song`);
+  } else if (home.date > date) {
+    err(
+      file,
+      path,
+      `ref "${id}" points forward: the song is defined on ${home.releaseId} (${home.date}), ` +
+        `which is later than this release (${date}). Move the definition to the earlier release.`
+    );
+  }
+}
+
+// -- registry hygiene
+const usedPeople = new Set();
+for (const { file } of songHome.values()) void file;
+const walk = (node) => {
+  if (Array.isArray(node)) return node.forEach(walk);
+  if (node && typeof node === 'object') {
+    for (const [k, v] of Object.entries(node)) {
+      if (k === 'person' || k === 'producer' || k === 'engineer' || k === 'secondEngineer') {
+        if (typeof v === 'string') usedPeople.add(v);
+      } else walk(v);
+    }
+  }
+};
+for (const filename of files) {
+  const release = readJson(join(releasesDir, filename));
+  if (release) walk(release);
+}
+for (const id of Object.keys(people)) {
+  if (!usedPeople.has(id)) warn('data/people.json', id, 'registered but not referenced by any release');
+}
+
+// ------------------------------------------------------------------- reporting
+
+const quiet = process.argv.includes('--quiet');
+const errors = issues.filter((i) => i.level === 'error');
+const warnings = issues.filter((i) => i.level === 'warning');
+
+const render = (list) =>
+  list.forEach(({ level, file, path, message }) => {
+    const tag = level === 'error' ? 'ERROR' : 'warn ';
+    console.log(`${tag} ${file}${path ? ` ${path}` : ''}: ${message}`);
+  });
+
+render(errors);
+if (!quiet) render(warnings);
+
+const songCount = songHome.size;
+console.log(
+  `\n${files.length} releases, ${songCount} songs, ${refs.length} refs - ` +
+    `${errors.length} error${errors.length === 1 ? '' : 's'}, ` +
+    `${warnings.length} warning${warnings.length === 1 ? '' : 's'}`
+);
+
+process.exit(errors.length ? 1 : 0);

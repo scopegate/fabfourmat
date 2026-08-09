@@ -66,13 +66,6 @@
     "role": "session",
     "note": "Session drummer booked by George Martin for the 11 September 1962 session."
   },
-  "pete-best": {
-    "name": "Pete Best",
-    "beatle": false,
-    "pronouns": "he/him",
-    "note": "Drummer 1960-1962. Recorded at EMI in June 1962 but plays on nothing released in 1962-1970, so is marked beatle: false to keep the Beatle/guest split meaningful for the visualiser."
-  },
-
   "arthur-alexander": { "name": "Arthur Alexander", "beatle": false, "pronouns": "he/him" },
   "gerry-goffin": { "name": "Gerry Goffin", "beatle": false, "pronouns": "he/him" },
   "carole-king": { "name": "Carole King", "beatle": false, "pronouns": "she/her" },

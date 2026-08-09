@@ -92,6 +92,7 @@
           "takes": "1-9",
           "producer": "george-martin",
           "engineer": "norman-smith",
+          "secondEngineer": "richard-langham",
           "confidence": "documented",
           "notes": "The released master is take 1, with the count-in spliced on from take 9, which Martin considered especially spirited.",
           "cite": [
@@ -161,6 +162,7 @@
           "takes": "11",
           "producer": "george-martin",
           "engineer": "norman-smith",
+          "secondEngineer": "richard-langham",
           "confidence": "documented",
           "notes": null,
           "cite": [
@@ -237,6 +239,7 @@
           "takes": "3",
           "producer": "george-martin",
           "engineer": "norman-smith",
+          "secondEngineer": "richard-langham",
           "confidence": "documented",
           "notes": "Take 3 was the master. Cut during the evening session.",
           "cite": [
@@ -288,6 +291,7 @@
           "takes": "4",
           "producer": "george-martin",
           "engineer": "norman-smith",
+          "secondEngineer": "richard-langham",
           "confidence": "documented",
           "notes": "Four takes, the first proving the best. Cut during the evening session.",
           "cite": [
@@ -339,6 +343,7 @@
           "takes": "1",
           "producer": "george-martin",
           "engineer": "norman-smith",
+          "secondEngineer": "richard-langham",
           "confidence": "documented",
           "notes": "Recorded in a single take.",
           "cite": [
@@ -402,6 +407,7 @@
           "takes": null,
           "producer": "george-martin",
           "engineer": "norman-smith",
+          "secondEngineer": "richard-langham",
           "confidence": "documented",
           "notes": "Cut during the evening session.",
           "cite": [
@@ -477,6 +483,7 @@
           "takes": null,
           "producer": "george-martin",
           "engineer": "norman-smith",
+          "secondEngineer": "richard-langham",
           "confidence": "documented",
           "notes": null,
           "cite": [
@@ -528,6 +535,7 @@
           "takes": null,
           "producer": "george-martin",
           "engineer": "norman-smith",
+          "secondEngineer": "richard-langham",
           "confidence": "documented",
           "notes": "McCartney's lead vocal was double-tracked, during the morning session.",
           "cite": [
@@ -597,6 +605,7 @@
           "takes": "1-13",
           "producer": "george-martin",
           "engineer": "norman-smith",
+          "secondEngineer": "richard-langham",
           "confidence": "documented",
           "notes": "Ten takes of the backing, then Lennon overdubbed harmonica across takes 11 to 13; take 13 was the master. The first song attempted at the 10am start of the marathon session.",
           "cite": [
@@ -649,6 +658,7 @@
           "takes": "2",
           "producer": "george-martin",
           "engineer": "norman-smith",
+          "secondEngineer": "richard-langham",
           "confidence": "documented",
           "notes": "Held back to the very end of the ten-hour session because Martin knew Lennon's voice would not survive it. Lennon, who had arrived with a bad cold, was hoarse; a second take was attempted and abandoned because he had nothing left.",
           "cite": [
