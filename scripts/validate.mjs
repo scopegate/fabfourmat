@@ -184,8 +184,15 @@ for (const filename of files) {
 
   const releaseDate = release.releaseDate?.value ?? '9999-99-99';
 
+  // No `tracks` key at all means the track list has not been entered yet - a normal
+  // intermediate state, since release metadata usually lands first. An empty array means
+  // it was declared and left blank, which is a mistake.
+  if (release.tracks === undefined) {
+    warn(file, 'tracks', 'not entered yet - release metadata only');
+    continue;
+  }
   if (!Array.isArray(release.tracks) || release.tracks.length === 0) {
-    err(file, 'tracks', 'missing or empty');
+    err(file, 'tracks', 'declared but empty; omit the key entirely for a release still being entered');
     continue;
   }
 

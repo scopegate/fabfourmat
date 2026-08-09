@@ -442,9 +442,26 @@ web/
     types.ts                # hand-maintained mirror of the JSON schema
     catalogue.tsx           # one fetch, context, registry lookups
     hooks/scroll.ts         # page progress, element progress, scroll direction
-    routes/Chronology.tsx   # the release-by-release spine
+    timeline/
+      layout.ts             # rows, scales, lane packing - pure, no React
+      TrackMark.tsx         # one drawn master
+      Timeline.tsx          # the view: plot, rail, panel, gaps toggle, zoom
+      timeline.css
+    routes/Chronology.tsx   # the release-by-release list
     routes/ReleaseView.tsx  # tracks, expandable to writing/sessions/personnel/citations
 ```
+
+Routes: `/` is the timeline, `/releases` the list, `/release/:id` the detail. The list and
+detail pages are the **table-view twin** the timeline leans on — every value in the chart is
+also readable as text with its citation, so the chart is a way in rather than the only way.
+
+`layout.ts` holds the geometry as pure functions precisely so the packing can be reasoned
+about without rendering. If a mark lands in the wrong place, that is where to look.
+
+Two SVG gotchas already paid for, so don't undo them: `:focus` and `:focus-visible` do not
+reliably match on SVG shapes here, so `TrackMark` tracks focus itself and styles
+`[data-focused]`; and the scroll container needs an explicit `max-width: 100%` or the wide
+plot pushes the whole page sideways instead of scrolling inside its box.
 
 ```bash
 npm --prefix web run dev

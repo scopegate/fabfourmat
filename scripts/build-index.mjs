@@ -31,7 +31,7 @@ raw.sort((a, b) => (a.releaseDate?.value ?? '').localeCompare(b.releaseDate?.val
 //    chases a reference across files; it does one lookup.
 const songs = {};
 for (const release of raw) {
-  for (const track of release.tracks) {
+  for (const track of release.tracks ?? []) {
     if (track.ref) continue;
     const { position, side, ...song } = track;
     songs[song.id] = { ...song, homeReleaseId: release.id, appearsOn: [] };
@@ -80,7 +80,9 @@ function rollUp(tracks) {
 }
 
 const releases = raw.map((release) => {
-  const tracks = release.tracks.map((track) => {
+  // A release whose tracks have not been entered yet is a stub, not an error: metadata
+  // often lands before the track list. validate.mjs is where that gets reported.
+  const tracks = (release.tracks ?? []).map((track) => {
     const id = track.ref ?? track.id;
     const song = songs[id];
     if (!song) throw new Error(`${release.id}: ref "${id}" does not resolve - run validate.mjs`);

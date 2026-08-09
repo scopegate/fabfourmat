@@ -1,0 +1,148 @@
+import { memo, useState } from 'react';
+import { motion } from 'motion/react';
+
+import type { Row, RowGeometry } from './layout';
+
+// One drawn master. Three kinds of date, three marks: filled circle for writing, small dots
+// for sessions, open rings for releases. Dotted appears exactly twice and never ambiguously
+// - to the left of the first session it means "writing date unknown", to the right of the
+// first ring it means "same tape, issued again".
+
+const LANE_HEIGHT = 15;
+
+export const colourFor = (writer: Row['writer']) =>
+  writer === 'joint' ? 'url(#joint-stripe)' : `var(--w-${writer})`;
+
+/** Paint servers can't be used for a stroke that needs a solid fallback, so joint gets blue. */
+const solidFor = (writer: Row['writer']) => (writer === 'joint' ? 'var(--w-paul)' : `var(--w-${writer})`);
+
+function Dot({ cx, r, writer }: { cx: number; r: number; writer: Row['writer'] }) {
+  if (writer !== 'joint') return <circle cx={cx} cy={0} r={r} fill={colourFor(writer)} />;
+  return (
+    <g transform={`translate(${cx} 0)`} clipPath={`url(#tl-clip-${r})`}>
+      <rect x={-r} y={-r} width={r * 2} height={r * 2} fill="var(--w-john)" />
+      <path d={`M ${-r} ${r} L ${r} ${-r} L ${r} ${r} Z`} fill="var(--w-paul)" />
+    </g>
+  );
+}
+
+interface Props {
+  row: Row;
+  geo: RowGeometry;
+  y: number;
+  dimmed: boolean;
+  /** Suppress the composition mark: a sibling master draws it once for the whole song. */
+  suppressComposition: boolean;
+  onHover: (row: Row | null, geo: RowGeometry, y: number) => void;
+  onSelect: (row: Row) => void;
+  reduceMotion: boolean;
+}
+
+function TrackMarkImpl({ row, geo, y, dimmed, suppressComposition, onHover, onSelect, reduceMotion }: Props) {
+  // `:focus` does not reliably match on SVG shapes, so focus is tracked explicitly.
+  const [focused, setFocused] = useState(false);
+  const colour = colourFor(row.writer);
+  const solid = solidFor(row.writer);
+  const hitX = geo.x0 - 7;
+  const hitWidth = Math.max(20, geo.xLastRelease + 7 - hitX);
+  const label = `${row.title}${row.masterLabel ? `, ${row.masterLabel}` : ''}`;
+
+  return (
+    <motion.g
+      className="tl-lane"
+      data-gap={row.isGap || undefined}
+      data-dim={dimmed || undefined}
+      initial={false}
+      animate={{ y }}
+      transition={reduceMotion ? { duration: 0 } : { type: 'spring', stiffness: 260, damping: 32 }}
+    >
+      {!row.writingStart && (
+        <line
+          className="tl-stub"
+          x1={geo.xLead}
+          x2={geo.x0}
+          y1={0}
+          y2={0}
+          stroke={`url(#tl-fade-${row.writer})`}
+          strokeWidth={2.5}
+          strokeDasharray="1 4"
+          strokeLinecap="round"
+        />
+      )}
+
+      <line x1={geo.x0} x2={geo.xFirstRelease} y1={0} y2={0} stroke={colour} strokeWidth={2.5} />
+
+      {geo.rings.length > 1 && (
+        <line
+          className="tl-reissue"
+          x1={geo.xFirstRelease}
+          x2={geo.xLastRelease}
+          y1={0}
+          y2={0}
+          stroke={solid}
+          strokeWidth={2}
+          strokeDasharray="2 4"
+          strokeLinecap="round"
+          strokeOpacity={0.85}
+        />
+      )}
+
+      {!suppressComposition && row.writingStart && (
+        geo.offScale ? (
+          <path
+            d={`M ${geo.x0 + 7} -5.5 L ${geo.x0 + 0.5} 0 L ${geo.x0 + 7} 5.5`}
+            fill="none"
+            stroke={solid}
+            strokeWidth={2.5}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        ) : (
+          <Dot cx={geo.x0} r={5.5} writer={row.writer} />
+        )
+      )}
+
+      {geo.sessions.map((cx, i) => (
+        <Dot key={i} cx={cx} r={3.5} writer={row.writer} />
+      ))}
+
+      {geo.rings.map((cx, i) => (
+        <circle key={i} cx={cx} cy={0} r={5} fill="var(--tl-surface)" stroke={solid} strokeWidth={2.5} />
+      ))}
+
+      {/* The mark's own extent, deliberately excluding the dotted lead-in: that stub is a
+          statement about what we don't know, not something to aim at. */}
+      <rect
+        className="tl-hit"
+        data-focused={focused || undefined}
+        x={hitX}
+        y={-LANE_HEIGHT / 2}
+        width={hitWidth}
+        height={LANE_HEIGHT}
+        tabIndex={0}
+        role="button"
+        aria-label={label}
+        onPointerEnter={() => onHover(row, geo, y)}
+        onPointerLeave={() => onHover(null, geo, y)}
+        onFocus={() => {
+          setFocused(true);
+          onHover(row, geo, y);
+        }}
+        onBlur={() => {
+          setFocused(false);
+          onHover(null, geo, y);
+        }}
+        onClick={() => onSelect(row)}
+        onKeyDown={(e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            onSelect(row);
+          }
+        }}
+      />
+    </motion.g>
+  );
+}
+
+export const TrackMark = memo(TrackMarkImpl);
+export { LANE_HEIGHT };

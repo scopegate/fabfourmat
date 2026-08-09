@@ -18,7 +18,7 @@ function Chrome() {
         <Link to="/" className="wordmark">
           fabfourmat
         </Link>
-        <span className="chrome-note">scaffold — no design applied yet</span>
+        <span className="chrome-note">1962–1970 · written, recorded, released</span>
       </motion.header>
       <motion.div className="progress" style={{ scaleX: progress }} aria-hidden />
     </>

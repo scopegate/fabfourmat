@@ -1,0 +1,298 @@
+/* Timeline view. Writer identity is carried by hue, so every mark that uses one also has
+   its name in the legend, the hover popover and the panel - colour never carries it alone. */
+
+:root {
+  --w-john: #e34948;
+  --w-paul: #2a78d6;
+  --w-george: #008300;
+  --w-ringo: #eda100;
+  --w-cover: #9aa2a8;
+  --w-joint: #e34948;
+  --tl-surface: #fbfcfc;
+  --tl-flag: #b8501f;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --w-john: #e66767;
+    --w-paul: #3987e5;
+    --w-george: #1a9e1a;
+    --w-ringo: #c98500;
+    --w-cover: #6d757c;
+    --w-joint: #e66767;
+    --tl-surface: #15181b;
+    --tl-flag: #e0865c;
+  }
+}
+
+.tl {
+  max-width: 82rem;
+  margin: 0 auto;
+  padding: 1rem clamp(0.75rem, 3vw, 2rem) 4rem;
+}
+
+.tl-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  margin-bottom: 1.25rem;
+}
+
+.tl-head h1 {
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin: 0 0 0.35rem;
+}
+
+.tl-sub {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.tl-controls { display: flex; align-items: center; gap: 0.75rem; }
+
+.tl-toggle {
+  font: 500 0.6875rem/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: none;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  padding: 0.45rem 0.65rem;
+  cursor: pointer;
+}
+
+.tl-toggle[aria-pressed='true'] { color: var(--tl-flag); border-color: var(--tl-flag); }
+
+.tl-zoom {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font: 500 0.6875rem/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.tl-zoom input { width: 7rem; accent-color: var(--accent); }
+
+.tl-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.9rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+.tl-legend li { display: inline-flex; align-items: center; gap: 0.35rem; }
+.tl-swatch { width: 10px; height: 10px; border-radius: 50%; }
+
+.tl { overflow-x: hidden; }
+.tl-stage { display: flex; align-items: flex-start; gap: 1rem; }
+.tl-plot-wrap { flex: 1 1 auto; min-width: 0; max-width: 100%; }
+
+.tl-scroller {
+  position: relative;
+  /* The plot scrolls inside this box. Without the width cap the wide SVG pushes the page
+     itself sideways, which is the one thing a scroll container exists to prevent. */
+  max-width: 100%;
+  overflow-x: auto;
+  /* Native horizontal scrolling: the browser keeps momentum, and a vertical drag still
+     scrolls the page through the gesture. */
+  touch-action: pan-x pan-y;
+  overscroll-behavior-x: contain;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--tl-surface);
+}
+
+.tl-plot { display: block; }
+
+.tl-grid { stroke: var(--rule); stroke-width: 1; }
+
+.tl-axis {
+  font: 500 10px ui-monospace, SFMono-Regular, Menlo, monospace;
+  fill: var(--muted);
+  letter-spacing: 0.08em;
+}
+
+.tl-lane [data-dim],
+.tl-lane[data-dim] { opacity: 0.16; }
+.tl-lane, .tl-stem { transition: opacity 200ms ease; }
+.tl-stem[data-dim] { opacity: 0.16; }
+
+.tl-hit { fill: transparent; cursor: pointer; outline: none; }
+/* The UA draws a thick amber outline:auto on focused SVG shapes, which reads as an error
+   state and swamps a 2.5px mark. Neither :focus nor :focus-visible matches reliably on SVG
+   shapes here, so the component sets data-focused itself. */
+/* Ink, not the accent: the app accent is a rust that sits too close to John's red, and any
+   writer hue would read as a claim about authorship. */
+.tl-hit[data-focused] { stroke: var(--ink); stroke-width: 2; }
+
+/* "Show gaps" inverts the emphasis: songs whose writing date was never established come
+   forward, everything settled recedes. Covers are excluded - out of scope, not a gap. */
+.tl-plot[data-gaps] .tl-lane:not([data-gap]) { opacity: 0.12; }
+.tl-plot[data-gaps] .tl-lane[data-gap] .tl-stub { stroke: var(--tl-flag); }
+
+.tl-pop {
+  position: absolute;
+  pointer-events: none;
+  transform: translate(-50%, -145%);
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.35rem 0.5rem;
+  border-radius: 4px;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+/* -- rail: detached from the axis, evenly spaced, artwork-led ------------------ */
+
+.tl-rail {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1.5rem 0 0;
+}
+
+.tl-sleeve {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  width: 120px;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.tl-art {
+  width: 120px;
+  height: 120px;
+  display: grid;
+  place-items: center;
+  border-radius: 3px;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+  overflow: hidden;
+  font-size: 0.625rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  transition: box-shadow 180ms ease, transform 180ms ease;
+}
+
+.tl-art img { width: 100%; height: 100%; object-fit: cover; }
+
+.tl-sleeve[aria-pressed='true'] .tl-art {
+  box-shadow: 0 0 0 2px var(--ink);
+  transform: translateY(-2px);
+}
+
+.tl-sleeve-name {
+  font-size: 0.8125rem;
+  line-height: 1.2;
+  text-align: center;
+  color: var(--ink);
+}
+
+.tl-sleeve[aria-pressed='true'] .tl-sleeve-name { font-weight: 600; }
+
+.tl-sleeve-date {
+  font: 500 0.6875rem/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: var(--muted);
+}
+
+/* -- panel --------------------------------------------------------------------- */
+
+.tl-panel {
+  flex: 0 0 20rem;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--tl-surface);
+  padding: 1rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.tl-panel-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem; }
+.tl-panel h2 { margin: 0 0 0.15rem; font-size: 1.0625rem; color: var(--ink); letter-spacing: -0.015em; }
+.tl-who { margin: 0 0 0.75rem; font: 500 0.75rem/1 ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+.tl-close {
+  background: none;
+  border: 0;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 0 0.25rem;
+}
+
+.tl-master {
+  margin: 0 0 0.75rem;
+  font-size: 0.8125rem;
+  color: var(--ink);
+  border-left: 2px solid var(--rule);
+  padding-left: 0.5rem;
+}
+
+.tl-panel dl { display: grid; grid-template-columns: 5.5rem 1fr; gap: 0.4rem 0.75rem; margin: 0 0 0.75rem; }
+
+.tl-panel dt {
+  font: 500 0.625rem/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.tl-panel dd { margin: 0; display: grid; gap: 0.3rem; color: var(--ink); }
+.tl-panel dd em { color: var(--muted); font-style: normal; }
+
+.tl-confidence {
+  margin-left: 0.4rem;
+  font-size: 0.625rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  padding: 0.05rem 0.3rem;
+}
+
+.tl-confidence[data-level='disputed'],
+.tl-confidence[data-level='unknown'] { color: var(--tl-flag); border-color: currentColor; }
+
+.tl-note { margin: 0 0 0.75rem; }
+
+.tl-cites {
+  list-style: none;
+  margin: 0;
+  padding: 0.5rem 0 0;
+  border-top: 1px dashed var(--rule);
+  font-size: 0.75rem;
+}
+
+.tl-cites a { color: inherit; }
+
+@media (max-width: 60rem) {
+  .tl-stage { flex-direction: column; }
+  .tl-panel { flex: 1 1 auto; width: 100%; max-height: none; }
+  .tl-art, .tl-sleeve { width: 96px; }
+  .tl-art { height: 96px; }
+}
