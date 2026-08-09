@@ -38,6 +38,12 @@ recorded on every release so they can be layered in later without a migration.
 `Let It Be` (1970-05-08) closes the window. *Anthology*-era material and 1994+ releases are
 out of scope.
 
+The window opens at the **`Love Me Do` single, 1962-10-05**, not 1963. Four of the fourteen
+tracks on *Please Please Me* had already been issued on the first two singles, and the
+"define each song at its earliest UK release" rule below only holds if those singles are in
+the dataset. The 1962 single is flagged in its own `notes` as sitting outside the headline
+1963–1970 window.
+
 ## Repository layout
 
 ```
@@ -99,7 +105,9 @@ Songs recur across releases (a single's A-side later appearing on an LP or a com
 and duplicating them would guarantee drift. So:
 
 - A song is defined **once**, in the file for its **earliest UK release**.
-- Every later appearance is `{ "ref": "<song-id>", "position": n }` — nothing else.
+- Every later appearance is a ref: `{ "ref": "<song-id>", "position": n, "side": "B" }`,
+  plus `duration` and a `note` where this release's version differs from the one at the
+  song's home. No other fields — anything else belongs on the song.
 - `data/index.json` resolves refs so the visualiser never has to.
 
 ```jsonc
@@ -123,14 +131,16 @@ and duplicating them would guarantee drift. So:
   "category": "lennon-mccartney",     // lennon-mccartney | harrison | starkey | cover | other
   "credit": "Lennon-McCartney",       // the credit as printed on the release
   "shares": [
-    { "person": "paul-mccartney", "percent": 80, "confidence": "reported",
+    { "person": "paul-mccartney", "primary": true, "percent": 80,
+      "basis": "Verse and chorus.", "confidence": "reported",
       "cite": [{ "source": "miles-many-years", "locator": "p. 93" }] },
-    { "person": "john-lennon", "percent": 20, "confidence": "reported",
+    { "person": "john-lennon", "primary": false, "percent": 20,
+      "basis": "Middle eight.", "confidence": "reported",
       "cite": [{ "source": "miles-many-years", "locator": "p. 93" }] }
   ],
   "written": {
     "start": "1962-09", "end": "1962-10",
-    "precision": "month",             // day | month | year | decade
+    "precision": "month",             // day | month | year | decade; describes `start`
     "circa": true,
     "confidence": "reported",
     "cite": [{ "source": "miles-many-years", "locator": "p. 93" }]
@@ -141,9 +151,21 @@ and duplicating them would guarantee drift. So:
 
 Rules:
 
-- `percent` values in `shares` must sum to 100. When the split is genuinely unknown but
-  joint, use 50/50 with `confidence: "disputed"` and say so in `notes` — do not present a
-  guess as documented.
+- **`primary` is the field the visualiser counts on**, not `percent`. "How many songs did
+  John write on *Sgt. Pepper*" is answered by `shares[].primary`, which sources actually
+  support ("principally a Lennon composition", "that's Paul's song"). Exactly one sharer
+  may be `primary: true`; set none if the sources say it was genuinely even.
+- `percent` is the optional finer layer and is usually `null`. Set it only when a source
+  apportions the song numerically or unambiguously (a sole writer is 100). When present
+  across a song's shares it must sum to 100. Never derive a percentage from a qualitative
+  description — put the description in `basis` and leave `percent` null.
+- Do not use 50/50 to mean "unknown". For an outside writing partnership where no source
+  breaks the contribution down, 50/50 is the conventional credit and is fine, but say so in
+  `notes`. For Lennon and McCartney, where the split is the interesting question, an
+  unsourced 50/50 is a fabrication — use nulls and `confidence: "disputed"`.
+- List a person in `shares` only where a source evidences their contribution. A remark like
+  "it was mainly his" implies someone else had a hand in it but does not establish who or
+  what; that belongs in `notes`, not in a share.
 - `category: "cover"` covers **everything written by non-Beatles**, per the brief. The
   actual writers still go in `shares` (with `person` entries in `people.json` marked
   `beatle: false`), so "who wrote *Twist and Shout*" is still answerable.
@@ -194,6 +216,29 @@ full span on drill-down.
 - Uncredited session players (the *Eleanor Rigby* string octet, the *A Day in the Life*
   orchestra) get a single entry with `person` pointing at a group record in `people.json`
   and a `notes` string naming individuals where known.
+
+### Multiple masters
+
+Some songs exist as more than one released recording — most notoriously *Love Me Do*, where
+the single carries the 4 September 1962 take with Starr drumming and the album carries the
+11 September remake with session drummer Andy White, Starr demoted to tambourine.
+
+The song is still defined once. To disambiguate:
+
+- Every session goes in `recording`, with `notes` saying which master it produced.
+- `personnel` entries that differ between masters carry `"master": "<session date>"`. An
+  entry with no `master` applies to all of them.
+- The ref on the later release carries a `note` saying which master that release uses.
+
+Do not split the song into two records. The question "who played on *Love Me Do*" has two
+answers and the data should say so.
+
+### Release-level fields
+
+Beyond the block above: `producer` (person id), `sleeveNotes` (string),
+`catalogueNumbers` (`{ "mono": …, "stereo": … }` — `catalogueNumber` remains the primary
+one for display), and `stereoReleaseDate` as a full date object where the stereo pressing
+came out separately, as it did for *Please Please Me*.
 
 ### `data/people.json`
 

@@ -1,0 +1,234 @@
+{
+  "id": "please-please-me-single",
+  "title": "Please Please Me",
+  "type": "single",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1963-01-11",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      { "source": "wikipedia", "locator": "Please Please Me (song)", "url": "https://en.wikipedia.org/wiki/Please_Please_Me_(song)", "accessed": "2026-08-09" }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "R 4983",
+  "catalogueNumbers": { "mono": "R 4983" },
+  "artwork": null,
+  "notes": "Shares a title with the album released ten weeks later; the release ids are 'please-please-me-single' and 'please-please-me' respectively.",
+  "tracks": [
+    {
+      "id": "please-please-me",
+      "position": 1,
+      "side": "A",
+      "title": "Please Please Me",
+      "duration": 120,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": 100,
+            "basis": "'he wrote the song alone'.",
+            "confidence": "reported",
+            "cite": [
+              { "source": "wikipedia", "locator": "Please Please Me (song)", "url": "https://en.wikipedia.org/wiki/Please_Please_Me_(song)", "accessed": "2026-08-09" }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1962-06",
+          "end": "1962-06",
+          "precision": "month",
+          "circa": false,
+          "confidence": "reported",
+          "cite": [
+            { "source": "wikipedia", "locator": "Please Please Me (song)", "url": "https://en.wikipedia.org/wiki/Please_Please_Me_(song)", "accessed": "2026-08-09" }
+          ]
+        },
+        "notes": "Written in Liverpool. Lennon: 'I remember the day I wrote it, I heard Roy Orbison doing Only the Lonely, or something.'"
+      },
+      "recording": [
+        {
+          "date": "1962-09-11",
+          "precision": "day",
+          "studio": "EMI Studios, Abbey Road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "reported",
+          "notes": "A faster-tempo version, not the released master.",
+          "cite": [
+            { "source": "wikipedia", "locator": "Please Please Me (song)", "url": "https://en.wikipedia.org/wiki/Please_Please_Me_(song)", "accessed": "2026-08-09" }
+          ]
+        },
+        {
+          "date": "1962-11-26",
+          "precision": "day",
+          "studio": "EMI Studios, Abbey Road",
+          "room": null,
+          "activity": "remake",
+          "takes": "18",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "The released master. Martin told the group at the end of the session that they had just made their first number one.",
+          "cite": [
+            { "source": "wikipedia", "locator": "Please Please Me (song)", "url": "https://en.wikipedia.org/wiki/Please_Please_Me_(song)", "accessed": "2026-08-09" }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": ["lead-vocal", "rhythm-guitar", "harmonica"],
+          "confidence": "documented",
+          "cite": [
+            { "source": "wikipedia", "locator": "Please Please Me (song)", "url": "https://en.wikipedia.org/wiki/Please_Please_Me_(song)", "accessed": "2026-08-09" }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": ["harmony-vocal", "bass-guitar"],
+          "confidence": "documented",
+          "cite": [
+            { "source": "wikipedia", "locator": "Please Please Me (song)", "url": "https://en.wikipedia.org/wiki/Please_Please_Me_(song)", "accessed": "2026-08-09" }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": ["backing-vocal", "lead-guitar"],
+          "confidence": "documented",
+          "cite": [
+            { "source": "wikipedia", "locator": "Please Please Me (song)", "url": "https://en.wikipedia.org/wiki/Please_Please_Me_(song)", "accessed": "2026-08-09" }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": ["drums"],
+          "confidence": "documented",
+          "cite": [
+            { "source": "wikipedia", "locator": "Please Please Me (song)", "url": "https://en.wikipedia.org/wiki/Please_Please_Me_(song)", "accessed": "2026-08-09" }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ask-me-why",
+      "position": 2,
+      "side": "B",
+      "title": "Ask Me Why",
+      "duration": 144,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'principally a John Lennon composition'; McCartney: 'It was mostly John's.'",
+            "confidence": "reported",
+            "cite": [
+              { "source": "wikipedia", "locator": "Ask Me Why", "url": "https://en.wikipedia.org/wiki/Ask_Me_Why", "accessed": "2026-08-09" }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "McCartney: 'It was John's original idea and we both sat down and wrote it together, just did a job on it.'",
+            "confidence": "reported",
+            "cite": [
+              { "source": "wikipedia", "locator": "Ask Me Why", "url": "https://en.wikipedia.org/wiki/Ask_Me_Why", "accessed": "2026-08-09" }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1962-01",
+          "end": "1962-04",
+          "precision": "month",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Sourced as 'early 1962'; the month range is this project's reading of that phrase.",
+          "cite": [
+            { "source": "wikipedia", "locator": "Ask Me Why", "url": "https://en.wikipedia.org/wiki/Ask_Me_Why", "accessed": "2026-08-09" }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1962-06-06",
+          "precision": "day",
+          "studio": "EMI Studios, Abbey Road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": null,
+          "confidence": "reported",
+          "notes": "Pete Best on drums. Deemed unsuitable for release and not the master.",
+          "cite": [
+            { "source": "wikipedia", "locator": "Ask Me Why", "url": "https://en.wikipedia.org/wiki/Ask_Me_Why", "accessed": "2026-08-09" }
+          ]
+        },
+        {
+          "date": "1962-11-26",
+          "precision": "day",
+          "studio": "EMI Studios, Abbey Road",
+          "room": null,
+          "activity": "remake",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "The released master, with Starr on drums. Recorded at the same session as the Please Please Me A-side.",
+          "cite": [
+            { "source": "wikipedia", "locator": "Ask Me Why", "url": "https://en.wikipedia.org/wiki/Ask_Me_Why", "accessed": "2026-08-09" }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": ["lead-vocal", "acoustic-guitar"],
+          "confidence": "documented",
+          "cite": [
+            { "source": "wikipedia", "locator": "Ask Me Why", "url": "https://en.wikipedia.org/wiki/Ask_Me_Why", "accessed": "2026-08-09" }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": ["bass-guitar", "backing-vocal"],
+          "confidence": "documented",
+          "cite": [
+            { "source": "wikipedia", "locator": "Ask Me Why", "url": "https://en.wikipedia.org/wiki/Ask_Me_Why", "accessed": "2026-08-09" }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": ["lead-guitar", "backing-vocal"],
+          "confidence": "documented",
+          "cite": [
+            { "source": "wikipedia", "locator": "Ask Me Why", "url": "https://en.wikipedia.org/wiki/Ask_Me_Why", "accessed": "2026-08-09" }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": ["drums"],
+          "confidence": "documented",
+          "cite": [
+            { "source": "wikipedia", "locator": "Ask Me Why", "url": "https://en.wikipedia.org/wiki/Ask_Me_Why", "accessed": "2026-08-09" }
+          ]
+        }
+      ],
+      "notes": null
+    }
+  ]
+}

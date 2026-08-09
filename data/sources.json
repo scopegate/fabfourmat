@@ -32,6 +32,12 @@
     "url": "https://www.beatlesbible.com/",
     "note": "Secondary, but thorough and itself sourced. Always record the specific page URL and an accessed date."
   },
+  "jpgr": {
+    "type": "website",
+    "title": "Graham Calkin's Beatles Pages",
+    "url": "https://www.jpgr.co.uk/",
+    "note": "UK discography detail - catalogue numbers, pressing variants, separate mono and stereo release dates. Strong on the artefacts, thin on personnel."
+  },
   "wikipedia": {
     "type": "website",
     "title": "Wikipedia",

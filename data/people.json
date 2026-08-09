@@ -29,6 +29,7 @@
     "born": "1940-07-07",
     "note": "Songwriting credits appear as 'Richard Starkey'; the writing category is 'starkey'."
   },
+
   "george-martin": {
     "name": "George Martin",
     "beatle": false,
@@ -44,5 +45,53 @@
     "born": "1923-02-22",
     "died": "2008-03-03",
     "note": "Balance engineer, 1962 to Rubber Soul."
+  },
+  "richard-langham": {
+    "name": "Richard Langham",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Second engineer, 11 February 1963 session."
+  },
+  "stuart-eltham": {
+    "name": "Stuart Eltham",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Balance engineer, 20 February 1963 overdub session."
+  },
+
+  "andy-white": {
+    "name": "Andy White",
+    "beatle": false,
+    "pronouns": "he/him",
+    "role": "session",
+    "note": "Session drummer booked by George Martin for the 11 September 1962 session."
+  },
+  "pete-best": {
+    "name": "Pete Best",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Drummer 1960-1962. Recorded at EMI in June 1962 but plays on nothing released in 1962-1970, so is marked beatle: false to keep the Beatle/guest split meaningful for the visualiser."
+  },
+
+  "arthur-alexander": { "name": "Arthur Alexander", "beatle": false, "pronouns": "he/him" },
+  "gerry-goffin": { "name": "Gerry Goffin", "beatle": false, "pronouns": "he/him" },
+  "carole-king": { "name": "Carole King", "beatle": false, "pronouns": "she/her" },
+  "luther-dixon": {
+    "name": "Luther Dixon",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Credited as 'Barney Williams' on Baby It's You."
+  },
+  "wes-farrell": { "name": "Wes Farrell", "beatle": false, "pronouns": "he/him" },
+  "burt-bacharach": { "name": "Burt Bacharach", "beatle": false, "pronouns": "he/him" },
+  "mack-david": { "name": "Mack David", "beatle": false, "pronouns": "he/him" },
+  "bobby-scott": { "name": "Bobby Scott", "beatle": false, "pronouns": "he/him" },
+  "ric-marlow": { "name": "Ric Marlow", "beatle": false, "pronouns": "he/him" },
+  "phil-medley": { "name": "Phil Medley", "beatle": false, "pronouns": "he/him" },
+  "bert-berns": {
+    "name": "Bert Berns",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Credited as 'Bert Russell' on Twist and Shout."
   }
 }
