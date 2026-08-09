@@ -332,6 +332,34 @@ registering it.
 | `disputed` | Sources conflict; `notes` should say how. |
 | `unknown` | Not established. Value is `null`. |
 
+## Design
+
+[`docs/design-brief.html`](docs/design-brief.html) is the reference brief for the timeline
+view — the primary visualisation. Open it in a browser: it carries a working wireframe
+built from the real entered data, not a picture of one. Settled there and binding on
+implementation:
+
+- **The track mark.** A line per track: large circle at the writing date, small dots at
+  every recording session, large circle on the final session. The timeline carries writing
+  and recording only.
+- **Writing dates plot at the earliest possible day.** "Early 1962" is 1 January 1962. The
+  mark means "no earlier than here", which is the only claim the data supports.
+- **No writing date → no terminal circle.** A dotted line fades in from the left and the
+  sessions stay small dots. The large circle means "end of a span that began somewhere
+  known"; a song without a writing date has not earned one. This is most covers.
+- **A writing date earlier than the visible window** gets a chevron pinned to the left edge
+  rather than being drawn off-canvas.
+- **Writer is colour**: John red, Paul blue, George green, Ringo yellow, covers grey. This
+  is a deliberate choice made against the measured advice — see the brief's colour section
+  for the numbers. Colour therefore never carries identity alone: the legend is always
+  present and hover and panel both name the writer.
+- **Lanes pack greedily**; vertical position means nothing and carries no labels. Within a
+  release, tracks are ordered by running order.
+- **Artwork rail is detached from the axis** — evenly spaced 120px sleeves captioned with
+  the release name. Selecting one dims the rest and drops its tracks to the bottom.
+- **A song on two releases is one line.** Selecting either release lights it, using that
+  release's running-order position.
+
 ## The web app
 
 `web/` — **Vite + React 19 + TypeScript**, with **Motion** for animation and **React

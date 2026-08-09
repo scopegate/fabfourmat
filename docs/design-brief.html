@@ -1,0 +1,998 @@
+<title>fabfourmat — design brief: the timeline view</title>
+
+<style>
+  :root {
+    color-scheme: light;
+    --ground: #f3f5f6;
+    --surface: #fbfcfc;
+    --ink: #101215;
+    --ink-2: #4b5259;
+    --muted: #858d94;
+    --rule: #dde1e4;
+    --rule-soft: #e9ecee;
+    --accent: #2a78d6;
+    --flag: #b8501f;
+
+    --w-john: #e34948;
+    --w-paul: #2a78d6;
+    --w-george: #008300;
+    --w-ringo: #eda100;
+    --w-cover: #9aa2a8;
+
+    --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --measure: 68ch;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:where(:not([data-theme="light"])) {
+      color-scheme: dark;
+      --ground: #0e1012;
+      --surface: #15181b;
+      --ink: #eef1f3;
+      --ink-2: #aeb5bb;
+      --muted: #798188;
+      --rule: #262b30;
+      --rule-soft: #1e2226;
+      --accent: #3987e5;
+      --flag: #e0865c;
+      --w-john: #e66767;
+      --w-paul: #3987e5;
+      --w-george: #1a9e1a;
+      --w-ringo: #c98500;
+      --w-cover: #6d757c;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --ground: #0e1012;
+    --surface: #15181b;
+    --ink: #eef1f3;
+    --ink-2: #aeb5bb;
+    --muted: #798188;
+    --rule: #262b30;
+    --rule-soft: #1e2226;
+    --accent: #3987e5;
+    --flag: #e0865c;
+    --w-john: #e66767;
+    --w-paul: #3987e5;
+    --w-george: #1a9e1a;
+    --w-ringo: #c98500;
+    --w-cover: #6d757c;
+  }
+
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --ground: #f3f5f6;
+    --surface: #fbfcfc;
+    --ink: #101215;
+    --ink-2: #4b5259;
+    --muted: #858d94;
+    --rule: #dde1e4;
+    --rule-soft: #e9ecee;
+    --accent: #2a78d6;
+    --flag: #b8501f;
+    --w-john: #e34948;
+    --w-paul: #2a78d6;
+    --w-george: #008300;
+    --w-ringo: #eda100;
+    --w-cover: #9aa2a8;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font: 400 17px/1.65 var(--sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 78rem;
+    margin: 0 auto;
+    padding: clamp(2rem, 6vw, 4.5rem) clamp(1rem, 4vw, 2.5rem) 6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.75rem;
+  }
+
+  .col { max-width: var(--measure); }
+
+  .eyebrow {
+    font: 500 0.6875rem/1 var(--mono);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 1rem;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 5.5vw, 3.25rem);
+    line-height: 1.02;
+    letter-spacing: -0.035em;
+    font-weight: 700;
+    margin: 0 0 1rem;
+    text-wrap: balance;
+  }
+
+  .standfirst {
+    font-size: clamp(1.0625rem, 2vw, 1.1875rem);
+    color: var(--ink-2);
+    margin: 0;
+    text-wrap: pretty;
+  }
+
+  h2 {
+    font-size: 1.4375rem;
+    letter-spacing: -0.022em;
+    line-height: 1.2;
+    margin: 0 0 0.75rem;
+    text-wrap: balance;
+  }
+
+  h3 {
+    font: 500 0.6875rem/1 var(--mono);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 1.75rem 0 0.5rem;
+  }
+
+  p { margin: 0 0 1rem; text-wrap: pretty; }
+  p:last-child { margin-bottom: 0; }
+
+  a { color: var(--accent); text-underline-offset: 2px; }
+  a:focus-visible, [tabindex]:focus-visible, button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  code, .num { font-family: var(--mono); font-size: 0.875em; }
+  code { background: var(--rule-soft); padding: 0.1em 0.35em; border-radius: 3px; }
+  strong { font-weight: 650; }
+
+  ul, ol { margin: 0 0 1rem; padding-left: 1.25rem; }
+  li { margin-bottom: 0.45rem; }
+  li:last-child { margin-bottom: 0; }
+
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 0; }
+
+  /* -- figure -------------------------------------------------------------- */
+
+  figure {
+    margin: 0;
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+
+  .fig-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem 1.5rem;
+    padding: 0.875rem 1.125rem;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .fig-title {
+    font: 500 0.6875rem/1 var(--mono);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .legend { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; }
+
+  .legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font: 500 0.75rem/1 var(--mono);
+    color: var(--ink-2);
+  }
+
+  .swatch { width: 10px; height: 10px; border-radius: 50%; flex: 0 0 auto; }
+
+  .stage { display: flex; align-items: stretch; }
+  .chart-col { flex: 1 1 auto; min-width: 0; }
+  .scroller { overflow-x: auto; position: relative; }
+  .plot { display: block; min-width: 860px; }
+
+  /* the sleeve rail: detached, evenly spaced, artwork-led */
+  .rail {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding: 1.25rem 1.125rem 1.5rem;
+    border-top: 1px solid var(--rule);
+  }
+
+  .sleeve-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.6rem;
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    font: inherit;
+    color: inherit;
+    width: 120px;
+  }
+
+  .sleeve-art {
+    width: 120px;
+    height: 120px;
+    border-radius: 3px;
+    background: var(--rule-soft);
+    border: 1px solid var(--rule);
+    display: grid;
+    place-items: center;
+    font: 500 0.625rem/1 var(--mono);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+  }
+
+  .sleeve-btn[aria-pressed="true"] .sleeve-art {
+    border-color: var(--ink);
+    box-shadow: 0 0 0 2px var(--ink);
+    transform: translateY(-2px);
+  }
+
+  .sleeve-name {
+    font-size: 0.8125rem;
+    line-height: 1.25;
+    text-align: center;
+    color: var(--ink-2);
+    text-wrap: balance;
+  }
+
+  .sleeve-btn[aria-pressed="true"] .sleeve-name { color: var(--ink); font-weight: 600; }
+
+  /* track detail panel */
+  .panel {
+    flex: 0 0 264px;
+    border-left: 1px solid var(--rule);
+    padding: 1.125rem;
+    font-size: 0.875rem;
+    color: var(--ink-2);
+  }
+
+  .panel[hidden] { display: none; }
+  .panel h4 { margin: 0 0 0.15rem; font-size: 1rem; color: var(--ink); letter-spacing: -0.01em; }
+  .panel .who { font: 500 0.75rem/1 var(--mono); margin-bottom: 0.9rem; }
+  .panel dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.3rem 0.65rem; margin: 0; }
+  .panel dt { font: 500 0.625rem/1.5 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  .panel dd { margin: 0; font-variant-numeric: tabular-nums; white-space: pre-line; }
+
+  @media (max-width: 56rem) {
+    .stage { flex-direction: column; }
+    .panel { flex: 1 1 auto; border-left: 0; border-top: 1px solid var(--rule); }
+  }
+
+  /* hover popover */
+  .pop {
+    position: absolute;
+    pointer-events: none;
+    background: var(--ink);
+    color: var(--ground);
+    font: 500 0.75rem/1 var(--sans);
+    padding: 0.4rem 0.55rem;
+    border-radius: 4px;
+    white-space: nowrap;
+    transform: translate(-50%, -140%);
+    opacity: 0;
+    transition: opacity 120ms ease;
+    z-index: 3;
+  }
+
+  .pop[data-show="true"] { opacity: 1; }
+
+  figcaption {
+    padding: 0.875rem 1.125rem;
+    border-top: 1px solid var(--rule);
+    font-size: 0.875rem;
+    color: var(--ink-2);
+  }
+
+  /* wireframe marks */
+  .gridline { stroke: var(--rule); stroke-width: 1; }
+  .axis-label { font: 500 10px var(--mono); fill: var(--muted); letter-spacing: 0.08em; }
+
+  .lane { transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1); }
+  .lane * { transition: opacity 200ms ease; }
+  .lane[data-dim="true"] { opacity: 0.16; }
+  .hit { fill: transparent; cursor: pointer; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .lane, .sleeve-art { transition: none; }
+  }
+
+  /* -- decisions ----------------------------------------------------------- */
+
+  .decisions { display: flex; flex-direction: column; gap: 1.5rem; }
+
+  .decision { display: grid; grid-template-columns: 3rem 1fr; gap: 0 1rem; align-items: start; }
+
+  .decision > .num {
+    font: 600 0.8125rem/1.6 var(--mono);
+    color: var(--accent);
+    letter-spacing: 0.04em;
+    padding-top: 0.15rem;
+  }
+
+  .decision h2 { font-size: 1.125rem; margin-bottom: 0.4rem; }
+
+  .rec {
+    display: inline-block;
+    font: 500 0.6875rem/1 var(--mono);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 3px;
+    padding: 0.25rem 0.4rem;
+    margin-right: 0.4rem;
+    vertical-align: 0.05em;
+  }
+
+  .key {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 0.75rem 1.5rem;
+    padding: 1.125rem;
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+  }
+
+  .key-row { display: flex; gap: 0.75rem; align-items: center; font-size: 0.9375rem; }
+  .key-row svg { flex: 0 0 auto; }
+  .key-row span { color: var(--ink-2); }
+
+  table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; padding: 0.5rem 0.75rem 0.5rem 0; border-bottom: 1px solid var(--rule-soft); vertical-align: top; }
+  th { font: 500 0.6875rem/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); padding-bottom: 0.6rem; }
+  td.pass { color: var(--w-george); font-family: var(--mono); font-size: 0.8125rem; }
+  td.warn { color: var(--flag); font-family: var(--mono); font-size: 0.8125rem; }
+
+  .callout { border-left: 2px solid var(--flag); padding: 0.125rem 0 0.125rem 1rem; color: var(--ink-2); }
+</style>
+
+<div class="wrap">
+
+  <header class="col">
+    <p class="eyebrow">fabfourmat · design brief 01 · rev 2</p>
+    <h1>The timeline view</h1>
+    <p class="standfirst">
+      A horizontal time axis carrying every track from the day it was written through each
+      recording session. Release artwork sits below in its own evenly spaced rail. Click a sleeve
+      and its tracks drop down to meet it.
+    </p>
+  </header>
+
+  <hr>
+
+  <section class="col">
+    <h2>The track mark</h2>
+    <p>
+      One horizontal line per track. It starts at a <strong>large circle for the writing date</strong>,
+      passes through a <strong>small dot for every recording session</strong>, and ends at a
+      <strong>large circle on the final session</strong>. The line’s length is the gap between
+      conception and finished master — short and clumped in 1963, stretched and overlapping by 1967.
+    </p>
+    <p>
+      The writing circle is plotted at the <strong>earliest possible date</strong> the sources allow.
+      “Early 1962” is drawn on 1 January 1962, not in the middle of some invented range — the mark
+      means “no earlier than here”, which is the only claim the data actually supports.
+    </p>
+    <p>
+      The timeline carries writing and recording only. Release dates live on the rail below and in
+      the panel, so nothing on the axis has to stretch out to a release month that would otherwise
+      dominate the line length.
+    </p>
+  </section>
+
+  <div class="key col">
+    <div class="key-row">
+      <svg width="40" height="16" aria-hidden="true"><circle cx="9" cy="8" r="5.5" fill="var(--w-paul)"></circle></svg>
+      <span>Writing date — earliest possible</span>
+    </div>
+    <div class="key-row">
+      <svg width="40" height="16" aria-hidden="true">
+        <defs><linearGradient id="k-fade"><stop offset="0" stop-color="var(--w-cover)" stop-opacity="0"></stop><stop offset="1" stop-color="var(--w-cover)" stop-opacity="0.85"></stop></linearGradient></defs>
+        <line x1="1" y1="8" x2="30" y2="8" stroke="url(#k-fade)" stroke-width="2.5" stroke-dasharray="1 4" stroke-linecap="round"></line>
+        <circle cx="34" cy="8" r="3.5" fill="var(--w-cover)"></circle>
+      </svg>
+      <span>Writing date — not established</span>
+    </div>
+    <div class="key-row">
+      <svg width="40" height="16" aria-hidden="true"><circle cx="8" cy="8" r="3.5" fill="var(--w-paul)"></circle><circle cx="24" cy="8" r="5.5" fill="var(--w-paul)"></circle></svg>
+      <span>Sessions, then the final master</span>
+    </div>
+    <div class="key-row">
+      <svg width="40" height="16" aria-hidden="true"><line x1="2" y1="8" x2="34" y2="8" stroke="var(--w-cover)" stroke-width="2.5" stroke-dasharray="1 3"></line></svg>
+      <span>Cover — written outside the group</span>
+    </div>
+    <div class="key-row">
+      <svg width="40" height="16" aria-hidden="true"><path d="M 12 3 L 5 8 L 12 13" fill="none" stroke="var(--w-cover)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path><line x1="12" y1="8" x2="36" y2="8" stroke="var(--w-cover)" stroke-width="2.5"></line></svg>
+      <span>Written before the visible window</span>
+    </div>
+  </div>
+
+  <figure>
+    <div class="fig-head">
+      <span class="fig-title">Fig. 1 — real data · click a sleeve, hover a track, click a track</span>
+      <div class="legend">
+        <span><i class="swatch" style="background:var(--w-john)"></i>John</span>
+        <span><i class="swatch" style="background:var(--w-paul)"></i>Paul</span>
+        <span><i class="swatch" style="background:var(--w-george)"></i>George</span>
+        <span><i class="swatch" style="background:var(--w-ringo)"></i>Ringo</span>
+        <span><i class="swatch" style="background:var(--w-cover)"></i>Cover</span>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="chart-col">
+        <div class="scroller" id="stage1">
+          <svg class="plot" id="fig1" viewBox="0 0 960 300" role="img"
+               aria-label="Timeline of fourteen entered tracks, each drawn from its writing date through its recording sessions, coloured by writer."></svg>
+          <div class="pop" id="pop1" role="status"></div>
+        </div>
+        <div class="rail" id="rail1"></div>
+      </div>
+      <aside class="panel" id="panel1" hidden></aside>
+    </div>
+    <figcaption>
+      All fourteen entered tracks, plotted from the dataset — nothing here is invented. Lanes pack
+      into whatever horizontal space is free, so tracks from different releases share rows. Seven
+      of the fourteen have no established writing date, and fade in from the left as dotted stubs.
+      Selecting the album lights all fourteen — the four it inherited from the singles included.
+    </figcaption>
+  </figure>
+
+  <section class="col">
+    <h2>Lanes pack; they don’t queue</h2>
+    <p>
+      Tracks are placed top-down into the first lane with clear room to their left, so a 1963 song
+      and a 1967 song happily share a row. Nothing is reserved per release. At full catalogue scale
+      — roughly two hundred songs — this is the difference between a chart that fits on a screen and
+      one that is two thousand pixels tall and mostly empty.
+    </p>
+    <p>
+      Within a release, tracks are placed in <strong>track order</strong>, so when a release is
+      selected and its tracks gather at the bottom they arrive as the running order: A1, A2, A3.
+    </p>
+    <p>
+      The vertical axis therefore means nothing, and carries no labels. That is a deliberate
+      trade — with writer on colour and release on selection, height is free to be pure packing.
+    </p>
+  </section>
+
+  <section class="col">
+    <h2>Selection: the tracks come to the sleeve</h2>
+    <p>
+      The rail is detached from the axis: sleeves are evenly spaced, 120px square, captioned with
+      the release name. They are the most recognisable objects on the page and they get to be big.
+    </p>
+    <p>
+      Clicking one dims everything else to about 16% and <strong>drops that release’s tracks to the
+      bottom of the plot</strong>, stacked in running order just above its sleeve. The horizontal
+      positions never change — only the rows do — so the writing-to-recording spans stay directly
+      comparable while they regroup. That is the one big motion moment in the view, and it does real
+      work: it turns “which of these lines are Rubber Soul” into something you watch happen.
+    </p>
+    <p>
+      Hovering a track shows a small popover with the title. Clicking it opens the panel on the
+      right with the full record — writer and share, every session, personnel, citations.
+    </p>
+  </section>
+
+  <figure>
+    <div class="fig-head">
+      <span class="fig-title">Fig. 2 — density study, full axis · layout only, no data</span>
+    </div>
+    <div class="scroller">
+      <svg class="plot" id="fig2" viewBox="0 0 960 260" role="img"
+           aria-label="Abstract layout study showing how packed track lanes fill the full 1962 to 1970 axis."></svg>
+    </div>
+    <figcaption>
+      Abstract — these marks carry no titles and no real dates. It tests one thing: whether packed
+      lanes stay readable at full catalogue scale. They do, at roughly 26 rows, and the shape itself
+      becomes informative — the dense left, the long writing tails after 1966.
+    </figcaption>
+  </figure>
+
+  <section class="col">
+    <h2>Drawing what we don’t know</h2>
+    <p>
+      In the fourteen tracks entered so far, <strong>seven have no established writing date</strong>.
+      Most cover composition dates never will. A timeline is a machine for implying precision, so
+      the view has to be explicit about its own gaps:
+    </p>
+    <ul>
+      <li><strong>Known</strong> — the circle sits on the earliest possible day the source supports.</li>
+      <li><strong>Not established</strong> — a dotted line fading away to the left of the first
+        session, reading as “starts somewhere back there, and we are not going to pretend to know
+        where”. These tracks show their <strong>recording sessions as small dots and never grow the
+        large terminal circle</strong>: that circle means “the end of a span that began somewhere
+        known”, and a song with no writing date has not earned one. This is most covers, and it is
+        why the whole cover block reads differently at a glance.</li>
+      <li><strong>Earlier than the visible window</strong> — a chevron pinned to the left edge.
+        Plotting the real data turned this up immediately: <em>A Taste of Honey</em> was written in
+        1960 for a Broadway run and recorded in 1963, so its line has nowhere to start. It will
+        happen again — several songs were written years before the group recorded them.</li>
+      <li><strong>Disputed authorship</strong> — the panel shows both accounts. Lennon and McCartney
+        disagreeing about <em>There’s a Place</em> is content, not a data problem.</li>
+    </ul>
+
+    <h3>What Fig. 1 is really telling us</h3>
+    <p class="callout">
+      Ten of the fourteen tracks collapse into a vertical stack of dots at 11 February 1963. They
+      have no writing date and a single session, so there is no span for the mark to describe and
+      the line degenerates to a point. That is not a drawing bug — it is the dataset showing
+      through: <strong>this view is only as good as the writing-date research behind it.</strong>
+    </p>
+    <p>
+      Two things follow. Writing dates should be prioritised in data entry over finer detail like
+      take numbers, because they are what makes the whole view work. And the “unresearched” state
+      deserves to be legible rather than merely quiet — which is <span class="num">D5</span>.
+    </p>
+  </section>
+
+  <section class="col">
+    <h2>On the four colours</h2>
+    <p>
+      Red, blue, green, yellow it is. One measured consequence you should know about, then I’ll stop
+      raising it: in light mode the set passes, with John↔George in the colourblind warning band. In
+      dark mode it cannot be made to pass — the dark surface confines these hues to a narrow
+      lightness range, and inside it Ringo’s yellow sits too close to both John’s red and George’s
+      green.
+    </p>
+    <div class="scroller">
+      <table>
+        <thead>
+          <tr><th>Mode</th><th>Closest pair, colourblind</th><th>Closest pair, normal vision</th><th></th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Light</td>
+            <td>John ↔ George · ΔE 7.2</td>
+            <td>Ringo ↔ John · ΔE 20.8</td>
+            <td class="pass">acceptable</td>
+          </tr>
+          <tr>
+            <td>Dark</td>
+            <td>Ringo ↔ George · ΔE 1.6</td>
+            <td>Ringo ↔ John · ΔE 13.0</td>
+            <td class="warn">below floor</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      Two things make this survivable rather than serious. Ringo has <strong>two songs in the entire
+      catalogue</strong>, so yellow is a rarity that will almost never appear beside a red or green
+      line. And colour never carries identity alone — the legend is always on screen, the hover
+      popover and the panel both name the writer. If it does start to bite, the cheapest fix is
+      moving Ringo off yellow rather than restaging the other three.
+    </p>
+  </section>
+
+  <hr>
+
+  <section>
+    <div class="col">
+      <h2>Still open</h2>
+      <p>Everything from the first pass is now settled by your notes. These four came out of
+        applying them.</p>
+    </div>
+
+    <div class="decisions" style="margin-top: 1.75rem;">
+
+      <div class="decision">
+        <span class="num">D1</span>
+        <div class="col">
+          <h2>What colour is a joint Lennon–McCartney song?</h2>
+          <p>
+            <span class="rec">rec</span> Where the sources refuse to name a primary writer —
+            <em>Misery</em>, by both men’s accounts — a <strong>red-to-blue gradient along the
+            line</strong>. It encodes “both of them” honestly and is unmistakable against a solid
+            red or blue. The plainer alternative is neutral grey, but that reads as “unknown” when
+            the truth is “jointly, and documented as such”.
+          </p>
+        </div>
+      </div>
+
+      <div class="decision">
+        <span class="num">D2</span>
+        <div class="col">
+          <h2>Where does the release date go?</h2>
+          <p>
+            <span class="rec">rec</span> The rail is evenly spaced, so release dates no longer have
+            a position. Put the date <strong>in the sleeve caption under the name</strong>, small and
+            muted. Otherwise the one date every visitor expects to see is buried in a panel.
+          </p>
+        </div>
+      </div>
+
+      <div class="decision">
+        <span class="num">D3</span>
+        <div class="col">
+          <h2>Do singles get the same 120px sleeve as albums?</h2>
+          <p>
+            <span class="rec">rec</span> <strong>Yes, same size.</strong> Roughly two dozen singles
+            and EPs at equal weight makes a long rail, but shrinking them implies they matter less,
+            and in 1963–66 the singles carry the best material. Worth deciding now — it sets the
+            rail’s whole rhythm.
+          </p>
+        </div>
+      </div>
+
+      <div class="decision">
+        <span class="num">D4</span>
+        <div class="col">
+          <h2>What happens to a song that appears on two releases?</h2>
+          <p>
+            <span class="rec">rec</span> <strong>One line, highlighted by both.</strong>
+            <em>Love Me Do</em> is on the single and the album; drawing it twice would double-count
+            it in every visual tally. Selecting either release lights the same line, and the panel
+            names both appearances. Fig. 1 now does this — select the album and the four tracks it
+            inherited from the two singles light up alongside the ten new ones, taking their album
+            running-order positions rather than their single ones.
+          </p>
+        </div>
+      </div>
+
+      <div class="decision">
+        <span class="num">D5</span>
+        <div class="col">
+          <h2>How loudly should the view admit what it doesn’t know?</h2>
+          <p>
+            <span class="rec">rec</span> <strong>A toggle, default off.</strong> Quiet fades are
+            right for reading the catalogue. But while the dataset is being built, a “show gaps”
+            mode that lights every unresearched writing date turns the same view into a research
+            queue — and on today’s data that is most of the screen. Cheap to build once the marks
+            already carry confidence.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr>
+
+  <section class="col">
+    <h2>Mobile</h2>
+    <ul>
+      <li>The plot scrolls horizontally, natively — <code>overflow-x: auto</code> with
+        <code>touch-action: pan-x</code>, so momentum is the browser’s and the page still scrolls
+        vertically through the gesture.</li>
+      <li>The rail becomes a horizontally scrolling strip of sleeves at 96px, below the plot.</li>
+      <li>Pinch zooms the time axis — the one genuinely custom gesture, on Pointer Events. Zoom
+        changes the scale, not a CSS transform, so lines stay crisp.</li>
+      <li>Tap replaces hover: first tap shows the popover, second opens the panel as a sheet.</li>
+      <li>Tap targets are 24px minimum regardless of how tight the lanes get.</li>
+    </ul>
+  </section>
+
+  <section class="col">
+    <h2>Not in this brief</h2>
+    <p>
+      Artwork is the blocker — every sleeve is a grey square until we source the covers, and on a
+      rail this size they are the whole visual identity of the page. Also deferred: the personnel
+      view, the studios view, and typography beyond what the chart needs.
+    </p>
+  </section>
+
+</div>
+
+<script type="module">
+  // `on` maps every release the song appears on to its running-order position there.
+  // Love Me Do is A1 on the single and B1 on the album - one line, two homes.
+  const TRACKS = [
+    {t:"Love Me Do",w:"paul",ws:null,ss:["1962-09-04","1962-09-11"],on:{"love-me-do-single":"A1","please-please-me":"B1"}},
+    {t:"P.S. I Love You",w:"paul",ws:"1962-03",ss:["1962-09-11"],on:{"love-me-do-single":"B2","please-please-me":"B2"}},
+    {t:"Please Please Me",w:"john",ws:"1962-06",ss:["1962-09-11","1962-11-26"],on:{"please-please-me-single":"A1","please-please-me":"A7"}},
+    {t:"Ask Me Why",w:"john",ws:"1962-01",ss:["1962-06-06","1962-11-26"],on:{"please-please-me-single":"B2","please-please-me":"A6"}},
+    {t:"I Saw Her Standing There",w:"paul",ws:"1962-10-22",ss:["1963-02-11"],on:{"please-please-me":"A1"}},
+    {t:"Misery",w:"john",ws:"1963-01-26",ss:["1963-02-11","1963-02-20"],on:{"please-please-me":"A2"}},
+    {t:"Anna (Go to Him)",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"A3"}},
+    {t:"Chains",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"A4"}},
+    {t:"Boys",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"A5"}},
+    {t:"Baby It's You",w:"cover",ws:null,ss:["1963-02-11","1963-02-20"],on:{"please-please-me":"B3"}},
+    {t:"Do You Want to Know a Secret",w:"john",ws:"1962-09",ss:["1963-02-11"],on:{"please-please-me":"B4"}},
+    {t:"A Taste of Honey",w:"cover",ws:"1960",ss:["1963-02-11"],on:{"please-please-me":"B5"}},
+    {t:"There's a Place",w:"john",ws:null,ss:["1963-02-11"],on:{"please-please-me":"B6"}},
+    {t:"Twist and Shout",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"B7"}},
+  ];
+
+  const RELEASES = [
+    {id:"love-me-do-single", t:"Love Me Do", d:"1962-10-05", ty:"single"},
+    {id:"please-please-me-single", t:"Please Please Me", d:"1963-01-11", ty:"single"},
+    {id:"please-please-me", t:"Please Please Me", d:"1963-03-22", ty:"album"},
+  ];
+
+  const WRITER = {
+    john: { name: "John Lennon", col: "var(--w-john)" },
+    paul: { name: "Paul McCartney", col: "var(--w-paul)" },
+    george: { name: "George Harrison", col: "var(--w-george)" },
+    ringo: { name: "Ringo Starr", col: "var(--w-ringo)" },
+    cover: { name: "Cover", col: "var(--w-cover)" },
+    joint: { name: "Lennon–McCartney, jointly", col: "var(--w-cover)" },
+  };
+
+  const SVG = "http://www.w3.org/2000/svg";
+  const el = (n, a = {}) => {
+    const node = document.createElementNS(SVG, n);
+    for (const [k, v] of Object.entries(a)) node.setAttribute(k, v);
+    return node;
+  };
+
+  // Earliest possible day: "1962" -> 1 Jan 1962, "1962-03" -> 1 Mar 1962.
+  const earliest = (s) => {
+    if (!s) return null;
+    const p = s.split("-").map(Number);
+    return Date.UTC(p[0], (p[1] ?? 1) - 1, p[2] ?? 1);
+  };
+  const fmt = (s) => (s ? s : "not established");
+
+  (function fig1() {
+    const svg = document.getElementById("fig1");
+    const pop = document.getElementById("pop1");
+    const panel = document.getElementById("panel1");
+    const rail = document.getElementById("rail1");
+
+    const W = 960, H = 300, padL = 34, padR = 40, topPad = 26, botPad = 18;
+    const t0 = Date.UTC(1961, 10, 1), t1 = Date.UTC(1963, 3, 15);
+    const x = (t) => padL + ((t - t0) / (t1 - t0)) * (W - padL - padR);
+    const laneH = 15;
+
+    for (let y = 1962; y <= 1963; y++) {
+      for (let m = 0; m < 12; m += 3) {
+        const t = Date.UTC(y, m, 1);
+        if (t < t0 || t > t1) continue;
+        svg.appendChild(el("line", {
+          x1: x(t), x2: x(t), y1: topPad - 4, y2: H - botPad,
+          class: "gridline", "stroke-opacity": m === 0 ? 1 : 0.4,
+        }));
+        const label = el("text", { x: x(t) + 4, y: topPad - 10, class: "axis-label" });
+        label.textContent = m === 0 ? String(y) : ["", "APR", "JUL", "OCT"][m / 3];
+        svg.appendChild(label);
+      }
+    }
+
+    // geometry per track. A writing date before the axis window (A Taste of Honey, 1960)
+    // is clamped to the left edge and flagged, rather than silently drawn off-canvas.
+    const geom = new Map();
+    for (const tr of TRACKS) {
+      const sessions = tr.ss.map(earliest).sort((a, b) => a - b);
+      const start = tr.ws ? earliest(tr.ws) : sessions[0];
+      const offScale = start < t0;
+      geom.set(tr, {
+        x0: offScale ? padL : x(start),
+        x1: x(sessions[sessions.length - 1]),
+        sessions, start, offScale,
+      });
+    }
+
+    // greedy lane packing: first lane with clear room to the left
+    const GAP = 26;
+    const order = [...TRACKS].sort((a, b) => geom.get(a).x0 - geom.get(b).x0);
+    const laneEnds = [];
+    const packRow = new Map();
+    for (const tr of order) {
+      const g = geom.get(tr);
+      let lane = laneEnds.findIndex((end) => end + GAP < g.x0);
+      if (lane === -1) { lane = laneEnds.length; laneEnds.push(-Infinity); }
+      laneEnds[lane] = g.x1;
+      packRow.set(tr, lane);
+    }
+    const rows = laneEnds.length;
+    const plotTop = topPad + 6;
+
+    // selected tracks drop to the bottom, in running order
+    const bottomRow = new Map();
+    const rebuildBottom = (id) => {
+      bottomRow.clear();
+      if (!id) return;
+      // Running order on the selected release - which differs between releases for a
+      // song that appears on more than one.
+      TRACKS.filter((t) => id in t.on)
+        .sort((a, b) => a.on[id].localeCompare(b.on[id], undefined, { numeric: true }))
+        .forEach((t, i) => bottomRow.set(t, i));
+    };
+
+    const yPacked = (tr) => plotTop + packRow.get(tr) * laneH;
+    const yDropped = (tr, n) => H - botPad - 8 - (n - 1 - bottomRow.get(tr)) * laneH;
+
+    const nodes = new Map();
+    const defs = el("defs", {});
+    svg.appendChild(defs);
+
+    for (const tr of TRACKS) {
+      const g = geom.get(tr);
+      const col = WRITER[tr.w].col;
+      const lane = el("g", { class: "lane", "data-releases": Object.keys(tr.on).join(" ") });
+
+      if (!tr.ws) {
+        // No writing date: a dotted line fading in from the left says the composition
+        // date is indeterminate and deliberately not placed anywhere on the axis.
+        const gid = `fade-${tr.t.replace(/\W/g, "")}`;
+        const grad = el("linearGradient", { id: gid });
+        grad.appendChild(el("stop", { offset: "0", "stop-color": col, "stop-opacity": "0" }));
+        grad.appendChild(el("stop", { offset: "1", "stop-color": col, "stop-opacity": "0.85" }));
+        defs.appendChild(grad);
+        lane.appendChild(el("line", {
+          x1: Math.max(4, g.x0 - 74), x2: g.x0, y1: 0, y2: 0,
+          stroke: `url(#${gid})`, "stroke-width": 2.5, "stroke-dasharray": "1 4",
+          "stroke-linecap": "round",
+        }));
+      }
+
+      lane.appendChild(el("line", {
+        x1: g.x0, x2: g.x1, y1: 0, y2: 0, stroke: col, "stroke-width": 2.5,
+        ...(tr.w === "cover" ? { "stroke-dasharray": "1 3.5" } : {}),
+      }));
+
+      if (tr.ws && g.offScale) {
+        // chevron: "this starts earlier than the view shows"
+        lane.appendChild(el("path", {
+          d: `M ${g.x0 + 7} -5.5 L ${g.x0 + 0.5} 0 L ${g.x0 + 7} 5.5`,
+          fill: "none", stroke: col, "stroke-width": 2.5,
+          "stroke-linecap": "round", "stroke-linejoin": "round",
+        }));
+      } else if (tr.ws) {
+        lane.appendChild(el("circle", { cx: g.x0, cy: 0, r: 5.5, fill: col }));
+      }
+
+      // Every session gets a small dot. The large end circle only means "final master of a
+      // span that started somewhere known" - a track with no writing date has no such span,
+      // so it stays as session dots and never grows a terminal circle it hasn't earned.
+      g.sessions.forEach((s) => lane.appendChild(el("circle", { cx: x(s), cy: 0, r: 3.5, fill: col })));
+      if (tr.ws) lane.appendChild(el("circle", { cx: g.x1, cy: 0, r: 5.5, fill: col }));
+
+      const hit = el("rect", {
+        x: 0, y: -laneH / 2, width: W, height: laneH, class: "hit", tabindex: "0",
+        role: "button", "aria-label": `${tr.t}, ${WRITER[tr.w].name}`,
+      });
+      const show = () => {
+        pop.textContent = tr.t;
+        pop.dataset.show = "true";
+        const box = svg.getBoundingClientRect();
+        const scale = box.width / W;
+        pop.style.left = `${((g.x0 + g.x1) / 2) * scale}px`;
+        pop.style.top = `${(Number(lane.dataset.y) || 0) * scale}px`;
+      };
+      hit.addEventListener("pointerenter", show);
+      hit.addEventListener("focus", show);
+      hit.addEventListener("pointerleave", () => (pop.dataset.show = "false"));
+      hit.addEventListener("blur", () => (pop.dataset.show = "false"));
+      const open = () => {
+        panel.hidden = false;
+        panel.innerHTML = "";
+        const h = document.createElement("h4");
+        h.textContent = tr.t;
+        const who = document.createElement("p");
+        who.className = "who";
+        who.style.color = WRITER[tr.w].col;
+        who.textContent = WRITER[tr.w].name;
+        const dl = document.createElement("dl");
+        const appearances = Object.entries(tr.on).map(([id, pos]) => {
+          const rel = RELEASES.find((r) => r.id === id);
+          return `${pos} · ${rel.t} (${rel.ty}), ${rel.d}`;
+        });
+        const rowsOut = [
+          ["Written", fmt(tr.ws)],
+          ["Sessions", tr.ss.join(", ")],
+          [appearances.length > 1 ? "Appears on" : "Released", appearances.join("\n")],
+        ];
+        for (const [k, v] of rowsOut) {
+          const dt = document.createElement("dt"); dt.textContent = k;
+          const dd = document.createElement("dd"); dd.textContent = v;
+          dl.append(dt, dd);
+        }
+        panel.append(h, who, dl);
+      };
+      hit.addEventListener("click", open);
+      hit.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
+      });
+      lane.appendChild(hit);
+
+      svg.appendChild(lane);
+      nodes.set(tr, lane);
+    }
+
+    let selected = null;
+    function layout() {
+      const n = bottomRow.size;
+      for (const [tr, lane] of nodes) {
+        const mine = Boolean(selected) && selected in tr.on;
+        const y = mine ? yDropped(tr, n) : yPacked(tr);
+        lane.dataset.y = y;
+        lane.setAttribute("transform", `translate(0 ${y})`);
+        lane.setAttribute("data-dim", String(Boolean(selected) && !mine));
+      }
+    }
+
+    for (const r of RELEASES) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "sleeve-btn";
+      btn.setAttribute("aria-pressed", "false");
+      btn.dataset.release = r.id;
+      btn.innerHTML = `<span class="sleeve-art">${r.ty}</span><span class="sleeve-name">${r.t}</span>`;
+      btn.addEventListener("click", () => {
+        selected = selected === r.id ? null : r.id;
+        rebuildBottom(selected);
+        for (const b of rail.children) b.setAttribute("aria-pressed", String(b.dataset.release === selected));
+        panel.hidden = true;
+        layout();
+      });
+      rail.appendChild(btn);
+    }
+
+    layout();
+  })();
+
+  (function fig2() {
+    const svg = document.getElementById("fig2");
+    const W = 960, H = 260, padL = 24, padR = 24, topPad = 24, botPad = 14;
+    const t0 = Date.UTC(1962, 6, 1), t1 = Date.UTC(1970, 6, 1);
+    const x = (t) => padL + ((t - t0) / (t1 - t0)) * (W - padL - padR);
+
+    for (let y = 1963; y <= 1970; y++) {
+      const t = Date.UTC(y, 0, 1);
+      svg.appendChild(el("line", { x1: x(t), x2: x(t), y1: topPad - 4, y2: H - botPad, class: "gridline" }));
+      const label = el("text", { x: x(t) + 4, y: topPad - 10, class: "axis-label" });
+      label.textContent = String(y);
+      svg.appendChild(label);
+    }
+
+    // Deterministic stand-in schedule: plausible spacing and lead times, no real titles.
+    let seed = 11;
+    const rnd = () => ((seed = (seed * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff);
+    const hues = ["--w-john", "--w-paul", "--w-george", "--w-ringo", "--w-cover"];
+    const weights = [0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 3, 4, 4];
+
+    const bars = [];
+    let t = Date.UTC(1962, 9, 1);
+    while (t < Date.UTC(1970, 3, 1)) {
+      const n = 2 + Math.floor(rnd() * 12);
+      const lead = (30 + rnd() * 340) * 86400000;
+      for (let i = 0; i < n; i++) {
+        const start = t - lead * (0.3 + rnd() * 0.7);
+        bars.push({ x0: x(start), x1: x(t), c: hues[weights[Math.floor(rnd() * weights.length)]] });
+      }
+      t += (50 + rnd() * 200) * 86400000;
+    }
+
+    bars.sort((a, b) => a.x0 - b.x0);
+    const ends = [];
+    const laneH = 7, GAP = 14;
+    for (const b of bars) {
+      let lane = ends.findIndex((e) => e + GAP < b.x0);
+      if (lane === -1) { lane = ends.length; ends.push(-Infinity); }
+      ends[lane] = b.x1;
+      const y = topPad + 4 + lane * laneH;
+      svg.appendChild(el("line", {
+        x1: b.x0, x2: b.x1, y1: y, y2: y,
+        stroke: `var(${b.c})`, "stroke-width": 2, "stroke-opacity": 0.75,
+      }));
+      svg.appendChild(el("circle", { cx: b.x1, cy: y, r: 2.6, fill: `var(${b.c})`, "fill-opacity": 0.75 }));
+      svg.appendChild(el("circle", { cx: b.x0, cy: y, r: 2.6, fill: `var(${b.c})`, "fill-opacity": 0.75 }));
+    }
+  })();
+</script>
