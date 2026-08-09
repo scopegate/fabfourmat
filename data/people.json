@@ -567,5 +567,33 @@
     "name": "Carl Perkins",
     "beatle": false,
     "pronouns": "he/him"
+  },
+  "john-scott": {
+    "name": "John Scott",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "peter-halling": {
+    "name": "Peter Halling",
+    "beatle": false
+  },
+  "francisco-gabarro": {
+    "name": "Francisco Gabarró",
+    "beatle": false
+  },
+  "larry-williams": {
+    "name": "Larry Williams",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "johnny-russell": {
+    "name": "Johnny Russell",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "voni-morrison": {
+    "name": "Voni Morrison",
+    "beatle": false,
+    "pronouns": "she/her"
   }
 }

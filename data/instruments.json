@@ -346,5 +346,13 @@
   "packing-case": {
     "name": "Packing case",
     "family": "percussion"
+  },
+  "guiro": {
+    "name": "Güiro",
+    "family": "percussion"
+  },
+  "snare-drum": {
+    "name": "Snare drum",
+    "family": "percussion"
   }
 }
