@@ -314,7 +314,8 @@
   .lane * { transition: opacity 200ms ease; }
   .lane[data-dim="true"] { opacity: 0.16; }
   .hit { fill: transparent; cursor: pointer; }
-  .hit:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  /* SVG ignores `outline` inconsistently, so focus is drawn as a stroke on the hit rect. */
+  .hit:focus-visible { outline: none; stroke: var(--accent); stroke-width: 2; }
 
   @media (prefers-reduced-motion: reduce) {
     .lane, .sleeve-art { transition: none; }
@@ -420,8 +421,21 @@
       the album and the 11 September one does.
     </p>
     <p>
-      Writing is shared between the rows and drawn identically on each, which is correct — the song
-      was written once. The panel names which master you are looking at.
+      Writing is shared, so it is drawn <strong>once</strong>: a single composition dot with a short
+      stem forking down into each master's lane. The song was written one time however many times it
+      was recorded, and two identical dots stacked above each other would say otherwise. A song's
+      masters are packed into adjacent lanes specifically so this stem stays short.
+    </p>
+    <p>
+      Select a release and the dot travels with the master that release carries, rather than
+      stretching a stem across the chart to a row that stayed where it was. Selecting either master
+      keeps the composition lit — it belongs to both.
+    </p>
+    <p class="callout">
+      <em>Love Me Do</em> is the only multi-master song entered, and it has no established writing
+      date, so there is currently no composition dot to share and both its rows begin with a dotted
+      stub. The fork above is built and works; it has nothing to draw yet. If the writing date turns
+      up, it appears on both rows at once.
     </p>
     <p class="callout">
       The data structure did <em>not</em> support this and now does. Masters were previously a
@@ -456,7 +470,7 @@
       <span>Release date</span>
     </div>
     <div class="key-row">
-      <svg width="40" height="16" aria-hidden="true"><line x1="2" y1="8" x2="34" y2="8" stroke="var(--w-cover)" stroke-width="2.5" stroke-dasharray="1 3"></line></svg>
+      <svg width="40" height="16" aria-hidden="true"><line x1="2" y1="8" x2="34" y2="8" stroke="var(--w-cover)" stroke-width="2.5"></line></svg>
       <span>Cover — written outside the group</span>
     </div>
     <div class="key-row">
@@ -546,6 +560,13 @@
       work: it turns “which of these lines are Rubber Soul” into something you watch happen.
     </p>
     <p>
+      <strong>Reaching outside the selection drops it.</strong> Click a track that is not on the
+      selected release and the release lets go, opening that track instead — you have changed the
+      subject, and the view should not make you say so twice. Clicking empty plot background clears
+      it too. Clicking a track that <em>is</em> on the selected release keeps the selection and just
+      opens the panel.
+    </p>
+    <p>
       Hovering a track shows a small popover with the title, and the master where a song has more
       than one. Clicking it opens the panel on the right with the full record — writer and share,
       every session, personnel, citations.
@@ -583,13 +604,18 @@
       <li><strong>Known</strong> — the circle sits on the earliest possible day the source supports.</li>
       <li><strong>Not established</strong> — no filled circle, and a dotted line fading away to the
         left of the first session: “starts somewhere back there, and we are not going to pretend to
-        know where”. The sessions and the release ring are still drawn, so the track keeps a real
-        span; it just has no beginning. This is most covers, and it is why the cover block reads
-        differently at a glance.</li>
-      <li><strong>Earlier than the visible window</strong> — a chevron pinned to the left edge.
-        Plotting the real data turned this up immediately: <em>A Taste of Honey</em> was written in
-        1960 for a Broadway run and recorded in 1963, so its line has nowhere to start. It will
-        happen again — several songs were written years before the group recorded them.</li>
+        know where”. From the first session onward the line is <strong>solid</strong>, whoever wrote
+        it. Only the unknown stretch is ever dotted, so dottedness means one thing and one thing
+        only.</li>
+      <li><strong>Not researched, and not going to be</strong> — covers. Composition dates for songs
+        written outside the group are now out of scope: knowing when Bobby Scott wrote
+        <em>A Taste of Honey</em> tells you nothing about the Beatles. Those are recorded as unknown
+        with a note saying it was a decision rather than a gap, which keeps them out of any
+        list of things left to chase.</li>
+      <li><strong>Earlier than the visible window</strong> — a chevron pinned to the left edge,
+        rather than a line drawn off-canvas. No entered song needs it now that cover composition
+        dates are out of scope, but several Beatles originals were written years before they were
+        recorded and will.</li>
       <li><strong>Disputed authorship</strong> — the panel shows both accounts. Lennon and McCartney
         disagreeing about <em>There’s a Place</em> is content, not a data problem.</li>
     </ul>
@@ -677,21 +703,17 @@
       <div class="decision">
         <span class="num">D1</span>
         <div class="col">
-          <h2>Which songs actually get the joint treatment?</h2>
+          <h2>Which songs get the joint treatment? <em>Settled — none, for now</em></h2>
           <p>
-            Settled: barbershop stripes on the line, dots split at 45°, in the key above. What is
-            not settled is <strong>which songs qualify</strong>, and right now the answer is none —
-            every Lennon–McCartney song in the dataset has a primary writer recorded, so the mark
-            has nothing to draw.
+            The mark is built: barbershop stripes on the line, dots split at 45°, shown in the key
+            above. <em>Misery</em> keeps Lennon as its primary writer for the time being, so nothing
+            in the dataset currently draws it.
           </p>
           <p>
-            <span class="rec">rec</span> <strong><em>Misery</em> should lose its primary.</strong>
-            It currently records Lennon as primary with confidence <code>disputed</code>, which
-            picks a side: Lennon called it “more a John song”, McCartney said “I don’t think either
-            one of us dominated”. When the sources disagree about whether there <em>is</em> a
-            primary, asserting one is the thing the no-fabrication rule exists to stop. Striping it
-            says “they disagree, and both accounts are in the panel”. This is a data change, so
-            it’s yours to approve rather than mine to make.
+            Worth revisiting per-song as the catalogue fills out. The candidates are songs where
+            the accounts conflict about whether there is a primary at all, rather than about who it
+            was — <em>Misery</em>, where Lennon called it “more a John song” and McCartney said “I
+            don’t think either one of us dominated”, is the pattern to watch for.
           </p>
         </div>
       </div>
@@ -740,13 +762,29 @@
       <div class="decision">
         <span class="num">D5</span>
         <div class="col">
-          <h2>How loudly should the view admit what it doesn’t know?</h2>
+          <h2>Should the view have a “show gaps” mode?</h2>
           <p>
-            <span class="rec">rec</span> <strong>A toggle, default off.</strong> Quiet fades are
-            right for reading the catalogue. But while the dataset is being built, a “show gaps”
-            mode that lights every unresearched writing date turns the same view into a research
-            queue — and on today’s data that is most of the screen. Cheap to build once the marks
-            already carry confidence.
+            The dataset has two audiences and they want opposite things from the same marks.
+            A <strong>reader</strong> wants missing data to stay out of the way: the dotted stub
+            says “unknown” quietly and the eye moves on to the songs that do have a story.
+            <strong>You, entering data</strong>, want the opposite — the gaps are the work queue,
+            and they should be the loudest thing on screen.
+          </p>
+          <p>
+            Right now the view serves the reader. The question is whether it should also serve the
+            second case, and it is worth asking because the answer decides how much
+            <code>confidence</code> has to survive into the front end. If the answer is no, the app
+            only needs to know whether a date exists. If yes, it needs the whole vocabulary —
+            <code>documented</code> versus <code>reported</code> versus <code>disputed</code> — and
+            the difference between “not found” and “not researched”, which is why covers now carry
+            that distinction explicitly.
+          </p>
+          <p>
+            <span class="rec">rec</span> <strong>Yes, as a toggle, default off.</strong> It inverts
+            the emphasis rather than adding a view: unresearched writing dates light up, everything
+            established recedes. On today’s data that is most of the screen, which is exactly the
+            point — it would tell you at a glance that writing dates are the gating work, and give
+            you somewhere to click. Cheap, because the marks already carry confidence.
           </p>
         </div>
       </div>
@@ -786,21 +824,21 @@
   // master to its running-order position there. Love Me Do is two rows: the 4 September
   // take pressed on the single, and the 11 September remake used on the album.
   const TRACKS = [
-    {t:"Ask Me Why",w:"john",ws:"1962-01",ss:["1962-06-06","1962-11-26"],on:{"please-please-me-single":"B2","please-please-me":"A6"},m:null},
-    {t:"Love Me Do",w:"paul",ws:null,ss:["1962-09-04"],on:{"love-me-do-single":"A1"},m:"4 September 1962 master"},
-    {t:"Love Me Do",w:"paul",ws:null,ss:["1962-09-11"],on:{"please-please-me":"B1"},m:"11 September 1962 remake"},
-    {t:"P.S. I Love You",w:"paul",ws:"1962-03",ss:["1962-09-11"],on:{"love-me-do-single":"B2","please-please-me":"B2"},m:null},
-    {t:"Please Please Me",w:"john",ws:"1962-06",ss:["1962-09-11","1962-11-26"],on:{"please-please-me-single":"A1","please-please-me":"A7"},m:null},
-    {t:"I Saw Her Standing There",w:"paul",ws:"1962-10-22",ss:["1963-02-11"],on:{"please-please-me":"A1"},m:null},
-    {t:"Misery",w:"john",ws:"1963-01-26",ss:["1963-02-11","1963-02-20"],on:{"please-please-me":"A2"},m:null},
-    {t:"Anna (Go to Him)",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"A3"},m:null},
-    {t:"Chains",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"A4"},m:null},
-    {t:"Boys",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"A5"},m:null},
-    {t:"Baby It's You",w:"cover",ws:null,ss:["1963-02-11","1963-02-20"],on:{"please-please-me":"B3"},m:null},
-    {t:"Do You Want to Know a Secret",w:"john",ws:"1962-09",ss:["1963-02-11"],on:{"please-please-me":"B4"},m:null},
-    {t:"A Taste of Honey",w:"cover",ws:"1960",ss:["1963-02-11"],on:{"please-please-me":"B5"},m:null},
-    {t:"There's a Place",w:"john",ws:null,ss:["1963-02-11"],on:{"please-please-me":"B6"},m:null},
-    {t:"Twist and Shout",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"B7"},m:null},
+    {s:"ask-me-why",t:"Ask Me Why",w:"john",ws:"1962-01",ss:["1962-06-06","1962-11-26"],on:{"please-please-me-single":"B2","please-please-me":"A6"},m:null},
+    {s:"love-me-do",t:"Love Me Do",w:"paul",ws:null,ss:["1962-09-04"],on:{"love-me-do-single":"A1"},m:"4 September 1962 master"},
+    {s:"love-me-do",t:"Love Me Do",w:"paul",ws:null,ss:["1962-09-11"],on:{"please-please-me":"B1"},m:"11 September 1962 remake"},
+    {s:"ps-i-love-you",t:"P.S. I Love You",w:"paul",ws:"1962-03",ss:["1962-09-11"],on:{"love-me-do-single":"B2","please-please-me":"B2"},m:null},
+    {s:"please-please-me",t:"Please Please Me",w:"john",ws:"1962-06",ss:["1962-09-11","1962-11-26"],on:{"please-please-me-single":"A1","please-please-me":"A7"},m:null},
+    {s:"i-saw-her-standing-there",t:"I Saw Her Standing There",w:"paul",ws:"1962-10-22",ss:["1963-02-11"],on:{"please-please-me":"A1"},m:null},
+    {s:"misery",t:"Misery",w:"john",ws:"1963-01-26",ss:["1963-02-11","1963-02-20"],on:{"please-please-me":"A2"},m:null},
+    {s:"anna-go-to-him",t:"Anna (Go to Him)",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"A3"},m:null},
+    {s:"chains",t:"Chains",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"A4"},m:null},
+    {s:"boys",t:"Boys",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"A5"},m:null},
+    {s:"baby-its-you",t:"Baby It's You",w:"cover",ws:null,ss:["1963-02-11","1963-02-20"],on:{"please-please-me":"B3"},m:null},
+    {s:"do-you-want-to-know-a-secret",t:"Do You Want to Know a Secret",w:"john",ws:"1962-09",ss:["1963-02-11"],on:{"please-please-me":"B4"},m:null},
+    {s:"a-taste-of-honey",t:"A Taste of Honey",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"B5"},m:null},
+    {s:"theres-a-place",t:"There's a Place",w:"john",ws:null,ss:["1963-02-11"],on:{"please-please-me":"B6"},m:null},
+    {s:"twist-and-shout",t:"Twist and Shout",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"B7"},m:null},
   ];
 
   const RELEASES = [
@@ -886,15 +924,28 @@
 
     // greedy lane packing: first lane with clear room to the left
     const GAP = 26;
-    const order = [...TRACKS].sort((a, b) => geom.get(a).xLead - geom.get(b).xLead);
+
+    // A song's masters are packed into adjacent lanes as one block, so they can share a
+    // single composition dot and fork down to their own recording and release lanes.
+    const groups = new Map();
+    for (const tr of TRACKS) {
+      if (!groups.has(tr.s)) groups.set(tr.s, []);
+      groups.get(tr.s).push(tr);
+    }
+    const lead = (block) => Math.min(...block.map((t) => geom.get(t).xLead));
+    const blocks = [...groups.values()].sort((a, b) => lead(a) - lead(b));
+
     const laneEnds = [];
     const packRow = new Map();
-    for (const tr of order) {
-      const g = geom.get(tr);
-      let lane = laneEnds.findIndex((end) => end + GAP < g.xLead);
-      if (lane === -1) { lane = laneEnds.length; laneEnds.push(-Infinity); }
-      laneEnds[lane] = g.xr;
-      packRow.set(tr, lane);
+    for (const block of blocks) {
+      const from = lead(block);
+      let base = 0;
+      // first run of `block.length` consecutive lanes that are all clear at this x
+      while (!block.every((_, i) => (laneEnds[base + i] ?? -Infinity) + GAP < from)) base += 1;
+      block.forEach((tr, i) => {
+        packRow.set(tr, base + i);
+        laneEnds[base + i] = geom.get(tr).xr;
+      });
     }
     const rows = laneEnds.length;
     const plotTop = topPad + 6;
@@ -917,6 +968,16 @@
     const nodes = new Map();
     const defs = el("defs", {});
     svg.appendChild(defs);
+
+    // Songs whose masters share one composition dot: more than one row, and a writing date
+    // for that dot to sit on. The dot is drawn once in its own layer and forks down to each
+    // master's lane, because the song was written once however many times it was recorded.
+    const shared = new Map();
+    for (const [songId, block] of groups) {
+      if (block.length > 1 && block[0].ws) shared.set(songId, block);
+    }
+    const forkLayer = el("g", { id: "fork-layer" });
+    svg.appendChild(forkLayer);
 
     // Joint Lennon–McCartney: a red/blue barbershop stripe used as the line's stroke, and
     // dots cut in half along the same 45° so the mark reads as one song by two people
@@ -968,18 +1029,19 @@
       }
 
       lane.appendChild(el("line", {
+        // Solid from the first session to the release, whoever wrote it. Only the stretch
+        // before the first session is ever dotted, and only because it is unknown.
         x1: g.x0, x2: g.xr, y1: 0, y2: 0, stroke: col, "stroke-width": 2.5,
-        ...(tr.w === "cover" ? { "stroke-dasharray": "1 3.5" } : {}),
       }));
 
-      if (tr.ws && g.offScale) {
+      if (tr.ws && g.offScale && !shared.has(tr.s)) {
         // chevron: "this starts earlier than the view shows"
         lane.appendChild(el("path", {
           d: `M ${g.x0 + 7} -5.5 L ${g.x0 + 0.5} 0 L ${g.x0 + 7} 5.5`,
           fill: "none", stroke: col, "stroke-width": 2.5,
           "stroke-linecap": "round", "stroke-linejoin": "round",
         }));
-      } else if (tr.ws) {
+      } else if (tr.ws && !shared.has(tr.s)) {
         lane.appendChild(dot(g.x0, 5.5, tr.w, col));
       }
 
@@ -1016,6 +1078,8 @@
       hit.addEventListener("pointerleave", () => (pop.dataset.show = "false"));
       hit.addEventListener("blur", () => (pop.dataset.show = "false"));
       const open = () => {
+        // Reaching outside the current selection drops it - you have changed the subject.
+        if (selected && !(selected in tr.on)) clearSelection();
         panel.hidden = false;
         panel.innerHTML = "";
         const h = document.createElement("h4");
@@ -1052,6 +1116,25 @@
       nodes.set(tr, lane);
     }
 
+    // One composition dot per shared song, with a stem forking down to each master's lane.
+    const forks = new Map();
+    for (const [songId, block] of shared) {
+      const g = geom.get(block[0]);
+      const col = WRITER[block[0].w].col;
+      const fork = el("g", { class: "lane" });
+      const stem = el("line", { x1: g.x0, x2: g.x0, y1: 0, y2: 0, stroke: col, "stroke-width": 2.5 });
+      fork.appendChild(stem);
+      fork.appendChild(g.offScale
+        ? el("path", {
+            d: `M ${g.x0 + 7} -5.5 L ${g.x0 + 0.5} 0 L ${g.x0 + 7} 5.5`,
+            fill: "none", stroke: col, "stroke-width": 2.5,
+            "stroke-linecap": "round", "stroke-linejoin": "round",
+          })
+        : dot(g.x0, 5.5, block[0].w, col));
+      forkLayer.appendChild(fork);
+      forks.set(songId, { fork, stem, block });
+    }
+
     let selected = null;
     function layout() {
       const n = bottomRow.size;
@@ -1062,7 +1145,33 @@
         lane.setAttribute("transform", `translate(0 ${y})`);
         lane.setAttribute("data-dim", String(Boolean(selected) && !mine));
       }
+      // The stem spans whatever lanes its masters ended up in, and counts as selected when
+      // any one of them is - the composition is part of every master's story.
+      for (const { fork, stem, block } of forks.values()) {
+        // With a release selected, the dot travels with the master that release carries
+        // rather than stretching a stem across the chart to a row that stayed put.
+        const chosen = selected ? block.filter((tr) => selected in tr.on) : block;
+        const rowsIn = chosen.length ? chosen : block;
+        const ys = rowsIn.map((tr) => Number(nodes.get(tr).dataset.y));
+        const top = Math.min(...ys);
+        stem.setAttribute("y1", 0);
+        stem.setAttribute("y2", Math.max(...ys) - top);
+        fork.setAttribute("transform", `translate(0 ${top})`);
+        fork.setAttribute("data-dim", String(Boolean(selected) && chosen.length === 0));
+      }
     }
+
+    function clearSelection() {
+      selected = null;
+      bottomRow.clear();
+      for (const b of rail.children) b.setAttribute("aria-pressed", "false");
+      layout();
+    }
+
+    // Empty plot background also clears it.
+    svg.addEventListener("click", (e) => {
+      if (e.target === svg) { clearSelection(); panel.hidden = true; }
+    });
 
     for (const r of RELEASES) {
       const btn = document.createElement("button");

@@ -513,15 +513,13 @@
           { "person": "ric-marlow", "primary": false, "percent": 50, "basis": "Co-writer of the original.", "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "A Taste of Honey (song)", "url": "https://en.wikipedia.org/wiki/A_Taste_of_Honey_(song)", "accessed": "2026-08-09" }] }
         ],
         "written": {
-          "start": "1960",
-          "end": "1960",
-          "precision": "year",
+          "start": null,
+          "end": null,
+          "precision": null,
           "circa": true,
-          "confidence": "reported",
-          "notes": "Written as an instrumental theme for the 1960 Broadway staging of the 1958 play; Marlow's lyric came later.",
-          "cite": [
-            { "source": "wikipedia", "locator": "A Taste of Honey (song)", "url": "https://en.wikipedia.org/wiki/A_Taste_of_Honey_(song)", "accessed": "2026-08-09" }
-          ]
+          "confidence": "unknown",
+          "notes": "Deliberately not recorded: composition dates for songs written outside the group are out of scope. The original was an instrumental theme for the 1960 Broadway staging of the 1958 play.",
+          "cite": []
         },
         "notes": "The 50/50 split is conventional, not sourced."
       },

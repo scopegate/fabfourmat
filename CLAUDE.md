@@ -171,6 +171,11 @@ Rules:
 - List a person in `shares` only where a source evidences their contribution. A remark like
   "it was mainly his" implies someone else had a hand in it but does not establish who or
   what; that belongs in `notes`, not in a share.
+- **Composition dates for covers are out of scope.** When the writers are outside the group,
+  `written` is nulls with `confidence: "unknown"` and a `notes` line saying it was not
+  researched rather than not found — the distinction matters, because "unresearched" views
+  should not list these as gaps to chase. The original's release date, where it is useful
+  context, goes in `notes`. Who wrote it still goes in `shares`.
 - `category: "cover"` covers **everything written by non-Beatles**, per the brief. The
   actual writers still go in `shares` (with `person` entries in `people.json` marked
   `beatle: false`), so "who wrote *Twist and Shout*" is still answerable.
@@ -382,7 +387,15 @@ implementation:
   for the numbers. Colour therefore never carries identity alone: the legend is always
   present and hover and panel both name the writer.
 - **A row is a master, not a song.** *Love Me Do*'s two takes are two rows sharing one
-  writing date. Selecting a release lights the master that release actually carries.
+  writing date. Selecting a release lights the master that release actually carries. A
+  song's masters pack into adjacent lanes and share **one** composition dot, forked down
+  into each lane — the song was written once however many times it was recorded. Selecting
+  a release moves that dot to the master being shown.
+- **Only the unknown stretch is dotted.** From the first session to the release the line is
+  solid, covers included; the dotted fade is exclusively "we don't know when this was
+  written". Dottedness means one thing.
+- **Reaching outside a selection drops it.** Clicking a track not on the selected release
+  clears the release and opens that track; clicking empty background clears it too.
 - **The hit area is the track's own horizontal extent**, lead-in included, not the width of
   its row — rows are shared, so a full-width target picks up the neighbour.
 - **Lanes pack greedily**; vertical position means nothing and carries no labels. Within a
