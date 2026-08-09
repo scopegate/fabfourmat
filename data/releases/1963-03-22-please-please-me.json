@@ -8,8 +8,18 @@
     "precision": "day",
     "confidence": "documented",
     "cite": [
-      { "source": "jpgr", "locator": "PMC 1202 / PCS 3042", "url": "https://www.jpgr.co.uk/pcs3042.html", "accessed": "2026-08-09" },
-      { "source": "wikipedia", "locator": "Please Please Me", "url": "https://en.wikipedia.org/wiki/Please_Please_Me", "accessed": "2026-08-09" }
+      {
+        "source": "jpgr",
+        "locator": "PMC 1202 / PCS 3042",
+        "url": "https://www.jpgr.co.uk/pcs3042.html",
+        "accessed": "2026-08-09"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Please Please Me",
+        "url": "https://en.wikipedia.org/wiki/Please_Please_Me",
+        "accessed": "2026-08-09"
+      }
     ]
   },
   "stereoReleaseDate": {
@@ -18,22 +28,35 @@
     "confidence": "documented",
     "notes": "The only Beatles LP whose stereo pressing followed the mono by several weeks.",
     "cite": [
-      { "source": "jpgr", "locator": "PCS 3042", "url": "https://www.jpgr.co.uk/pcs3042.html", "accessed": "2026-08-09" },
-      { "source": "wikipedia", "locator": "Please Please Me", "url": "https://en.wikipedia.org/wiki/Please_Please_Me", "accessed": "2026-08-09" }
+      {
+        "source": "jpgr",
+        "locator": "PCS 3042",
+        "url": "https://www.jpgr.co.uk/pcs3042.html",
+        "accessed": "2026-08-09"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "Please Please Me",
+        "url": "https://en.wikipedia.org/wiki/Please_Please_Me",
+        "accessed": "2026-08-09"
+      }
     ]
   },
   "label": "Parlophone",
   "catalogueNumber": "PMC 1202",
-  "catalogueNumbers": { "mono": "PMC 1202", "stereo": "PCS 3042" },
+  "catalogueNumbers": {
+    "mono": "PMC 1202",
+    "stereo": "PCS 3042"
+  },
   "producer": "george-martin",
   "artwork": {
-    "file": null,
+    "file": "assets/artwork/albums/1963-03-please-please-me.jpeg",
     "credit": "Angus McBean",
     "date": "1963-03-05",
     "description": "The group looking down over the stairwell inside EMI's Manchester Square headquarters.",
     "sourceUrl": null,
-    "rights": null,
-    "note": "Asset not yet sourced. Photographer and shoot date recorded ahead of the file."
+    "rights": "cover art, low-res, editorial use",
+    "note": null
   },
   "sleeveNotes": "Tony Barrow",
   "notes": "Ten of the fourteen tracks were cut in a single day, 11 February 1963. The remaining four are the A and B sides of the group's first two singles, and are defined in those release files. Songwriting credits are printed on this LP as 'McCartney-Lennon' rather than the later 'Lennon-McCartney'.",
@@ -55,7 +78,12 @@
             "basis": "Worked out the chords and arrangement alone; Lennon: 'That's Paul doing his usual good job.'",
             "confidence": "reported",
             "cite": [
-              { "source": "wikipedia", "locator": "I Saw Her Standing There", "url": "https://en.wikipedia.org/wiki/I_Saw_Her_Standing_There", "accessed": "2026-08-09" }
+              {
+                "source": "wikipedia",
+                "locator": "I Saw Her Standing There",
+                "url": "https://en.wikipedia.org/wiki/I_Saw_Her_Standing_There",
+                "accessed": "2026-08-09"
+              }
             ]
           },
           {
@@ -65,7 +93,12 @@
             "basis": "Lennon: 'I helped with a couple of the lyrics.'",
             "confidence": "reported",
             "cite": [
-              { "source": "wikipedia", "locator": "I Saw Her Standing There", "url": "https://en.wikipedia.org/wiki/I_Saw_Her_Standing_There", "accessed": "2026-08-09" }
+              {
+                "source": "wikipedia",
+                "locator": "I Saw Her Standing There",
+                "url": "https://en.wikipedia.org/wiki/I_Saw_Her_Standing_There",
+                "accessed": "2026-08-09"
+              }
             ]
           }
         ],
@@ -77,7 +110,12 @@
           "confidence": "reported",
           "notes": "Conceived driving home from a concert in Southport; chords and arrangement worked out on 22 October 1962 at Rory Storm's family home, lyrics continued two days later in London, completed about a month later at Forthlin Road with Lennon. The end date is approximate. Wikipedia attributes the 22 October dating to Lewisohn; that page reference has not been checked against the book itself.",
           "cite": [
-            { "source": "wikipedia", "locator": "I Saw Her Standing There", "url": "https://en.wikipedia.org/wiki/I_Saw_Her_Standing_There", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "I Saw Her Standing There",
+              "url": "https://en.wikipedia.org/wiki/I_Saw_Her_Standing_There",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         "notes": null
@@ -96,15 +134,82 @@
           "confidence": "documented",
           "notes": "The released master is take 1, with the count-in spliced on from take 9, which Martin considered especially spirited.",
           "cite": [
-            { "source": "wikipedia", "locator": "I Saw Her Standing There", "url": "https://en.wikipedia.org/wiki/I_Saw_Her_Standing_There", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "I Saw Her Standing There",
+              "url": "https://en.wikipedia.org/wiki/I_Saw_Her_Standing_There",
+              "accessed": "2026-08-09"
+            }
           ]
         }
       ],
       "personnel": [
-        { "person": "paul-mccartney", "instruments": ["lead-vocal", "bass-guitar", "handclaps"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "I Saw Her Standing There", "url": "https://en.wikipedia.org/wiki/I_Saw_Her_Standing_There", "accessed": "2026-08-09" }] },
-        { "person": "john-lennon", "instruments": ["harmony-vocal", "rhythm-guitar", "handclaps"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "I Saw Her Standing There", "url": "https://en.wikipedia.org/wiki/I_Saw_Her_Standing_There", "accessed": "2026-08-09" }] },
-        { "person": "george-harrison", "instruments": ["lead-guitar", "handclaps"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "I Saw Her Standing There", "url": "https://en.wikipedia.org/wiki/I_Saw_Her_Standing_There", "accessed": "2026-08-09" }] },
-        { "person": "ringo-starr", "instruments": ["drums", "handclaps"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "I Saw Her Standing There", "url": "https://en.wikipedia.org/wiki/I_Saw_Her_Standing_There", "accessed": "2026-08-09" }] }
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Saw Her Standing There",
+              "url": "https://en.wikipedia.org/wiki/I_Saw_Her_Standing_There",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "harmony-vocal",
+            "rhythm-guitar",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Saw Her Standing There",
+              "url": "https://en.wikipedia.org/wiki/I_Saw_Her_Standing_There",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Saw Her Standing There",
+              "url": "https://en.wikipedia.org/wiki/I_Saw_Her_Standing_There",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Saw Her Standing There",
+              "url": "https://en.wikipedia.org/wiki/I_Saw_Her_Standing_There",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
       ],
       "notes": null
     },
@@ -125,7 +230,12 @@
             "basis": "Lennon: 'It was kind of a John song more than a Paul song, but it was written together.'",
             "confidence": "disputed",
             "cite": [
-              { "source": "wikipedia", "locator": "Misery (Beatles song)", "url": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)", "accessed": "2026-08-09" }
+              {
+                "source": "wikipedia",
+                "locator": "Misery (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
             ]
           },
           {
@@ -135,7 +245,12 @@
             "basis": "McCartney: 'I don't think either one of us dominated on that one, it was just a hacking job.'",
             "confidence": "disputed",
             "cite": [
-              { "source": "wikipedia", "locator": "Misery (Beatles song)", "url": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)", "accessed": "2026-08-09" }
+              {
+                "source": "wikipedia",
+                "locator": "Misery (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
             ]
           }
         ],
@@ -147,7 +262,12 @@
           "confidence": "reported",
           "notes": "Started backstage at King's Hall, Stoke-on-Trent on 26 January 1963 and finished at Forthlin Road; the completion date is not recorded.",
           "cite": [
-            { "source": "wikipedia", "locator": "Misery (Beatles song)", "url": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Misery (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         "notes": "Written to order after Helen Shapiro's manager asked the pair for material. Shapiro's people turned it down. The two accounts of the split are recorded here as given and disagree in emphasis, hence confidence 'disputed'."
@@ -166,7 +286,12 @@
           "confidence": "documented",
           "notes": null,
           "cite": [
-            { "source": "wikipedia", "locator": "Misery (Beatles song)", "url": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Misery (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         {
@@ -181,17 +306,100 @@
           "confidence": "documented",
           "notes": "Martin overdubbed the piano part with no Beatles present, recording it at half speed so that it played back correctly at normal speed.",
           "cite": [
-            { "source": "wikipedia", "locator": "Misery (Beatles song)", "url": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)", "accessed": "2026-08-09" },
-            { "source": "wikipedia", "locator": "Please Please Me", "url": "https://en.wikipedia.org/wiki/Please_Please_Me", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Misery (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "wikipedia",
+              "locator": "Please Please Me",
+              "url": "https://en.wikipedia.org/wiki/Please_Please_Me",
+              "accessed": "2026-08-09"
+            }
           ]
         }
       ],
       "personnel": [
-        { "person": "john-lennon", "instruments": ["lead-vocal", "acoustic-guitar"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Misery (Beatles song)", "url": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)", "accessed": "2026-08-09" }] },
-        { "person": "paul-mccartney", "instruments": ["lead-vocal", "bass-guitar"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Misery (Beatles song)", "url": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)", "accessed": "2026-08-09" }] },
-        { "person": "george-harrison", "instruments": ["lead-guitar"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Misery (Beatles song)", "url": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)", "accessed": "2026-08-09" }] },
-        { "person": "ringo-starr", "instruments": ["drums"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Misery (Beatles song)", "url": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)", "accessed": "2026-08-09" }] },
-        { "person": "george-martin", "instruments": ["piano"], "role": "producer", "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Misery (Beatles song)", "url": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)", "accessed": "2026-08-09" }] }
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Misery (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Misery (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Misery (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Misery (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "piano"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Misery (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Misery_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
       ],
       "notes": null
     },
@@ -212,7 +420,12 @@
             "basis": "Sole writer of the original.",
             "confidence": "documented",
             "cite": [
-              { "source": "wikipedia", "locator": "Anna (Go to Him)", "url": "https://en.wikipedia.org/wiki/Anna_(Go_to_Him)", "accessed": "2026-08-09" }
+              {
+                "source": "wikipedia",
+                "locator": "Anna (Go to Him)",
+                "url": "https://en.wikipedia.org/wiki/Anna_(Go_to_Him)",
+                "accessed": "2026-08-09"
+              }
             ]
           }
         ],
@@ -224,7 +437,12 @@
           "confidence": "unknown",
           "notes": "Composition date not established. Alexander's own recording was released as a Dot Records single on 17 September 1962, less than five months before the Beatles cut their version.",
           "cite": [
-            { "source": "wikipedia", "locator": "Anna (Go to Him)", "url": "https://en.wikipedia.org/wiki/Anna_(Go_to_Him)", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Anna (Go to Him)",
+              "url": "https://en.wikipedia.org/wiki/Anna_(Go_to_Him)",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         "notes": null
@@ -243,15 +461,79 @@
           "confidence": "documented",
           "notes": "Take 3 was the master. Cut during the evening session.",
           "cite": [
-            { "source": "wikipedia", "locator": "Anna (Go to Him)", "url": "https://en.wikipedia.org/wiki/Anna_(Go_to_Him)", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Anna (Go to Him)",
+              "url": "https://en.wikipedia.org/wiki/Anna_(Go_to_Him)",
+              "accessed": "2026-08-09"
+            }
           ]
         }
       ],
       "personnel": [
-        { "person": "john-lennon", "instruments": ["lead-vocal", "acoustic-guitar"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Anna (Go to Him)", "url": "https://en.wikipedia.org/wiki/Anna_(Go_to_Him)", "accessed": "2026-08-09" }] },
-        { "person": "paul-mccartney", "instruments": ["bass-guitar", "backing-vocal"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Anna (Go to Him)", "url": "https://en.wikipedia.org/wiki/Anna_(Go_to_Him)", "accessed": "2026-08-09" }] },
-        { "person": "george-harrison", "instruments": ["lead-guitar", "backing-vocal"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Anna (Go to Him)", "url": "https://en.wikipedia.org/wiki/Anna_(Go_to_Him)", "accessed": "2026-08-09" }] },
-        { "person": "ringo-starr", "instruments": ["drums"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Anna (Go to Him)", "url": "https://en.wikipedia.org/wiki/Anna_(Go_to_Him)", "accessed": "2026-08-09" }] }
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Anna (Go to Him)",
+              "url": "https://en.wikipedia.org/wiki/Anna_(Go_to_Him)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "backing-vocal"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Anna (Go to Him)",
+              "url": "https://en.wikipedia.org/wiki/Anna_(Go_to_Him)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar",
+            "backing-vocal"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Anna (Go to Him)",
+              "url": "https://en.wikipedia.org/wiki/Anna_(Go_to_Him)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Anna (Go to Him)",
+              "url": "https://en.wikipedia.org/wiki/Anna_(Go_to_Him)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
       ],
       "notes": null
     },
@@ -265,8 +547,36 @@
         "category": "cover",
         "credit": "Gerry Goffin, Carole King",
         "shares": [
-          { "person": "gerry-goffin", "primary": false, "percent": 50, "basis": "Co-writer of the original.", "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Chains (Cookies song)", "url": "https://en.wikipedia.org/wiki/Chains_(Cookies_song)", "accessed": "2026-08-09" }] },
-          { "person": "carole-king", "primary": false, "percent": 50, "basis": "Co-writer of the original.", "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Chains (Cookies song)", "url": "https://en.wikipedia.org/wiki/Chains_(Cookies_song)", "accessed": "2026-08-09" }] }
+          {
+            "person": "gerry-goffin",
+            "primary": false,
+            "percent": 50,
+            "basis": "Co-writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Chains (Cookies song)",
+                "url": "https://en.wikipedia.org/wiki/Chains_(Cookies_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "carole-king",
+            "primary": false,
+            "percent": 50,
+            "basis": "Co-writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Chains (Cookies song)",
+                "url": "https://en.wikipedia.org/wiki/Chains_(Cookies_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
         ],
         "written": {
           "start": null,
@@ -276,7 +586,12 @@
           "confidence": "unknown",
           "notes": "Composition date not established. The Cookies' original was released in November 1962, three months before the Beatles recorded it.",
           "cite": [
-            { "source": "wikipedia", "locator": "Chains (Cookies song)", "url": "https://en.wikipedia.org/wiki/Chains_(Cookies_song)", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Chains (Cookies song)",
+              "url": "https://en.wikipedia.org/wiki/Chains_(Cookies_song)",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         "notes": "The 50/50 split is the convention for this writing partnership rather than a sourced apportionment; no source breaks the contribution down."
@@ -295,15 +610,80 @@
           "confidence": "documented",
           "notes": "Four takes, the first proving the best. Cut during the evening session.",
           "cite": [
-            { "source": "wikipedia", "locator": "Chains (Cookies song)", "url": "https://en.wikipedia.org/wiki/Chains_(Cookies_song)", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Chains (Cookies song)",
+              "url": "https://en.wikipedia.org/wiki/Chains_(Cookies_song)",
+              "accessed": "2026-08-09"
+            }
           ]
         }
       ],
       "personnel": [
-        { "person": "george-harrison", "instruments": ["lead-vocal", "lead-guitar"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Chains (Cookies song)", "url": "https://en.wikipedia.org/wiki/Chains_(Cookies_song)", "accessed": "2026-08-09" }] },
-        { "person": "john-lennon", "instruments": ["rhythm-guitar", "harmonica", "harmony-vocal"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Chains (Cookies song)", "url": "https://en.wikipedia.org/wiki/Chains_(Cookies_song)", "accessed": "2026-08-09" }] },
-        { "person": "paul-mccartney", "instruments": ["bass-guitar", "harmony-vocal"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Chains (Cookies song)", "url": "https://en.wikipedia.org/wiki/Chains_(Cookies_song)", "accessed": "2026-08-09" }] },
-        { "person": "ringo-starr", "instruments": ["drums"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Chains (Cookies song)", "url": "https://en.wikipedia.org/wiki/Chains_(Cookies_song)", "accessed": "2026-08-09" }] }
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Chains (Cookies song)",
+              "url": "https://en.wikipedia.org/wiki/Chains_(Cookies_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "rhythm-guitar",
+            "harmonica",
+            "harmony-vocal"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Chains (Cookies song)",
+              "url": "https://en.wikipedia.org/wiki/Chains_(Cookies_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "harmony-vocal"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Chains (Cookies song)",
+              "url": "https://en.wikipedia.org/wiki/Chains_(Cookies_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Chains (Cookies song)",
+              "url": "https://en.wikipedia.org/wiki/Chains_(Cookies_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
       ],
       "notes": null
     },
@@ -317,8 +697,36 @@
         "category": "cover",
         "credit": "Luther Dixon, Wes Farrell",
         "shares": [
-          { "person": "luther-dixon", "primary": false, "percent": 50, "basis": "Co-writer of the original.", "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Boys (The Shirelles song)", "url": "https://en.wikipedia.org/wiki/Boys_(The_Shirelles_song)", "accessed": "2026-08-09" }] },
-          { "person": "wes-farrell", "primary": false, "percent": 50, "basis": "Co-writer of the original.", "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Boys (The Shirelles song)", "url": "https://en.wikipedia.org/wiki/Boys_(The_Shirelles_song)", "accessed": "2026-08-09" }] }
+          {
+            "person": "luther-dixon",
+            "primary": false,
+            "percent": 50,
+            "basis": "Co-writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Boys (The Shirelles song)",
+                "url": "https://en.wikipedia.org/wiki/Boys_(The_Shirelles_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "wes-farrell",
+            "primary": false,
+            "percent": 50,
+            "basis": "Co-writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Boys (The Shirelles song)",
+                "url": "https://en.wikipedia.org/wiki/Boys_(The_Shirelles_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
         ],
         "written": {
           "start": null,
@@ -328,7 +736,12 @@
           "confidence": "unknown",
           "notes": "Composition date not established. Released by the Shirelles in November 1960 as the B-side of 'Will You Love Me Tomorrow'.",
           "cite": [
-            { "source": "wikipedia", "locator": "Boys (The Shirelles song)", "url": "https://en.wikipedia.org/wiki/Boys_(The_Shirelles_song)", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Boys (The Shirelles song)",
+              "url": "https://en.wikipedia.org/wiki/Boys_(The_Shirelles_song)",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         "notes": "The 50/50 split is conventional, not sourced."
@@ -347,21 +760,95 @@
           "confidence": "documented",
           "notes": "Recorded in a single take.",
           "cite": [
-            { "source": "wikipedia", "locator": "Boys (The Shirelles song)", "url": "https://en.wikipedia.org/wiki/Boys_(The_Shirelles_song)", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Boys (The Shirelles song)",
+              "url": "https://en.wikipedia.org/wiki/Boys_(The_Shirelles_song)",
+              "accessed": "2026-08-09"
+            }
           ]
         }
       ],
       "personnel": [
-        { "person": "ringo-starr", "instruments": ["lead-vocal", "drums"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Boys (The Shirelles song)", "url": "https://en.wikipedia.org/wiki/Boys_(The_Shirelles_song)", "accessed": "2026-08-09" }] },
-        { "person": "john-lennon", "instruments": ["rhythm-guitar", "backing-vocal"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Boys (The Shirelles song)", "url": "https://en.wikipedia.org/wiki/Boys_(The_Shirelles_song)", "accessed": "2026-08-09" }] },
-        { "person": "paul-mccartney", "instruments": ["bass-guitar", "backing-vocal"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Boys (The Shirelles song)", "url": "https://en.wikipedia.org/wiki/Boys_(The_Shirelles_song)", "accessed": "2026-08-09" }] },
-        { "person": "george-harrison", "instruments": ["lead-guitar", "backing-vocal"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Boys (The Shirelles song)", "url": "https://en.wikipedia.org/wiki/Boys_(The_Shirelles_song)", "accessed": "2026-08-09" }] }
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "lead-vocal",
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Boys (The Shirelles song)",
+              "url": "https://en.wikipedia.org/wiki/Boys_(The_Shirelles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "rhythm-guitar",
+            "backing-vocal"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Boys (The Shirelles song)",
+              "url": "https://en.wikipedia.org/wiki/Boys_(The_Shirelles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "backing-vocal"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Boys (The Shirelles song)",
+              "url": "https://en.wikipedia.org/wiki/Boys_(The_Shirelles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar",
+            "backing-vocal"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Boys (The Shirelles song)",
+              "url": "https://en.wikipedia.org/wiki/Boys_(The_Shirelles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
       ],
       "notes": "Starr's first lead vocal on a Beatles release, and a holdover from his set with Rory Storm and the Hurricanes."
     },
-    { "ref": "ask-me-why", "position": 6, "side": "A", "duration": 144 },
-    { "ref": "please-please-me", "position": 7, "side": "A", "duration": 120 },
-
+    {
+      "ref": "ask-me-why",
+      "position": 6,
+      "side": "A",
+      "duration": 144
+    },
+    {
+      "ref": "please-please-me",
+      "position": 7,
+      "side": "A",
+      "duration": 120
+    },
     {
       "ref": "love-me-do",
       "position": 1,
@@ -369,7 +856,12 @@
       "duration": 139,
       "note": "The album uses the 11 September 1962 remake with Andy White on drums, not the master issued on the single."
     },
-    { "ref": "ps-i-love-you", "position": 2, "side": "B", "duration": 122 },
+    {
+      "ref": "ps-i-love-you",
+      "position": 2,
+      "side": "B",
+      "duration": 122
+    },
     {
       "id": "baby-its-you",
       "position": 3,
@@ -380,9 +872,51 @@
         "category": "cover",
         "credit": "Mack David, Barney Williams, Burt Bacharach",
         "shares": [
-          { "person": "burt-bacharach", "primary": false, "percent": null, "basis": "Music.", "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Baby It's You", "url": "https://en.wikipedia.org/wiki/Baby_It%27s_You", "accessed": "2026-08-09" }] },
-          { "person": "mack-david", "primary": false, "percent": null, "basis": "Lyrics.", "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Baby It's You", "url": "https://en.wikipedia.org/wiki/Baby_It%27s_You", "accessed": "2026-08-09" }] },
-          { "person": "luther-dixon", "primary": false, "percent": null, "basis": "Credited under the pseudonym 'Barney Williams'.", "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Baby It's You", "url": "https://en.wikipedia.org/wiki/Baby_It%27s_You", "accessed": "2026-08-09" }] }
+          {
+            "person": "burt-bacharach",
+            "primary": false,
+            "percent": null,
+            "basis": "Music.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Baby It's You",
+                "url": "https://en.wikipedia.org/wiki/Baby_It%27s_You",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "mack-david",
+            "primary": false,
+            "percent": null,
+            "basis": "Lyrics.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Baby It's You",
+                "url": "https://en.wikipedia.org/wiki/Baby_It%27s_You",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "luther-dixon",
+            "primary": false,
+            "percent": null,
+            "basis": "Credited under the pseudonym 'Barney Williams'.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Baby It's You",
+                "url": "https://en.wikipedia.org/wiki/Baby_It%27s_You",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
         ],
         "written": {
           "start": null,
@@ -392,7 +926,12 @@
           "confidence": "unknown",
           "notes": "Composition date not established. The Shirelles' original was released as a US single in 1961.",
           "cite": [
-            { "source": "wikipedia", "locator": "Baby It's You", "url": "https://en.wikipedia.org/wiki/Baby_It%27s_You", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Baby It's You",
+              "url": "https://en.wikipedia.org/wiki/Baby_It%27s_You",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         "notes": "The sleeve credit uses Dixon's pseudonym; the share resolves to the person."
@@ -411,7 +950,12 @@
           "confidence": "documented",
           "notes": "Cut during the evening session.",
           "cite": [
-            { "source": "wikipedia", "locator": "Baby It's You", "url": "https://en.wikipedia.org/wiki/Baby_It%27s_You", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Baby It's You",
+              "url": "https://en.wikipedia.org/wiki/Baby_It%27s_You",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         {
@@ -426,16 +970,95 @@
           "confidence": "documented",
           "notes": "Martin overdubbed celesta with no Beatles present.",
           "cite": [
-            { "source": "wikipedia", "locator": "Please Please Me", "url": "https://en.wikipedia.org/wiki/Please_Please_Me", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Please Please Me",
+              "url": "https://en.wikipedia.org/wiki/Please_Please_Me",
+              "accessed": "2026-08-09"
+            }
           ]
         }
       ],
       "personnel": [
-        { "person": "john-lennon", "instruments": ["lead-vocal", "rhythm-guitar"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Baby It's You", "url": "https://en.wikipedia.org/wiki/Baby_It%27s_You", "accessed": "2026-08-09" }] },
-        { "person": "paul-mccartney", "instruments": ["bass-guitar", "backing-vocal"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Baby It's You", "url": "https://en.wikipedia.org/wiki/Baby_It%27s_You", "accessed": "2026-08-09" }] },
-        { "person": "george-harrison", "instruments": ["lead-guitar", "backing-vocal"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Baby It's You", "url": "https://en.wikipedia.org/wiki/Baby_It%27s_You", "accessed": "2026-08-09" }] },
-        { "person": "ringo-starr", "instruments": ["drums"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Baby It's You", "url": "https://en.wikipedia.org/wiki/Baby_It%27s_You", "accessed": "2026-08-09" }] },
-        { "person": "george-martin", "instruments": ["celesta"], "role": "producer", "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Baby It's You", "url": "https://en.wikipedia.org/wiki/Baby_It%27s_You", "accessed": "2026-08-09" }] }
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Baby It's You",
+              "url": "https://en.wikipedia.org/wiki/Baby_It%27s_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "backing-vocal"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Baby It's You",
+              "url": "https://en.wikipedia.org/wiki/Baby_It%27s_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar",
+            "backing-vocal"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Baby It's You",
+              "url": "https://en.wikipedia.org/wiki/Baby_It%27s_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Baby It's You",
+              "url": "https://en.wikipedia.org/wiki/Baby_It%27s_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "celesta"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Baby It's You",
+              "url": "https://en.wikipedia.org/wiki/Baby_It%27s_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
       ],
       "notes": null
     },
@@ -456,7 +1079,12 @@
             "basis": "'primarily composed by John Lennon'.",
             "confidence": "reported",
             "cite": [
-              { "source": "wikipedia", "locator": "Do You Want to Know a Secret", "url": "https://en.wikipedia.org/wiki/Do_You_Want_to_Know_a_Secret", "accessed": "2026-08-09" }
+              {
+                "source": "wikipedia",
+                "locator": "Do You Want to Know a Secret",
+                "url": "https://en.wikipedia.org/wiki/Do_You_Want_to_Know_a_Secret",
+                "accessed": "2026-08-09"
+              }
             ]
           }
         ],
@@ -468,7 +1096,12 @@
           "confidence": "reported",
           "notes": "Sourced as 'autumn 1962'; the month range is this project's reading of that phrase.",
           "cite": [
-            { "source": "wikipedia", "locator": "Do You Want to Know a Secret", "url": "https://en.wikipedia.org/wiki/Do_You_Want_to_Know_a_Secret", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Do You Want to Know a Secret",
+              "url": "https://en.wikipedia.org/wiki/Do_You_Want_to_Know_a_Secret",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         "notes": "Lennon said he knew as soon as he had finished it that it suited Harrison, who sings it."
@@ -487,15 +1120,79 @@
           "confidence": "documented",
           "notes": null,
           "cite": [
-            { "source": "wikipedia", "locator": "Do You Want to Know a Secret", "url": "https://en.wikipedia.org/wiki/Do_You_Want_to_Know_a_Secret", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Do You Want to Know a Secret",
+              "url": "https://en.wikipedia.org/wiki/Do_You_Want_to_Know_a_Secret",
+              "accessed": "2026-08-09"
+            }
           ]
         }
       ],
       "personnel": [
-        { "person": "george-harrison", "instruments": ["lead-vocal", "acoustic-guitar"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Do You Want to Know a Secret", "url": "https://en.wikipedia.org/wiki/Do_You_Want_to_Know_a_Secret", "accessed": "2026-08-09" }] },
-        { "person": "john-lennon", "instruments": ["acoustic-guitar", "backing-vocal"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Do You Want to Know a Secret", "url": "https://en.wikipedia.org/wiki/Do_You_Want_to_Know_a_Secret", "accessed": "2026-08-09" }] },
-        { "person": "paul-mccartney", "instruments": ["bass-guitar", "backing-vocal"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Do You Want to Know a Secret", "url": "https://en.wikipedia.org/wiki/Do_You_Want_to_Know_a_Secret", "accessed": "2026-08-09" }] },
-        { "person": "ringo-starr", "instruments": ["drums"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Do You Want to Know a Secret", "url": "https://en.wikipedia.org/wiki/Do_You_Want_to_Know_a_Secret", "accessed": "2026-08-09" }] }
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Do You Want to Know a Secret",
+              "url": "https://en.wikipedia.org/wiki/Do_You_Want_to_Know_a_Secret",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "acoustic-guitar",
+            "backing-vocal"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Do You Want to Know a Secret",
+              "url": "https://en.wikipedia.org/wiki/Do_You_Want_to_Know_a_Secret",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "backing-vocal"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Do You Want to Know a Secret",
+              "url": "https://en.wikipedia.org/wiki/Do_You_Want_to_Know_a_Secret",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Do You Want to Know a Secret",
+              "url": "https://en.wikipedia.org/wiki/Do_You_Want_to_Know_a_Secret",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
       ],
       "notes": "Harrison's first lead vocal on a Beatles original."
     },
@@ -509,8 +1206,36 @@
         "category": "cover",
         "credit": "Bobby Scott, Ric Marlow",
         "shares": [
-          { "person": "bobby-scott", "primary": false, "percent": 50, "basis": "Co-writer of the original.", "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "A Taste of Honey (song)", "url": "https://en.wikipedia.org/wiki/A_Taste_of_Honey_(song)", "accessed": "2026-08-09" }] },
-          { "person": "ric-marlow", "primary": false, "percent": 50, "basis": "Co-writer of the original.", "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "A Taste of Honey (song)", "url": "https://en.wikipedia.org/wiki/A_Taste_of_Honey_(song)", "accessed": "2026-08-09" }] }
+          {
+            "person": "bobby-scott",
+            "primary": false,
+            "percent": 50,
+            "basis": "Co-writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "A Taste of Honey (song)",
+                "url": "https://en.wikipedia.org/wiki/A_Taste_of_Honey_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "ric-marlow",
+            "primary": false,
+            "percent": 50,
+            "basis": "Co-writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "A Taste of Honey (song)",
+                "url": "https://en.wikipedia.org/wiki/A_Taste_of_Honey_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
         ],
         "written": {
           "start": null,
@@ -537,16 +1262,86 @@
           "confidence": "documented",
           "notes": "McCartney's lead vocal was double-tracked, during the morning session.",
           "cite": [
-            { "source": "wikipedia", "locator": "A Taste of Honey (song)", "url": "https://en.wikipedia.org/wiki/A_Taste_of_Honey_(song)", "accessed": "2026-08-09" },
-            { "source": "wikipedia", "locator": "Please Please Me", "url": "https://en.wikipedia.org/wiki/Please_Please_Me", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "A Taste of Honey (song)",
+              "url": "https://en.wikipedia.org/wiki/A_Taste_of_Honey_(song)",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "wikipedia",
+              "locator": "Please Please Me",
+              "url": "https://en.wikipedia.org/wiki/Please_Please_Me",
+              "accessed": "2026-08-09"
+            }
           ]
         }
       ],
       "personnel": [
-        { "person": "paul-mccartney", "instruments": ["lead-vocal", "bass-guitar"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "A Taste of Honey (song)", "url": "https://en.wikipedia.org/wiki/A_Taste_of_Honey_(song)", "accessed": "2026-08-09" }] },
-        { "person": "john-lennon", "instruments": ["acoustic-guitar", "backing-vocal"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "A Taste of Honey (song)", "url": "https://en.wikipedia.org/wiki/A_Taste_of_Honey_(song)", "accessed": "2026-08-09" }] },
-        { "person": "george-harrison", "instruments": ["lead-guitar", "backing-vocal"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "A Taste of Honey (song)", "url": "https://en.wikipedia.org/wiki/A_Taste_of_Honey_(song)", "accessed": "2026-08-09" }] },
-        { "person": "ringo-starr", "instruments": ["drums"], "note": "Played with brushes.", "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "A Taste of Honey (song)", "url": "https://en.wikipedia.org/wiki/A_Taste_of_Honey_(song)", "accessed": "2026-08-09" }] }
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Taste of Honey (song)",
+              "url": "https://en.wikipedia.org/wiki/A_Taste_of_Honey_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "acoustic-guitar",
+            "backing-vocal"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Taste of Honey (song)",
+              "url": "https://en.wikipedia.org/wiki/A_Taste_of_Honey_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar",
+            "backing-vocal"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Taste of Honey (song)",
+              "url": "https://en.wikipedia.org/wiki/A_Taste_of_Honey_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "note": "Played with brushes.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Taste of Honey (song)",
+              "url": "https://en.wikipedia.org/wiki/A_Taste_of_Honey_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
       ],
       "notes": null
     },
@@ -567,7 +1362,12 @@
             "basis": "Credited as the main writer; Lennon: 'my attempt at a sort of Motown, black thing'.",
             "confidence": "disputed",
             "cite": [
-              { "source": "wikipedia", "locator": "There's a Place", "url": "https://en.wikipedia.org/wiki/There%27s_a_Place", "accessed": "2026-08-09" }
+              {
+                "source": "wikipedia",
+                "locator": "There's a Place",
+                "url": "https://en.wikipedia.org/wiki/There%27s_a_Place",
+                "accessed": "2026-08-09"
+              }
             ]
           },
           {
@@ -577,7 +1377,12 @@
             "basis": "McCartney later claimed co-authorship, saying he took the title phrase from 'There's a Place for Us' in West Side Story.",
             "confidence": "disputed",
             "cite": [
-              { "source": "wikipedia", "locator": "There's a Place", "url": "https://en.wikipedia.org/wiki/There%27s_a_Place", "accessed": "2026-08-09" }
+              {
+                "source": "wikipedia",
+                "locator": "There's a Place",
+                "url": "https://en.wikipedia.org/wiki/There%27s_a_Place",
+                "accessed": "2026-08-09"
+              }
             ]
           }
         ],
@@ -588,7 +1393,12 @@
           "circa": true,
           "confidence": "unknown",
           "cite": [
-            { "source": "wikipedia", "locator": "There's a Place", "url": "https://en.wikipedia.org/wiki/There%27s_a_Place", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "There's a Place",
+              "url": "https://en.wikipedia.org/wiki/There%27s_a_Place",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         "notes": "The two men's accounts conflict: Lennon is treated as the main writer, McCartney claims a co-write. Recorded as disputed rather than resolved."
@@ -607,16 +1417,86 @@
           "confidence": "documented",
           "notes": "Ten takes of the backing, then Lennon overdubbed harmonica across takes 11 to 13; take 13 was the master. The first song attempted at the 10am start of the marathon session.",
           "cite": [
-            { "source": "wikipedia", "locator": "There's a Place", "url": "https://en.wikipedia.org/wiki/There%27s_a_Place", "accessed": "2026-08-09" },
-            { "source": "wikipedia", "locator": "Please Please Me", "url": "https://en.wikipedia.org/wiki/Please_Please_Me", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "There's a Place",
+              "url": "https://en.wikipedia.org/wiki/There%27s_a_Place",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "wikipedia",
+              "locator": "Please Please Me",
+              "url": "https://en.wikipedia.org/wiki/Please_Please_Me",
+              "accessed": "2026-08-09"
+            }
           ]
         }
       ],
       "personnel": [
-        { "person": "john-lennon", "instruments": ["lead-vocal", "harmonica", "rhythm-guitar"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "There's a Place", "url": "https://en.wikipedia.org/wiki/There%27s_a_Place", "accessed": "2026-08-09" }] },
-        { "person": "paul-mccartney", "instruments": ["lead-vocal", "bass-guitar"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "There's a Place", "url": "https://en.wikipedia.org/wiki/There%27s_a_Place", "accessed": "2026-08-09" }] },
-        { "person": "george-harrison", "instruments": ["backing-vocal", "lead-guitar"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "There's a Place", "url": "https://en.wikipedia.org/wiki/There%27s_a_Place", "accessed": "2026-08-09" }] },
-        { "person": "ringo-starr", "instruments": ["drums"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "There's a Place", "url": "https://en.wikipedia.org/wiki/There%27s_a_Place", "accessed": "2026-08-09" }] }
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "harmonica",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "There's a Place",
+              "url": "https://en.wikipedia.org/wiki/There%27s_a_Place",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "There's a Place",
+              "url": "https://en.wikipedia.org/wiki/There%27s_a_Place",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "There's a Place",
+              "url": "https://en.wikipedia.org/wiki/There%27s_a_Place",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "There's a Place",
+              "url": "https://en.wikipedia.org/wiki/There%27s_a_Place",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
       ],
       "notes": null
     },
@@ -630,8 +1510,36 @@
         "category": "cover",
         "credit": "Phil Medley, Bert Russell",
         "shares": [
-          { "person": "phil-medley", "primary": false, "percent": 50, "basis": "Co-writer of the original.", "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Twist and Shout", "url": "https://en.wikipedia.org/wiki/Twist_and_Shout", "accessed": "2026-08-09" }] },
-          { "person": "bert-berns", "primary": false, "percent": 50, "basis": "Co-writer of the original, credited as 'Bert Russell'.", "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Twist and Shout", "url": "https://en.wikipedia.org/wiki/Twist_and_Shout", "accessed": "2026-08-09" }] }
+          {
+            "person": "phil-medley",
+            "primary": false,
+            "percent": 50,
+            "basis": "Co-writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Twist and Shout",
+                "url": "https://en.wikipedia.org/wiki/Twist_and_Shout",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "bert-berns",
+            "primary": false,
+            "percent": 50,
+            "basis": "Co-writer of the original, credited as 'Bert Russell'.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Twist and Shout",
+                "url": "https://en.wikipedia.org/wiki/Twist_and_Shout",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
         ],
         "written": {
           "start": null,
@@ -641,7 +1549,12 @@
           "confidence": "unknown",
           "notes": "Composition date not established. First released by the Top Notes in August 1961.",
           "cite": [
-            { "source": "wikipedia", "locator": "Twist and Shout", "url": "https://en.wikipedia.org/wiki/Twist_and_Shout", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Twist and Shout",
+              "url": "https://en.wikipedia.org/wiki/Twist_and_Shout",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         "notes": "The 50/50 split is conventional, not sourced."
@@ -660,16 +1573,85 @@
           "confidence": "documented",
           "notes": "Held back to the very end of the ten-hour session because Martin knew Lennon's voice would not survive it. Lennon, who had arrived with a bad cold, was hoarse; a second take was attempted and abandoned because he had nothing left.",
           "cite": [
-            { "source": "wikipedia", "locator": "Twist and Shout", "url": "https://en.wikipedia.org/wiki/Twist_and_Shout", "accessed": "2026-08-09" },
-            { "source": "wikipedia", "locator": "Please Please Me", "url": "https://en.wikipedia.org/wiki/Please_Please_Me", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Twist and Shout",
+              "url": "https://en.wikipedia.org/wiki/Twist_and_Shout",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "wikipedia",
+              "locator": "Please Please Me",
+              "url": "https://en.wikipedia.org/wiki/Please_Please_Me",
+              "accessed": "2026-08-09"
+            }
           ]
         }
       ],
       "personnel": [
-        { "person": "john-lennon", "instruments": ["lead-vocal", "acoustic-guitar"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Twist and Shout", "url": "https://en.wikipedia.org/wiki/Twist_and_Shout", "accessed": "2026-08-09" }] },
-        { "person": "paul-mccartney", "instruments": ["backing-vocal", "bass-guitar"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Twist and Shout", "url": "https://en.wikipedia.org/wiki/Twist_and_Shout", "accessed": "2026-08-09" }] },
-        { "person": "george-harrison", "instruments": ["backing-vocal", "lead-guitar"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Twist and Shout", "url": "https://en.wikipedia.org/wiki/Twist_and_Shout", "accessed": "2026-08-09" }] },
-        { "person": "ringo-starr", "instruments": ["drums"], "confidence": "documented", "cite": [{ "source": "wikipedia", "locator": "Twist and Shout", "url": "https://en.wikipedia.org/wiki/Twist_and_Shout", "accessed": "2026-08-09" }] }
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Twist and Shout",
+              "url": "https://en.wikipedia.org/wiki/Twist_and_Shout",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "backing-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Twist and Shout",
+              "url": "https://en.wikipedia.org/wiki/Twist_and_Shout",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Twist and Shout",
+              "url": "https://en.wikipedia.org/wiki/Twist_and_Shout",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Twist and Shout",
+              "url": "https://en.wikipedia.org/wiki/Twist_and_Shout",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
       ],
       "notes": null
     }

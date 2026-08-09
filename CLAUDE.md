@@ -58,8 +58,10 @@ data/
     1963-11-22-with-the-beatles.json
     ...
 assets/
-  artwork/              # front cover per release, <release-id>.jpg
-    thumbs/             # generated derivatives
+  artwork/              # front cover per release, named after the sleeve
+    albums/             #   1963-03-please-please-me.jpeg
+    eps/
+    singles/
 scripts/                # build/validation helpers
 ```
 
@@ -274,6 +276,12 @@ Beyond the block above: `producer` (person id), `sleeveNotes` (string),
 `catalogueNumbers` (`{ "mono": …, "stereo": … }` — `catalogueNumber` remains the primary
 one for display), and `stereoReleaseDate` as a full date object where the stereo pressing
 came out separately, as it did for *Please Please Me*.
+
+**`containsNewTracks` is required on every EP** and forbidden elsewhere. Most of the EPs
+repackage tracks already issued on an album or single; a handful — *Long Tall Sally*,
+*Magical Mystery Tour* — brought new material. Without the flag the EPs trebly count songs
+in every tally and clutter the chronology with releases that carry nothing new, so the
+visualiser needs a cheap way to set them aside. The validator enforces it.
 
 ### `data/people.json`
 
@@ -518,10 +526,13 @@ node scripts/build-index.mjs
   an uncited book page, an unreferenced person) do not. `--quiet` suppresses warnings.
 - **Keep the registries tight.** A person is added to `people.json` when a release actually
   references them, not in advance — the validator warns about entries nothing points at.
-- **Artwork**: one front cover per release at `assets/artwork/<release-id>.jpg`, longest
-  edge ~1400px. Record provenance in the release's `artwork` block. These are copyrighted
-  covers used editorially — keep them low-res, keep the credit, and don't ship them as a
-  redistributable asset pack.
+- **Artwork** lives in `assets/artwork/{albums,eps,singles}/`, named `YYYY-MM-<slug>` after
+  the sleeve rather than the release id. Point at it with `artwork.file` as a repo-relative
+  path and record provenance in the same block. `build-index.mjs` copies whatever is
+  referenced into `web/public/artwork/<release-id>.<ext>` and adds a servable `src`, because
+  the site cannot serve `assets/` — so the app reads `artwork.src`, never `artwork.file`.
+  These are copyrighted covers used editorially: keep them low-res, keep the credit, and
+  don't ship them as a redistributable asset pack.
 - **Prefer Lewisohn for anything session-related.** For authorship splits, expect to cite
   two sources that disagree (typically Lennon's 1980 *Playboy* interview vs. McCartney via
   Miles) and record both.

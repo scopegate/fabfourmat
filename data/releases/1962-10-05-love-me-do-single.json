@@ -8,13 +8,28 @@
     "precision": "day",
     "confidence": "documented",
     "cite": [
-      { "source": "wikipedia", "locator": "Love Me Do", "url": "https://en.wikipedia.org/wiki/Love_Me_Do", "accessed": "2026-08-09" }
+      {
+        "source": "wikipedia",
+        "locator": "Love Me Do",
+        "url": "https://en.wikipedia.org/wiki/Love_Me_Do",
+        "accessed": "2026-08-09"
+      }
     ]
   },
   "label": "Parlophone",
   "catalogueNumber": "R 4949",
-  "catalogueNumbers": { "mono": "R 4949" },
-  "artwork": null,
+  "catalogueNumbers": {
+    "mono": "R 4949"
+  },
+  "artwork": {
+    "file": "assets/artwork/singles/1962-10-love-me-do.jpg",
+    "credit": null,
+    "date": null,
+    "description": "Parlophone company sleeve.",
+    "sourceUrl": null,
+    "rights": "cover art, low-res, editorial use",
+    "note": null
+  },
   "notes": "Outside the 1963-1970 release window, but included because both of its songs appear on Please Please Me and the dataset defines each song at its earliest UK release. Issued on Parlophone's red label, which was discontinued in January 1963.",
   "tracks": [
     {
@@ -34,7 +49,12 @@
             "basis": "Verse and chorus.",
             "confidence": "reported",
             "cite": [
-              { "source": "wikipedia", "locator": "Love Me Do", "url": "https://en.wikipedia.org/wiki/Love_Me_Do", "accessed": "2026-08-09" }
+              {
+                "source": "wikipedia",
+                "locator": "Love Me Do",
+                "url": "https://en.wikipedia.org/wiki/Love_Me_Do",
+                "accessed": "2026-08-09"
+              }
             ]
           },
           {
@@ -44,7 +64,12 @@
             "basis": "Middle eight.",
             "confidence": "reported",
             "cite": [
-              { "source": "wikipedia", "locator": "Love Me Do", "url": "https://en.wikipedia.org/wiki/Love_Me_Do", "accessed": "2026-08-09" }
+              {
+                "source": "wikipedia",
+                "locator": "Love Me Do",
+                "url": "https://en.wikipedia.org/wiki/Love_Me_Do",
+                "accessed": "2026-08-09"
+              }
             ]
           }
         ],
@@ -55,7 +80,12 @@
           "circa": true,
           "confidence": "unknown",
           "cite": [
-            { "source": "wikipedia", "locator": "Love Me Do", "url": "https://en.wikipedia.org/wiki/Love_Me_Do", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Love Me Do",
+              "url": "https://en.wikipedia.org/wiki/Love_Me_Do",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         "notes": "Sourced only as 'written several years before being recorded, and prior to the existence of the Beatles', which puts it around 1958-59 but is not precise enough to record as a date. The oldest song in the released catalogue by some distance."
@@ -73,7 +103,12 @@
           "confidence": "documented",
           "notes": "Starr on drums. This is the master issued on the 1962 single.",
           "cite": [
-            { "source": "wikipedia", "locator": "Love Me Do", "url": "https://en.wikipedia.org/wiki/Love_Me_Do", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Love Me Do",
+              "url": "https://en.wikipedia.org/wiki/Love_Me_Do",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         {
@@ -88,7 +123,12 @@
           "confidence": "documented",
           "notes": "Re-recorded with session drummer Andy White, Starr moving to tambourine. This is the master used on Please Please Me and all later reissues.",
           "cite": [
-            { "source": "wikipedia", "locator": "Love Me Do", "url": "https://en.wikipedia.org/wiki/Love_Me_Do", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Love Me Do",
+              "url": "https://en.wikipedia.org/wiki/Love_Me_Do",
+              "accessed": "2026-08-09"
+            }
           ]
         }
       ],
@@ -96,75 +136,138 @@
         {
           "id": "1962-09-04",
           "label": "4 September 1962 master",
-          "sessions": ["1962-09-04"],
-          "usedOn": ["love-me-do-single"],
+          "sessions": [
+            "1962-09-04"
+          ],
+          "usedOn": [
+            "love-me-do-single"
+          ],
           "notes": "Starr on drums. Issued on the 1962 single and superseded thereafter.",
           "cite": [
-            { "source": "wikipedia", "locator": "Love Me Do", "url": "https://en.wikipedia.org/wiki/Love_Me_Do", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Love Me Do",
+              "url": "https://en.wikipedia.org/wiki/Love_Me_Do",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         {
           "id": "1962-09-11",
           "label": "11 September 1962 remake",
-          "sessions": ["1962-09-11"],
-          "usedOn": ["please-please-me"],
+          "sessions": [
+            "1962-09-11"
+          ],
+          "usedOn": [
+            "please-please-me"
+          ],
           "notes": "Andy White on drums, Starr moved to tambourine. Used on Please Please Me and every later reissue.",
           "cite": [
-            { "source": "wikipedia", "locator": "Love Me Do", "url": "https://en.wikipedia.org/wiki/Love_Me_Do", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Love Me Do",
+              "url": "https://en.wikipedia.org/wiki/Love_Me_Do",
+              "accessed": "2026-08-09"
+            }
           ]
         }
       ],
       "personnel": [
         {
           "person": "paul-mccartney",
-          "instruments": ["lead-vocal", "bass-guitar"],
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
           "confidence": "documented",
           "cite": [
-            { "source": "wikipedia", "locator": "Love Me Do", "url": "https://en.wikipedia.org/wiki/Love_Me_Do", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Love Me Do",
+              "url": "https://en.wikipedia.org/wiki/Love_Me_Do",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         {
           "person": "john-lennon",
-          "instruments": ["harmony-vocal", "acoustic-guitar", "harmonica"],
+          "instruments": [
+            "harmony-vocal",
+            "acoustic-guitar",
+            "harmonica"
+          ],
           "confidence": "documented",
           "cite": [
-            { "source": "wikipedia", "locator": "Love Me Do", "url": "https://en.wikipedia.org/wiki/Love_Me_Do", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Love Me Do",
+              "url": "https://en.wikipedia.org/wiki/Love_Me_Do",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         {
           "person": "george-harrison",
-          "instruments": ["acoustic-guitar"],
+          "instruments": [
+            "acoustic-guitar"
+          ],
           "confidence": "documented",
           "cite": [
-            { "source": "wikipedia", "locator": "Love Me Do", "url": "https://en.wikipedia.org/wiki/Love_Me_Do", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Love Me Do",
+              "url": "https://en.wikipedia.org/wiki/Love_Me_Do",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         {
           "person": "ringo-starr",
-          "instruments": ["drums"],
+          "instruments": [
+            "drums"
+          ],
           "master": "1962-09-04",
           "confidence": "documented",
           "cite": [
-            { "source": "wikipedia", "locator": "Love Me Do", "url": "https://en.wikipedia.org/wiki/Love_Me_Do", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Love Me Do",
+              "url": "https://en.wikipedia.org/wiki/Love_Me_Do",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         {
           "person": "ringo-starr",
-          "instruments": ["tambourine"],
+          "instruments": [
+            "tambourine"
+          ],
           "master": "1962-09-11",
           "confidence": "documented",
           "cite": [
-            { "source": "wikipedia", "locator": "Love Me Do", "url": "https://en.wikipedia.org/wiki/Love_Me_Do", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Love Me Do",
+              "url": "https://en.wikipedia.org/wiki/Love_Me_Do",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         {
           "person": "andy-white",
-          "instruments": ["drums"],
+          "instruments": [
+            "drums"
+          ],
           "role": "session",
           "master": "1962-09-11",
           "confidence": "documented",
           "cite": [
-            { "source": "wikipedia", "locator": "Love Me Do", "url": "https://en.wikipedia.org/wiki/Love_Me_Do", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "Love Me Do",
+              "url": "https://en.wikipedia.org/wiki/Love_Me_Do",
+              "accessed": "2026-08-09"
+            }
           ]
         }
       ],
@@ -187,7 +290,12 @@
             "basis": "Lennon in 1980: 'That's Paul's song... It was mainly his song.'",
             "confidence": "reported",
             "cite": [
-              { "source": "wikipedia", "locator": "P.S. I Love You (Beatles song)", "url": "https://en.wikipedia.org/wiki/P.S._I_Love_You_(Beatles_song)", "accessed": "2026-08-09" }
+              {
+                "source": "wikipedia",
+                "locator": "P.S. I Love You (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/P.S._I_Love_You_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
             ]
           }
         ],
@@ -199,7 +307,12 @@
           "confidence": "reported",
           "notes": "Sourced as 'spring 1962, while Paul McCartney was in Hamburg'; the month range is this project's reading of 'spring', not the source's.",
           "cite": [
-            { "source": "wikipedia", "locator": "P.S. I Love You (Beatles song)", "url": "https://en.wikipedia.org/wiki/P.S._I_Love_You_(Beatles_song)", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "P.S. I Love You (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/P.S._I_Love_You_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         "notes": "Lennon's 'mainly his' implies some contribution of his own, but no source specifies it, so he is not listed as a sharer."
@@ -217,50 +330,93 @@
           "confidence": "documented",
           "notes": null,
           "cite": [
-            { "source": "wikipedia", "locator": "P.S. I Love You (Beatles song)", "url": "https://en.wikipedia.org/wiki/P.S._I_Love_You_(Beatles_song)", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "P.S. I Love You (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/P.S._I_Love_You_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
           ]
         }
       ],
       "personnel": [
         {
           "person": "paul-mccartney",
-          "instruments": ["lead-vocal", "bass-guitar"],
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
           "confidence": "documented",
           "cite": [
-            { "source": "wikipedia", "locator": "P.S. I Love You (Beatles song)", "url": "https://en.wikipedia.org/wiki/P.S._I_Love_You_(Beatles_song)", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "P.S. I Love You (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/P.S._I_Love_You_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         {
           "person": "john-lennon",
-          "instruments": ["acoustic-guitar", "backing-vocal"],
+          "instruments": [
+            "acoustic-guitar",
+            "backing-vocal"
+          ],
           "confidence": "documented",
           "cite": [
-            { "source": "wikipedia", "locator": "P.S. I Love You (Beatles song)", "url": "https://en.wikipedia.org/wiki/P.S._I_Love_You_(Beatles_song)", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "P.S. I Love You (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/P.S._I_Love_You_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         {
           "person": "george-harrison",
-          "instruments": ["acoustic-guitar", "backing-vocal"],
+          "instruments": [
+            "acoustic-guitar",
+            "backing-vocal"
+          ],
           "confidence": "documented",
           "cite": [
-            { "source": "wikipedia", "locator": "P.S. I Love You (Beatles song)", "url": "https://en.wikipedia.org/wiki/P.S._I_Love_You_(Beatles_song)", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "P.S. I Love You (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/P.S._I_Love_You_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         {
           "person": "ringo-starr",
-          "instruments": ["maracas"],
+          "instruments": [
+            "maracas"
+          ],
           "confidence": "documented",
           "cite": [
-            { "source": "wikipedia", "locator": "P.S. I Love You (Beatles song)", "url": "https://en.wikipedia.org/wiki/P.S._I_Love_You_(Beatles_song)", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "P.S. I Love You (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/P.S._I_Love_You_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
           ]
         },
         {
           "person": "andy-white",
-          "instruments": ["drums"],
+          "instruments": [
+            "drums"
+          ],
           "role": "session",
           "confidence": "documented",
           "cite": [
-            { "source": "wikipedia", "locator": "P.S. I Love You (Beatles song)", "url": "https://en.wikipedia.org/wiki/P.S._I_Love_You_(Beatles_song)", "accessed": "2026-08-09" }
+            {
+              "source": "wikipedia",
+              "locator": "P.S. I Love You (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/P.S._I_Love_You_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
           ]
         }
       ],

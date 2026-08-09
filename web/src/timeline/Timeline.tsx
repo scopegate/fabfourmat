@@ -2,7 +2,7 @@ import { useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 
-import { useCatalogue, useInstruments, usePeople, useStudios } from '../catalogue';
+import { artworkUrl, useCatalogue, useInstruments, usePeople, useStudios } from '../catalogue';
 import type { Release } from '../types';
 import { buildRows, domainOf, packRows, yearTicks, type Row } from './layout';
 import { LANE_HEIGHT, TrackMark, colourFor } from './TrackMark';
@@ -307,7 +307,7 @@ function Rail({
           onClick={() => onSelect(release.id)}
         >
           <span className="tl-art">
-            {release.artwork?.file ? <img src={release.artwork.file} alt="" /> : release.type}
+            {artworkUrl(release) ? <img src={artworkUrl(release)!} alt="" /> : release.type}
           </span>
           <span className="tl-sleeve-name">{release.title}</span>
           <span className="tl-sleeve-date">{release.releaseDate.value}</span>

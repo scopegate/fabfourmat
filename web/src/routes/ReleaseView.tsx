@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { AnimatePresence, motion } from 'motion/react';
 
-import { primaryWriter, useBeatleTally, useCatalogue, useInstruments, usePeople, useStudios } from '../catalogue';
+import { artworkUrl, primaryWriter, useBeatleTally, useCatalogue, useInstruments, usePeople, useStudios } from '../catalogue';
 import type { Song } from '../types';
 
 const mmss = (s: number | null) => (s === null ? '' : `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`);
@@ -164,8 +164,8 @@ export default function ReleaseView() {
 
       <header className="release-header">
         <motion.span layoutId={`sleeve-${release.id}`} className="sleeve large" data-type={release.type}>
-          {release.artwork?.file ? (
-            <img src={release.artwork.file} alt="" />
+          {artworkUrl(release) ? (
+            <img src={artworkUrl(release)!} alt="" />
           ) : (
             <span className="sleeve-placeholder">{release.type}</span>
           )}

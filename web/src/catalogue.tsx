@@ -1,5 +1,5 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
-import type { Catalogue, Song } from './types';
+import type { Catalogue, Release, Song } from './types';
 
 // One fetch of the generated payload, held in context. The file is built by
 // scripts/build-index.mjs into web/public/catalogue.json before dev and build.
@@ -75,6 +75,15 @@ export function useBeatleTally() {
 /** The writer the visualiser counts a song against, or null where sources say it was even. */
 export function primaryWriter(song: Song): string | null {
   return song.writing.shares.find((s) => s.primary)?.person ?? null;
+}
+
+/**
+ * Servable URL for a release's sleeve, or null where none is sourced yet. The path in the
+ * data points into assets/, which the site does not serve; build-index copies the file into
+ * the app's public dir and records `src`.
+ */
+export function artworkUrl(release: Release): string | null {
+  return release.artwork?.src ? `${import.meta.env.BASE_URL}${release.artwork.src}` : null;
 }
 
 /** First session date - the answer to "when was this recorded". */

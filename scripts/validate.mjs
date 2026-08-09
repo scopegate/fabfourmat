@@ -165,6 +165,14 @@ for (const filename of files) {
   if (!RELEASE_TYPE.includes(release.type)) {
     err(file, 'type', `"${release.type}" is not one of ${RELEASE_TYPE.join(', ')}`);
   }
+  // Most EPs repackage tracks already issued elsewhere. The flag says which ones actually
+  // brought something new, so the rest can be filtered out of "what came out when" views.
+  if (release.type === 'ep' && typeof release.containsNewTracks !== 'boolean') {
+    err(file, 'containsNewTracks', 'required on an EP: true if it carried any previously unreleased track, false if it repackages');
+  }
+  if (release.type !== 'ep' && release.containsNewTracks !== undefined) {
+    err(file, 'containsNewTracks', 'only applies to EPs');
+  }
   if (!release.title) err(file, 'title', 'missing');
   if (!release.market) err(file, 'market', 'missing');
 

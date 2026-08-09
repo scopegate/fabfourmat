@@ -134,7 +134,10 @@ export interface Rollups {
 }
 
 export interface Artwork {
+  /** Canonical path inside assets/, as written in the release file. Not servable. */
   file: string | null;
+  /** Added by build-index: path relative to the app's base URL. Null if the file is absent. */
+  src?: string | null;
   credit?: string | null;
   date?: string | null;
   description?: string | null;

@@ -1,0 +1,240 @@
+{
+  "id": "from-me-to-you-single",
+  "title": "From Me To You",
+  "type": "single",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1963-04-11",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      { "source": "wikipedia", "locator": "From Me to You", "url": "https://en.wikipedia.org/wiki/From_Me_to_You", "accessed": "2026-08-09" }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "R 5015",
+  "catalogueNumbers": { "mono": "R 5015" },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/singles/1963-04-from-me-to-you.jpg",
+    "credit": null,
+    "date": null,
+    "description": "Parlophone company sleeve.",
+    "sourceUrl": null,
+    "rights": "sleeve art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "Both sides were cut at the same session, three weeks after Please Please Me reached the top of the charts. Neither song has an established writing date and neither names a primary writer, so both take the joint Lennon-McCartney mark.",
+  "tracks": [
+    {
+      "id": "from-me-to-you",
+      "position": 1,
+      "side": "A",
+      "title": "From Me to You",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": null,
+            "basis": "Sourced as 'Lennon and McCartney began writing' it together; no primary named.",
+            "confidence": "reported",
+            "cite": [
+              { "source": "wikipedia", "locator": "From Me to You", "url": "https://en.wikipedia.org/wiki/From_Me_to_You", "accessed": "2026-08-09" }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "Sourced as 'Lennon and McCartney began writing' it together; no primary named.",
+            "confidence": "reported",
+            "cite": [
+              { "source": "wikipedia", "locator": "From Me to You", "url": "https://en.wikipedia.org/wiki/From_Me_to_You", "accessed": "2026-08-09" }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Written on a coach to Shrewsbury during the Helen Shapiro tour, which places it in February 1963 and before the 5 March session, but no source consulted gives the day. The title came from the New Musical Express letters page, 'From You to Us'. Worth chasing in Lewisohn.",
+          "cite": [
+            { "source": "wikipedia", "locator": "From Me to You", "url": "https://en.wikipedia.org/wiki/From_Me_to_You", "accessed": "2026-08-09" }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1963-03-05",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-6",
+          "producer": "george-martin",
+          "engineer": null,
+          "confidence": "documented",
+          "notes": "Six takes with seven edit pieces, and by all accounts an easy session.",
+          "cite": [
+            { "source": "wikipedia", "locator": "From Me to You", "url": "https://en.wikipedia.org/wiki/From_Me_to_You", "accessed": "2026-08-09" }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": ["lead-vocal", "rhythm-guitar", "harmonica"],
+          "confidence": "documented",
+          "cite": [
+            { "source": "wikipedia", "locator": "From Me to You", "url": "https://en.wikipedia.org/wiki/From_Me_to_You", "accessed": "2026-08-09" }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": ["backing-vocal", "bass-guitar"],
+          "confidence": "documented",
+          "cite": [
+            { "source": "wikipedia", "locator": "From Me to You", "url": "https://en.wikipedia.org/wiki/From_Me_to_You", "accessed": "2026-08-09" }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": ["lead-guitar"],
+          "confidence": "documented",
+          "cite": [
+            { "source": "wikipedia", "locator": "From Me to You", "url": "https://en.wikipedia.org/wiki/From_Me_to_You", "accessed": "2026-08-09" }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": ["drums"],
+          "confidence": "documented",
+          "cite": [
+            { "source": "wikipedia", "locator": "From Me to You", "url": "https://en.wikipedia.org/wiki/From_Me_to_You", "accessed": "2026-08-09" }
+          ]
+        }
+      ],
+      "notes": "The group's third single and first UK number one on every chart."
+    },
+    {
+      "id": "thank-you-girl",
+      "position": 2,
+      "side": "B",
+      "title": "Thank You Girl",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": null,
+            "basis": "Sourced as 'written by John Lennon and Paul McCartney'; no primary named. Lennon: 'one of our efforts at writing a single that didn't work.'",
+            "confidence": "reported",
+            "cite": [
+              { "source": "wikipedia", "locator": "Thank You Girl", "url": "https://en.wikipedia.org/wiki/Thank_You_Girl", "accessed": "2026-08-09" }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "Sourced as 'written by John Lennon and Paul McCartney'; no primary named.",
+            "confidence": "reported",
+            "cite": [
+              { "source": "wikipedia", "locator": "Thank You Girl", "url": "https://en.wikipedia.org/wiki/Thank_You_Girl", "accessed": "2026-08-09" }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established. Originally titled 'Thank You, Little Girl'.",
+          "cite": [
+            { "source": "wikipedia", "locator": "Thank You Girl", "url": "https://en.wikipedia.org/wiki/Thank_You_Girl", "accessed": "2026-08-09" }
+          ]
+        },
+        "notes": "Written at the fan post deliberately. McCartney: 'We knew that if we wrote a song called Thank You Girl, that a lot of the girls who wrote us fan letters would take it as a genuine thank you.'"
+      },
+      "recording": [
+        {
+          "date": "1963-03-05",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-13",
+          "producer": "george-martin",
+          "engineer": null,
+          "confidence": "documented",
+          "notes": "Thirteen takes, the same number the A-side needed.",
+          "cite": [
+            { "source": "wikipedia", "locator": "Thank You Girl", "url": "https://en.wikipedia.org/wiki/Thank_You_Girl", "accessed": "2026-08-09" }
+          ]
+        },
+        {
+          "date": "1963-03-13",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": null,
+          "confidence": "documented",
+          "notes": "Lennon overdubbed the harmonica alone, eight days later. Geoff Emerick recalled it taking many attempts because Lennon was unwell and unsteady.",
+          "cite": [
+            { "source": "wikipedia", "locator": "Thank You Girl", "url": "https://en.wikipedia.org/wiki/Thank_You_Girl", "accessed": "2026-08-09" }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": ["lead-vocal", "rhythm-guitar", "harmonica"],
+          "note": "Vocal double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            { "source": "wikipedia", "locator": "Thank You Girl", "url": "https://en.wikipedia.org/wiki/Thank_You_Girl", "accessed": "2026-08-09" }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": ["harmony-vocal", "bass-guitar"],
+          "confidence": "documented",
+          "cite": [
+            { "source": "wikipedia", "locator": "Thank You Girl", "url": "https://en.wikipedia.org/wiki/Thank_You_Girl", "accessed": "2026-08-09" }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": ["lead-guitar"],
+          "confidence": "documented",
+          "cite": [
+            { "source": "wikipedia", "locator": "Thank You Girl", "url": "https://en.wikipedia.org/wiki/Thank_You_Girl", "accessed": "2026-08-09" }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": ["drums"],
+          "confidence": "documented",
+          "cite": [
+            { "source": "wikipedia", "locator": "Thank You Girl", "url": "https://en.wikipedia.org/wiki/Thank_You_Girl", "accessed": "2026-08-09" }
+          ]
+        }
+      ],
+      "notes": null
+    }
+  ]
+}

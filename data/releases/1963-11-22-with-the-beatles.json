@@ -30,13 +30,13 @@
   },
   "producer": "george-martin",
   "artwork": {
-    "file": null,
+    "file": "assets/artwork/albums/1963-11-with-the-beatles.jpeg",
     "credit": "Robert Freeman",
     "date": null,
     "description": "Half-lit black-and-white portrait of the four in black polo necks.",
     "sourceUrl": null,
-    "rights": null,
-    "note": "Asset not yet sourced. Photographer recorded ahead of the file."
+    "rights": "cover art, low-res, editorial use",
+    "note": null
   },
   "notes": "Mono and stereo were issued on the same day, unlike Please Please Me. Recorded across five months between tours, and the first album to carry a Harrison composition.",
   "tracks": [

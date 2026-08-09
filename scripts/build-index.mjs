@@ -4,12 +4,13 @@
 //
 //   node scripts/build-index.mjs
 
-import { readFileSync, readdirSync, writeFileSync, mkdirSync } from 'node:fs';
-import { join, dirname } from 'node:path';
+import { readFileSync, readdirSync, writeFileSync, mkdirSync, copyFileSync, existsSync, rmSync } from 'node:fs';
+import { join, dirname, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const releasesDir = join(root, 'data', 'releases');
+const artworkOut = join(root, 'web', 'public', 'artwork');
 
 const OUTPUTS = [join(root, 'data', 'index.json'), join(root, 'web', 'public', 'catalogue.json')];
 
@@ -135,6 +136,29 @@ for (const release of releases) {
   }
 }
 
+// -- artwork. The canonical files live in assets/ and are organised by release type, which
+//    a static site cannot serve. Copy what is referenced into the app's public dir under a
+//    flat, release-id name and hand the app a servable path; assets/ stays the source of
+//    truth and nothing has to guess at file extensions.
+rmSync(artworkOut, { recursive: true, force: true });
+mkdirSync(artworkOut, { recursive: true });
+let copied = 0;
+for (const release of releases) {
+  const file = release.artwork?.file;
+  if (!file) continue;
+  const from = join(root, file);
+  if (!existsSync(from)) {
+    console.warn(`  artwork missing for ${release.id}: ${file}`);
+    release.artwork = { ...release.artwork, src: null };
+    continue;
+  }
+  const ext = basename(file).split('.').pop();
+  const name = `${release.id}.${ext}`;
+  copyFileSync(from, join(artworkOut, name));
+  release.artwork = { ...release.artwork, src: `artwork/${name}` };
+  copied += 1;
+}
+
 const totals = {
   releases: releases.length,
   songs: Object.keys(songs).length,
@@ -165,6 +189,6 @@ for (const out of OUTPUTS) {
 }
 
 console.log(
-  `${releases.length} releases, ${Object.keys(songs).length} songs, ` +
+  `${releases.length} releases, ${Object.keys(songs).length} songs, ${copied} sleeves, ` +
     `${(json.length / 1024).toFixed(0)}KB -> ${OUTPUTS.map((o) => o.replace(root + '/', '')).join(', ')}`
 );

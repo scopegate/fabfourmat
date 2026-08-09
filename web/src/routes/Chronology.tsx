@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
 
-import { useBeatleTally, useCatalogue, usePeople } from '../catalogue';
+import { artworkUrl, useBeatleTally, useCatalogue, usePeople } from '../catalogue';
 
 // The primary visualisation layer: releases in chronological order. Everything here is
 // placeholder markup - the point is that the data shape drives it.
@@ -33,8 +33,8 @@ export default function Chronology() {
             <Link to={`/release/${release.id}`} className="release-card">
               {/* layoutId hands this block over to the detail view as a shared element. */}
               <motion.span layoutId={`sleeve-${release.id}`} className="sleeve" data-type={release.type}>
-                {release.artwork?.file ? (
-                  <img src={release.artwork.file} alt="" />
+                {artworkUrl(release) ? (
+                  <img src={artworkUrl(release)!} alt="" />
                 ) : (
                   <span className="sleeve-placeholder">{release.type}</span>
                 )}
