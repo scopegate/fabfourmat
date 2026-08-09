@@ -1,0 +1,2395 @@
+{
+  "id": "with-the-beatles",
+  "title": "With The Beatles",
+  "type": "album",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1963-11-22",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "jpgr",
+        "locator": "PMC 1206 / PCS 3045",
+        "url": "https://jpgr.co.uk/pcs3045.html",
+        "accessed": "2026-08-09"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "With The Beatles",
+        "url": "https://en.wikipedia.org/wiki/With_the_Beatles",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "PMC 1206",
+  "catalogueNumbers": {
+    "mono": "PMC 1206",
+    "stereo": "PCS 3045"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": null,
+    "credit": "Robert Freeman",
+    "date": null,
+    "description": "Half-lit black-and-white portrait of the four in black polo necks.",
+    "sourceUrl": null,
+    "rights": null,
+    "note": "Asset not yet sourced. Photographer recorded ahead of the file."
+  },
+  "notes": "Mono and stereo were issued on the same day, unlike Please Please Me. Recorded across five months between tours, and the first album to carry a Harrison composition.",
+  "tracks": [
+    {
+      "id": "it-wont-be-long",
+      "position": 1,
+      "side": "A",
+      "title": "It Won't Be Long",
+      "duration": 133,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'primarily a composition by John Lennon'; Lennon claimed it in 1971 and 1980.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "It Won’t Be Long",
+                "url": "https://en.wikipedia.org/wiki/It_Won%27t_Be_Long",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "Assisted with lyrics and arrangement. McCartney: 'we both sat down and wrote it together.'",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "It Won’t Be Long",
+                "url": "https://en.wikipedia.org/wiki/It_Won%27t_Be_Long",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1963-07-30",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-17",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Morning and afternoon sessions: ten takes, then seven more.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "It Won’t Be Long",
+              "url": "https://en.wikipedia.org/wiki/It_Won%27t_Be_Long",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1963-08-21",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "mixing",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "The master was assembled from takes 17 and 21 on this date.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "It Won’t Be Long",
+              "url": "https://en.wikipedia.org/wiki/It_Won%27t_Be_Long",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "It Won’t Be Long",
+              "url": "https://en.wikipedia.org/wiki/It_Won%27t_Be_Long",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "backing-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "It Won’t Be Long",
+              "url": "https://en.wikipedia.org/wiki/It_Won%27t_Be_Long",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "It Won’t Be Long",
+              "url": "https://en.wikipedia.org/wiki/It_Won%27t_Be_Long",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "It Won’t Be Long",
+              "url": "https://en.wikipedia.org/wiki/It_Won%27t_Be_Long",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Lennon's vocal is double-tracked."
+    },
+    {
+      "id": "all-ive-got-to-do",
+      "position": 2,
+      "side": "A",
+      "title": "All I've Got to Do",
+      "duration": 122,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by John Lennon'; Lennon said he was 'trying to do Smokey Robinson again'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "All I've Got to Do",
+                "url": "https://en.wikipedia.org/wiki/All_I%27ve_Got_to_Do",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Lennon said it was written for the American market, the idea of telephoning a girl being unfamiliar to British youth at the time."
+      },
+      "recording": [
+        {
+          "date": "1963-09-11",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-15",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Fourteen takes plus one overdub; take 15 was the master.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "All I've Got to Do",
+              "url": "https://en.wikipedia.org/wiki/All_I%27ve_Got_to_Do",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "All I've Got to Do",
+              "url": "https://en.wikipedia.org/wiki/All_I%27ve_Got_to_Do",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "backing-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "All I've Got to Do",
+              "url": "https://en.wikipedia.org/wiki/All_I%27ve_Got_to_Do",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "All I've Got to Do",
+              "url": "https://en.wikipedia.org/wiki/All_I%27ve_Got_to_Do",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "All I've Got to Do",
+              "url": "https://en.wikipedia.org/wiki/All_I%27ve_Got_to_Do",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "all-my-loving",
+      "position": 3,
+      "side": "A",
+      "title": "All My Loving",
+      "duration": 127,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "Written by McCartney; the first song for which he wrote the words before the music.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "All My Loving",
+                "url": "https://en.wikipedia.org/wiki/All_My_Loving",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established. Two accounts of the circumstances survive and disagree.",
+          "cite": []
+        },
+        "notes": "McCartney has given two accounts: to Bill Harry, that the lyrics came to him while shaving; to Barry Miles, that he wrote them on a tour bus and set them to music on a piano backstage."
+      },
+      "recording": [
+        {
+          "date": "1963-07-30",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-14",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Eleven takes with three overdubs; the master is take 14 over take 11.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "All My Loving",
+              "url": "https://en.wikipedia.org/wiki/All_My_Loving",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "backing-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "All My Loving",
+              "url": "https://en.wikipedia.org/wiki/All_My_Loving",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "All My Loving",
+              "url": "https://en.wikipedia.org/wiki/All_My_Loving",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "rhythm-guitar",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "All My Loving",
+              "url": "https://en.wikipedia.org/wiki/All_My_Loving",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "All My Loving",
+              "url": "https://en.wikipedia.org/wiki/All_My_Loving",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "McCartney's lead vocal is double-tracked."
+    },
+    {
+      "id": "dont-bother-me",
+      "position": 4,
+      "side": "A",
+      "title": "Don't Bother Me",
+      "duration": 148,
+      "writing": {
+        "category": "harrison",
+        "credit": "George Harrison",
+        "shares": [
+          {
+            "person": "george-harrison",
+            "primary": true,
+            "percent": 100,
+            "basis": "Sole writer.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Don't Bother Me",
+                "url": "https://en.wikipedia.org/wiki/Don%27t_Bother_Me",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1963-08-19",
+          "end": "1963-08-24",
+          "precision": "day",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Written during the group’s Bournemouth residency, 19 to 24 August 1963. Harrison was ill, prescribed tonic and bed rest, and wrote it in his hotel room onto a portable tape recorder.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Don't Bother Me",
+              "url": "https://en.wikipedia.org/wiki/Don%27t_Bother_Me",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": "Harrison's first composition released by the group."
+      },
+      "recording": [
+        {
+          "date": "1963-09-11",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-7",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Seven takes, three of them overdubs. None used.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Don't Bother Me",
+              "url": "https://en.wikipedia.org/wiki/Don%27t_Bother_Me",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1963-09-12",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "remake",
+          "takes": "10-19",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Remade from 7.00 to 11.30pm, the first new take numbered 10. Take 13 was best; overdubs ran to take 19.",
+          "secondEngineer": "richard-langham",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Don't Bother Me",
+              "url": "https://en.wikipedia.org/wiki/Don%27t_Bother_Me",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Don't Bother Me",
+              "url": "https://en.wikipedia.org/wiki/Don%27t_Bother_Me",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "rhythm-guitar",
+            "tambourine"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Don't Bother Me",
+              "url": "https://en.wikipedia.org/wiki/Don%27t_Bother_Me",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "claves"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Don't Bother Me",
+              "url": "https://en.wikipedia.org/wiki/Don%27t_Bother_Me",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "bongos"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Don't Bother Me",
+              "url": "https://en.wikipedia.org/wiki/Don%27t_Bother_Me",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Harrison's vocal is double-tracked."
+    },
+    {
+      "id": "little-child",
+      "position": 5,
+      "side": "A",
+      "title": "Little Child",
+      "duration": 106,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": null,
+            "basis": "Sourced only as 'written by John Lennon and Paul McCartney', with no primary named.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Little Child",
+                "url": "https://en.wikipedia.org/wiki/Little_Child",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "Sourced only as 'written by John Lennon and Paul McCartney', with no primary named.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Little Child",
+                "url": "https://en.wikipedia.org/wiki/Little_Child",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Written for Ringo Starr, who was given I Wanna Be Your Man instead. No source names a primary writer, so none is recorded."
+      },
+      "recording": [
+        {
+          "date": "1963-09-11",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-2",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Two takes.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Little Child",
+              "url": "https://en.wikipedia.org/wiki/Little_Child",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1963-09-12",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "3-18",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Sixteen further takes.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Little Child",
+              "url": "https://en.wikipedia.org/wiki/Little_Child",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1963-10-03",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Three more takes.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Little Child",
+              "url": "https://en.wikipedia.org/wiki/Little_Child",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar",
+            "harmonica"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Little Child",
+              "url": "https://en.wikipedia.org/wiki/Little_Child",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "piano",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Little Child",
+              "url": "https://en.wikipedia.org/wiki/Little_Child",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Little Child",
+              "url": "https://en.wikipedia.org/wiki/Little_Child",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Little Child",
+              "url": "https://en.wikipedia.org/wiki/Little_Child",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The vocal is credited to both men, but is more likely Lennon double-tracked."
+    },
+    {
+      "id": "till-there-was-you",
+      "position": 6,
+      "side": "A",
+      "title": "Till There Was You",
+      "duration": 134,
+      "writing": {
+        "category": "cover",
+        "credit": "Meredith Willson",
+        "shares": [
+          {
+            "person": "meredith-willson",
+            "primary": true,
+            "percent": 100,
+            "basis": "Sole writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Till There Was You",
+                "url": "https://en.wikipedia.org/wiki/Till_There_Was_You",
+                "accessed": "2026-08-09"
+              },
+              {
+                "source": "jpgr",
+                "locator": "PMC 1206 / PCS 3045",
+                "url": "https://jpgr.co.uk/pcs3045.html",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Deliberately not recorded: composition dates for songs written outside the group are out of scope. A show tune from Willson’s 1957 stage production The Music Man.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1963-07-18",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "First attempt.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Till There Was You",
+              "url": "https://en.wikipedia.org/wiki/Till_There_Was_You",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1963-07-30",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "remake",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "The released master.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Till There Was You",
+              "url": "https://en.wikipedia.org/wiki/Till_There_Was_You",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Till There Was You",
+              "url": "https://en.wikipedia.org/wiki/Till_There_Was_You",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "acoustic-guitar"
+          ],
+          "note": "Nylon-string.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Till There Was You",
+              "url": "https://en.wikipedia.org/wiki/Till_There_Was_You",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "acoustic-guitar"
+          ],
+          "note": "Nylon-string, playing the lead line.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Till There Was You",
+              "url": "https://en.wikipedia.org/wiki/Till_There_Was_You",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "bongos"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Till There Was You",
+              "url": "https://en.wikipedia.org/wiki/Till_There_Was_You",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The only Broadway show tune in the catalogue."
+    },
+    {
+      "id": "please-mr-postman",
+      "position": 7,
+      "side": "A",
+      "title": "Please Mr. Postman",
+      "duration": 154,
+      "writing": {
+        "category": "cover",
+        "credit": "Georgia Dobbins, William Garrett, Freddie Gorman, Brian Holland, Robert Bateman",
+        "shares": [
+          {
+            "person": "georgia-dobbins",
+            "primary": false,
+            "percent": null,
+            "basis": "Co-writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Please Mr. Postman",
+                "url": "https://en.wikipedia.org/wiki/Please_Mr._Postman",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "william-garrett",
+            "primary": false,
+            "percent": null,
+            "basis": "Co-writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Please Mr. Postman",
+                "url": "https://en.wikipedia.org/wiki/Please_Mr._Postman",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "freddie-gorman",
+            "primary": false,
+            "percent": null,
+            "basis": "Co-writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Please Mr. Postman",
+                "url": "https://en.wikipedia.org/wiki/Please_Mr._Postman",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "brian-holland",
+            "primary": false,
+            "percent": null,
+            "basis": "Co-writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Please Mr. Postman",
+                "url": "https://en.wikipedia.org/wiki/Please_Mr._Postman",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "robert-bateman",
+            "primary": false,
+            "percent": null,
+            "basis": "Co-writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Please Mr. Postman",
+                "url": "https://en.wikipedia.org/wiki/Please_Mr._Postman",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Deliberately not recorded: composition dates for songs written outside the group are out of scope. The Marvelettes released the original as a single on 21 August 1961.",
+          "cite": []
+        },
+        "notes": "Five credited writers and no sourced apportionment, so no percentages are recorded."
+      },
+      "recording": [
+        {
+          "date": "1963-07-30",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-7",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Take 7 was the best, with vocal overdubs after.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Please Mr. Postman",
+              "url": "https://en.wikipedia.org/wiki/Please_Mr._Postman",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Please Mr. Postman",
+              "url": "https://en.wikipedia.org/wiki/Please_Mr._Postman",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "backing-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Please Mr. Postman",
+              "url": "https://en.wikipedia.org/wiki/Please_Mr._Postman",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Please Mr. Postman",
+              "url": "https://en.wikipedia.org/wiki/Please_Mr._Postman",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Please Mr. Postman",
+              "url": "https://en.wikipedia.org/wiki/Please_Mr._Postman",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Lennon's vocal is double-tracked; the handclaps are uncredited."
+    },
+    {
+      "id": "roll-over-beethoven",
+      "position": 1,
+      "side": "B",
+      "title": "Roll Over Beethoven",
+      "duration": 165,
+      "writing": {
+        "category": "cover",
+        "credit": "Chuck Berry",
+        "shares": [
+          {
+            "person": "chuck-berry",
+            "primary": true,
+            "percent": 100,
+            "basis": "Sole writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Roll Over Beethoven",
+                "url": "https://en.wikipedia.org/wiki/Roll_Over_Beethoven",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Deliberately not recorded: composition dates for songs written outside the group are out of scope. Berry released the original on Chess in May 1956.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1963-07-30",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Roll Over Beethoven",
+              "url": "https://en.wikipedia.org/wiki/Roll_Over_Beethoven",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Roll Over Beethoven",
+              "url": "https://en.wikipedia.org/wiki/Roll_Over_Beethoven",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "rhythm-guitar",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Roll Over Beethoven",
+              "url": "https://en.wikipedia.org/wiki/Roll_Over_Beethoven",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Roll Over Beethoven",
+              "url": "https://en.wikipedia.org/wiki/Roll_Over_Beethoven",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Roll Over Beethoven",
+              "url": "https://en.wikipedia.org/wiki/Roll_Over_Beethoven",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Harrison's vocal is double-tracked."
+    },
+    {
+      "id": "hold-me-tight",
+      "position": 2,
+      "side": "B",
+      "title": "Hold Me Tight",
+      "duration": 152,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'composed the song principally in 1961'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Hold Me Tight",
+                "url": "https://en.wikipedia.org/wiki/Hold_Me_Tight",
+                "accessed": "2026-08-09"
+              },
+              {
+                "source": "jpgr",
+                "locator": "PMC 1206 / PCS 3045",
+                "url": "https://jpgr.co.uk/pcs3045.html",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1961",
+          "end": "1961",
+          "precision": "year",
+          "circa": true,
+          "confidence": "reported",
+          "notes": null,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hold Me Tight",
+              "url": "https://en.wikipedia.org/wiki/Hold_Me_Tight",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": "McCartney: 'Certain songs were just work songs... a failed attempt at a single which then became an acceptable album filler.'"
+      },
+      "recording": [
+        {
+          "date": "1963-02-11",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-13",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Attempted for Please Please Me. Thirteen takes, none satisfactory; the tape was destroyed.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hold Me Tight",
+              "url": "https://en.wikipedia.org/wiki/Hold_Me_Tight",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1963-09-12",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "remake",
+          "takes": "1-9",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "The released master is an edit of takes 6 and 9, varispeeded up a semitone to F.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hold Me Tight",
+              "url": "https://en.wikipedia.org/wiki/Hold_Me_Tight",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "harmony-vocal",
+            "rhythm-guitar",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hold Me Tight",
+              "url": "https://en.wikipedia.org/wiki/Hold_Me_Tight",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hold Me Tight",
+              "url": "https://en.wikipedia.org/wiki/Hold_Me_Tight",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hold Me Tight",
+              "url": "https://en.wikipedia.org/wiki/Hold_Me_Tight",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hold Me Tight",
+              "url": "https://en.wikipedia.org/wiki/Hold_Me_Tight",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The only song attempted at the Please Please Me session and held over to the next album."
+    },
+    {
+      "id": "you-really-got-a-hold-on-me",
+      "position": 3,
+      "side": "B",
+      "title": "You Really Got a Hold on Me",
+      "duration": 181,
+      "writing": {
+        "category": "cover",
+        "credit": "Smokey Robinson",
+        "shares": [
+          {
+            "person": "smokey-robinson",
+            "primary": true,
+            "percent": 100,
+            "basis": "Sole writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "You've Really Got a Hold on Me",
+                "url": "https://en.wikipedia.org/wiki/You%27ve_Really_Got_a_Hold_on_Me",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Deliberately not recorded: composition dates for songs written outside the group are out of scope. The Miracles released the original on 9 November 1962.",
+          "cite": []
+        },
+        "notes": "The sleeve title drops the apostrophe-s of the original, which is \"You’ve Really Got a Hold on Me\"."
+      },
+      "recording": [
+        {
+          "date": "1963-07-18",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "7-11",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Seven takes, four complete, plus four edit pieces. The master is an edit of takes 7, 10 and 11.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "You've Really Got a Hold on Me",
+              "url": "https://en.wikipedia.org/wiki/You%27ve_Really_Got_a_Hold_on_Me",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "You've Really Got a Hold on Me",
+              "url": "https://en.wikipedia.org/wiki/You%27ve_Really_Got_a_Hold_on_Me",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "You've Really Got a Hold on Me",
+              "url": "https://en.wikipedia.org/wiki/You%27ve_Really_Got_a_Hold_on_Me",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "You've Really Got a Hold on Me",
+              "url": "https://en.wikipedia.org/wiki/You%27ve_Really_Got_a_Hold_on_Me",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "You've Really Got a Hold on Me",
+              "url": "https://en.wikipedia.org/wiki/You%27ve_Really_Got_a_Hold_on_Me",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "piano"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "You've Really Got a Hold on Me",
+              "url": "https://en.wikipedia.org/wiki/You%27ve_Really_Got_a_Hold_on_Me",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "i-wanna-be-your-man",
+      "position": 4,
+      "side": "B",
+      "title": "I Wanna Be Your Man",
+      "duration": 119,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'primarily written by Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I Wanna Be Your Man",
+                "url": "https://en.wikipedia.org/wiki/I_Wanna_Be_Your_Man",
+                "accessed": "2026-08-09"
+              },
+              {
+                "source": "jpgr",
+                "locator": "PMC 1206 / PCS 3045",
+                "url": "https://jpgr.co.uk/pcs3045.html",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": null,
+            "basis": "Finished it with McCartney in the corner of a Richmond club.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I Wanna Be Your Man",
+                "url": "https://en.wikipedia.org/wiki/I_Wanna_Be_Your_Man",
+                "accessed": "2026-08-09"
+              },
+              {
+                "source": "jpgr",
+                "locator": "PMC 1206 / PCS 3045",
+                "url": "https://jpgr.co.uk/pcs3045.html",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established; finished in a Richmond, London club while Jagger and Richards talked nearby.",
+          "cite": []
+        },
+        "notes": "Given to the Rolling Stones, who needed a single and recorded it at De Lane Lea on 7 October 1963 - before this album came out."
+      },
+      "recording": [
+        {
+          "date": "1963-09-11",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Wanna Be Your Man",
+              "url": "https://en.wikipedia.org/wiki/I_Wanna_Be_Your_Man",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1963-09-12",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Wanna Be Your Man",
+              "url": "https://en.wikipedia.org/wiki/I_Wanna_Be_Your_Man",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "lead-vocal",
+            "drums",
+            "maracas"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Wanna Be Your Man",
+              "url": "https://en.wikipedia.org/wiki/I_Wanna_Be_Your_Man",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "backing-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Wanna Be Your Man",
+              "url": "https://en.wikipedia.org/wiki/I_Wanna_Be_Your_Man",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "backing-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Wanna Be Your Man",
+              "url": "https://en.wikipedia.org/wiki/I_Wanna_Be_Your_Man",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Wanna Be Your Man",
+              "url": "https://en.wikipedia.org/wiki/I_Wanna_Be_Your_Man",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "hammond-organ"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Wanna Be Your Man",
+              "url": "https://en.wikipedia.org/wiki/I_Wanna_Be_Your_Man",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Starr's vocal is double-tracked. His only lead on the album."
+    },
+    {
+      "id": "devil-in-her-heart",
+      "position": 5,
+      "side": "B",
+      "title": "Devil in Her Heart",
+      "duration": 148,
+      "writing": {
+        "category": "cover",
+        "credit": "Richard Drapkin",
+        "shares": [
+          {
+            "person": "richard-drapkin",
+            "primary": true,
+            "percent": 100,
+            "basis": "Sole writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Devil in His Heart",
+                "url": "https://en.wikipedia.org/wiki/Devil_in_His_Heart",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Deliberately not recorded: composition dates for songs written outside the group are out of scope. The Donays’ recording was picked up by Brent and reissued in August 1962.",
+          "cite": []
+        },
+        "notes": "The original is \"Devil in His Heart\"; the group flipped the pronoun."
+      },
+      "recording": [
+        {
+          "date": "1963-07-18",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-3",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Three takes plus overdubs.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Devil in His Heart",
+              "url": "https://en.wikipedia.org/wiki/Devil_in_His_Heart",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Devil in His Heart",
+              "url": "https://en.wikipedia.org/wiki/Devil_in_His_Heart",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "backing-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Devil in His Heart",
+              "url": "https://en.wikipedia.org/wiki/Devil_in_His_Heart",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "backing-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Devil in His Heart",
+              "url": "https://en.wikipedia.org/wiki/Devil_in_His_Heart",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "maracas"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Devil in His Heart",
+              "url": "https://en.wikipedia.org/wiki/Devil_in_His_Heart",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Harrison's vocal is double-tracked."
+    },
+    {
+      "id": "not-a-second-time",
+      "position": 6,
+      "side": "B",
+      "title": "Not a Second Time",
+      "duration": 127,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by John Lennon, though credited to the Lennon-McCartney partnership'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Not a Second Time",
+                "url": "https://en.wikipedia.org/wiki/Not_a_Second_Time",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Lennon: 'trying to write a Smokey Robinson or something at the time.'"
+      },
+      "recording": [
+        {
+          "date": "1963-09-11",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-9",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Nine takes.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Not a Second Time",
+              "url": "https://en.wikipedia.org/wiki/Not_a_Second_Time",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Not a Second Time",
+              "url": "https://en.wikipedia.org/wiki/Not_a_Second_Time",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Not a Second Time",
+              "url": "https://en.wikipedia.org/wiki/Not_a_Second_Time",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "acoustic-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Not a Second Time",
+              "url": "https://en.wikipedia.org/wiki/Not_a_Second_Time",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Not a Second Time",
+              "url": "https://en.wikipedia.org/wiki/Not_a_Second_Time",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "piano"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Not a Second Time",
+              "url": "https://en.wikipedia.org/wiki/Not_a_Second_Time",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Lennon's vocal is double-tracked."
+    },
+    {
+      "id": "money-thats-what-i-want",
+      "position": 7,
+      "side": "B",
+      "title": "Money (That's What I Want)",
+      "duration": 169,
+      "writing": {
+        "category": "cover",
+        "credit": "Janie Bradford, Berry Gordy",
+        "shares": [
+          {
+            "person": "berry-gordy",
+            "primary": false,
+            "percent": 50,
+            "basis": "Co-writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Money (That's What I Want)",
+                "url": "https://en.wikipedia.org/wiki/Money_(That%27s_What_I_Want)",
+                "accessed": "2026-08-09"
+              },
+              {
+                "source": "jpgr",
+                "locator": "PMC 1206 / PCS 3045",
+                "url": "https://jpgr.co.uk/pcs3045.html",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "janie-bradford",
+            "primary": false,
+            "percent": 50,
+            "basis": "Co-writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Money (That's What I Want)",
+                "url": "https://en.wikipedia.org/wiki/Money_(That%27s_What_I_Want)",
+                "accessed": "2026-08-09"
+              },
+              {
+                "source": "jpgr",
+                "locator": "PMC 1206 / PCS 3045",
+                "url": "https://jpgr.co.uk/pcs3045.html",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Deliberately not recorded: composition dates for songs written outside the group are out of scope. Barrett Strong recorded it for Tamla in 1959.",
+          "cite": []
+        },
+        "notes": "The 50/50 split is conventional, not sourced."
+      },
+      "recording": [
+        {
+          "date": "1963-07-18",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-7",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Seven takes.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Money (That's What I Want)",
+              "url": "https://en.wikipedia.org/wiki/Money_(That%27s_What_I_Want)",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1963-07-30",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Money (That's What I Want)",
+              "url": "https://en.wikipedia.org/wiki/Money_(That%27s_What_I_Want)",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1963-09-30",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "A series of piano overdubs by George Martin.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Money (That's What I Want)",
+              "url": "https://en.wikipedia.org/wiki/Money_(That%27s_What_I_Want)",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "backing-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Money (That's What I Want)",
+              "url": "https://en.wikipedia.org/wiki/Money_(That%27s_What_I_Want)",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Money (That's What I Want)",
+              "url": "https://en.wikipedia.org/wiki/Money_(That%27s_What_I_Want)",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Money (That's What I Want)",
+              "url": "https://en.wikipedia.org/wiki/Money_(That%27s_What_I_Want)",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "piano"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Money (That's What I Want)",
+              "url": "https://en.wikipedia.org/wiki/Money_(That%27s_What_I_Want)",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 1206 / PCS 3045",
+              "url": "https://jpgr.co.uk/pcs3045.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Closes the album, as Twist and Shout closed the last one."
+    }
+  ]
+}

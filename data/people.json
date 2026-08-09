@@ -86,5 +86,22 @@
     "beatle": false,
     "pronouns": "he/him",
     "note": "Credited as 'Bert Russell' on Twist and Shout."
-  }
+  },
+
+  "meredith-willson": { "name": "Meredith Willson", "beatle": false, "pronouns": "he/him" },
+  "georgia-dobbins": { "name": "Georgia Dobbins", "beatle": false, "pronouns": "she/her" },
+  "william-garrett": { "name": "William Garrett", "beatle": false, "pronouns": "he/him" },
+  "freddie-gorman": { "name": "Freddie Gorman", "beatle": false, "pronouns": "he/him" },
+  "brian-holland": { "name": "Brian Holland", "beatle": false, "pronouns": "he/him" },
+  "robert-bateman": { "name": "Robert Bateman", "beatle": false, "pronouns": "he/him" },
+  "chuck-berry": { "name": "Chuck Berry", "beatle": false, "pronouns": "he/him" },
+  "smokey-robinson": { "name": "Smokey Robinson", "beatle": false, "pronouns": "he/him" },
+  "richard-drapkin": {
+    "name": "Richard B. Drapkin",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Released his own version as 'Ricky Dee'; credited on the sleeve as Richard Drapkin."
+  },
+  "berry-gordy": { "name": "Berry Gordy", "beatle": false, "pronouns": "he/him" },
+  "janie-bradford": { "name": "Janie Bradford", "beatle": false, "pronouns": "she/her" }
 }
