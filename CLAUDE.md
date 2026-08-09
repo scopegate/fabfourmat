@@ -332,12 +332,67 @@ registering it.
 | `disputed` | Sources conflict; `notes` should say how. |
 | `unknown` | Not established. Value is `null`. |
 
+## The web app
+
+`web/` — **Vite + React 19 + TypeScript**, with **Motion** for animation and **React
+Router** for deep links.
+
+Why this and not Next.js: there is no server, no auth and no per-request data here. It is a
+static dataset and a static site, so a framework built around server rendering and route
+handlers is weight with nothing to carry. Vite builds in under a second and deploys as
+plain files anywhere.
+
+- **Motion** (`motion/react`, the package formerly published as framer-motion) does the
+  work the brief actually calls for: layout animation, `AnimatePresence` for enter/exit,
+  shared-element handoff via `layoutId`, and `useScroll` for scroll-linked values. Springs
+  by default, and it respects `prefers-reduced-motion`.
+- **No scroll-hijacking library** (Lenis, Locomotive) — a deliberate omission, not an
+  oversight. They win a smoother wheel on desktop and cost you native momentum,
+  rubber-banding, the iOS address-bar collapse, and find-in-page. `src/hooks/scroll.ts`
+  reads the browser's own scroll instead. If a specific effect later needs virtualised
+  scroll, add it for that view only.
+
+```
+web/
+  public/catalogue.json     # generated, gitignored
+  src/
+    types.ts                # hand-maintained mirror of the JSON schema
+    catalogue.tsx           # one fetch, context, registry lookups
+    hooks/scroll.ts         # page progress, element progress, scroll direction
+    routes/Chronology.tsx   # the release-by-release spine
+    routes/ReleaseView.tsx  # tracks, expandable to writing/sessions/personnel/citations
+```
+
+```bash
+npm --prefix web run dev
+```
+
+`predev` and `prebuild` regenerate the catalogue, so the app can never render stale data.
+
+Notes for whoever picks this up:
+
+- Registry ids are never rendered raw. `usePeople()`, `useInstruments()` and `useStudios()`
+  resolve them to names; add a lookup rather than reaching into `registries` in a component.
+- `rollups.primaryWriters` includes outside writers of covers. `useBeatleTally()` filters
+  them out for display — counting Arthur Alexander alongside "6 covers" double-counts the
+  same song.
+- The confidence value is rendered, not hidden. A `disputed` or `unknown` field should look
+  different from a documented one; that is half the point of the dataset.
+
 ## `data/index.json`
 
-Generated, never hand-edited. It aggregates every release file into one payload the
-visualiser can fetch in a single request: releases in chronological order, `ref` tracks
-resolved to their full song objects, and precomputed rollups (per-release writer counts,
-cover counts, personnel sets). Regenerate after any data change:
+Generated and gitignored — never hand-edited. It aggregates every release file into one
+payload the visualiser fetches in a single request:
+
+- `releases` in chronological order, each with precomputed `rollups` (primary-writer
+  counts, cover count, players, guests, recording and writing spans).
+- `songs`, a canonical map keyed by song id. Release tracks carry a `songId` plus the
+  release-specific bits (`position`, `side`, `duration`, `note`) and look the song up
+  here. Refs are resolved in the sense that matters — nothing chases a reference across
+  files — without embedding the same song three times for a track that recurs.
+- `registries`, so the app needs one request rather than five.
+
+The same command writes `web/public/catalogue.json`. Regenerate after any data change:
 
 ```bash
 node scripts/build-index.mjs
