@@ -73,6 +73,25 @@ export interface Credit {
   cite: Cite[];
 }
 
+/**
+ * A released recording. Songs with one are the norm; build-index synthesises an implicit
+ * master for them, so consumers never branch on whether the source file declared any.
+ */
+export interface Master {
+  id: string;
+  label: string | null;
+  /** Session dates, a subset of the song's `recording`. */
+  sessions: string[];
+  /** Release ids carrying this master. Every release of the song is claimed by exactly one. */
+  usedOn: string[];
+  notes: string | null;
+  cite: Cite[];
+  /** True when build-index invented this because the source file declared no masters. */
+  implicit: boolean;
+  /** Personnel for this master: untagged credits plus those tagged with its id. */
+  personnel: Credit[];
+}
+
 export interface Song {
   id: string;
   title: string;
@@ -80,6 +99,10 @@ export interface Song {
   writing: Writing;
   recording: Session[];
   personnel: Credit[];
+  /** Always populated by build-index, with at least one entry. */
+  masters: Master[];
+  /** Release id -> master id. */
+  masterFor: Record<string, string>;
   notes: string | null;
   /** Added by build-index: the release this song is defined on. */
   homeReleaseId: string;
@@ -95,6 +118,8 @@ export interface TrackEntry {
   duration: number | null;
   note: string | null;
   isRef: boolean;
+  /** Which master of the song this release carries. */
+  masterId: string | null;
 }
 
 export interface Rollups {

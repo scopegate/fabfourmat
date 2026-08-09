@@ -102,6 +102,37 @@ const releases = raw.map((release) => {
   return { ...meta, tracks: tracks.map(({ song: _s, ...t }) => t), rollups: rollUp(tracks) };
 });
 
+// -- masters. A song without a declared `masters` array has exactly one, built from all its
+//    sessions and used everywhere it appears. Downstream, every song has masters, so the
+//    visualiser never special-cases the common song against the Love Me Do case.
+for (const song of Object.values(songs)) {
+  const declared = song.masters;
+  const all = song.recording.map((r) => r.date).filter(Boolean);
+
+  song.masters = (declared ?? [{ id: 'master', sessions: all, usedOn: song.appearsOn }]).map((m) => ({
+    id: m.id,
+    label: m.label ?? null,
+    sessions: [...m.sessions].sort(),
+    usedOn: [...m.usedOn],
+    notes: m.notes ?? null,
+    cite: m.cite ?? [],
+    implicit: !declared,
+    // Untagged personnel apply to every master; tagged ones only to theirs.
+    personnel: song.personnel.filter((p) => !p.master || p.master === m.id),
+  }));
+
+  song.masterFor = Object.fromEntries(
+    song.masters.flatMap((m) => m.usedOn.map((rel) => [rel, m.id]))
+  );
+}
+
+// Point each track at the master that release actually carries.
+for (const release of releases) {
+  for (const track of release.tracks) {
+    track.masterId = songs[track.songId].masterFor[release.id] ?? null;
+  }
+}
+
 const totals = {
   releases: releases.length,
   songs: Object.keys(songs).length,

@@ -92,6 +92,28 @@
           ]
         }
       ],
+      "masters": [
+        {
+          "id": "1962-09-04",
+          "label": "4 September 1962 master",
+          "sessions": ["1962-09-04"],
+          "usedOn": ["love-me-do-single"],
+          "notes": "Starr on drums. Issued on the 1962 single and superseded thereafter.",
+          "cite": [
+            { "source": "wikipedia", "locator": "Love Me Do", "url": "https://en.wikipedia.org/wiki/Love_Me_Do", "accessed": "2026-08-09" }
+          ]
+        },
+        {
+          "id": "1962-09-11",
+          "label": "11 September 1962 remake",
+          "sessions": ["1962-09-11"],
+          "usedOn": ["please-please-me"],
+          "notes": "Andy White on drums, Starr moved to tambourine. Used on Please Please Me and every later reissue.",
+          "cite": [
+            { "source": "wikipedia", "locator": "Love Me Do", "url": "https://en.wikipedia.org/wiki/Love_Me_Do", "accessed": "2026-08-09" }
+          ]
+        }
+      ],
       "personnel": [
         {
           "person": "paul-mccartney",
@@ -146,7 +168,7 @@
           ]
         }
       ],
-      "notes": "Two released masters. The 4 September take with Starr drumming was pressed on the single; the 11 September remake with Andy White is what appears on Please Please Me. Personnel entries are tagged with a 'master' date where they differ between the two."
+      "notes": "Two released masters, declared in `masters` and keyed by the session that produced each. Personnel entries carry a matching `master` id where they differ between the two; untagged entries apply to both."
     },
     {
       "id": "ps-i-love-you",

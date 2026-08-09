@@ -406,9 +406,31 @@
       ring is where that release lands on the axis.
     </p>
     <p>
-      Where a song appears on more than one release, the ring sits on the <strong>first</strong> of
-      them — <em>Love Me Do</em> rings at the single in October 1962, not at the album five months
-      later. Every appearance is listed in the panel.
+      Where a song appears on more than one release with the same recording, the ring sits on the
+      <strong>first</strong> of them, and every appearance is listed in the panel.
+    </p>
+
+    <h3>A row is a master, not a song</h3>
+    <p>
+      <em>Love Me Do</em> exists twice. The single carries the 4 September 1962 take with Starr
+      drumming; the album carries the 11 September remake with session drummer Andy White, Starr
+      demoted to tambourine. Same song, same writing, different recording, different players,
+      different release. <strong>Each master gets its own row</strong>, so both are visible and each
+      carries its own sessions and ring. Select the single and the 4 September row lights; select
+      the album and the 11 September one does.
+    </p>
+    <p>
+      Writing is shared between the rows and drawn identically on each, which is correct — the song
+      was written once. The panel names which master you are looking at.
+    </p>
+    <p class="callout">
+      The data structure did <em>not</em> support this and now does. Masters were previously a
+      free-text note on a track, so nothing machine-readable said which release carried which take.
+      There is now a <code>masters</code> array on the song, keyed by the session that produced each,
+      with a <code>usedOn</code> list of release ids. It is optional and almost always absent: a song
+      without one has a single implicit master used everywhere it appears, so only the genuine
+      Love Me Do cases carry the extra structure. The validator enforces that every release of a
+      multi-master song is claimed by exactly one master.
     </p>
   </section>
 
@@ -483,10 +505,12 @@
       <aside class="panel" id="panel1" hidden></aside>
     </div>
     <figcaption>
-      All fourteen entered tracks, plotted from the dataset — nothing here is invented. Lanes pack
-      into whatever horizontal space is free, so tracks from different releases share rows. Seven
-      of the fourteen have no established writing date, and fade in from the left as dotted stubs.
-      Selecting the album lights all fourteen — the four it inherited from the singles included.
+      Fourteen songs in fifteen rows, plotted from the dataset — nothing here is invented. The
+      extra row is <em>Love Me Do</em>, which has two released masters. Lanes pack into whatever
+      horizontal space is free, so tracks from different releases share rows. Seven of the songs
+      have no established writing date and fade in from the left as dotted stubs. Selecting the
+      album lights all fourteen, the four it inherited from the singles included — and picks the
+      11 September <em>Love Me Do</em>, not the one on the single.
     </figcaption>
   </figure>
 
@@ -522,8 +546,14 @@
       work: it turns “which of these lines are Rubber Soul” into something you watch happen.
     </p>
     <p>
-      Hovering a track shows a small popover with the title. Clicking it opens the panel on the
-      right with the full record — writer and share, every session, personnel, citations.
+      Hovering a track shows a small popover with the title, and the master where a song has more
+      than one. Clicking it opens the panel on the right with the full record — writer and share,
+      every session, personnel, citations.
+    </p>
+    <p>
+      The hit area is the width of <strong>that track</strong>, padded a few pixels each side —
+      not the width of its row. Rows are shared, so a full-width target would hand every pointer to
+      whichever track happened to be in that lane, which is what the first pass did.
     </p>
   </section>
 
@@ -566,10 +596,11 @@
 
     <h3>What Fig. 1 is really telling us</h3>
     <p class="callout">
-      Ten of the fourteen tracks collapse into a vertical stack of dots at 11 February 1963. They
-      have no writing date and a single session, so there is no span for the mark to describe and
-      the line degenerates to a point. That is not a drawing bug — it is the dataset showing
-      through: <strong>this view is only as good as the writing-date research behind it.</strong>
+      Ten of the fourteen songs share a single session on 11 February 1963 and have no writing date
+      between them. The release ring stops them collapsing into one dot each — they still have the
+      recording-to-release span — but the left half of every one of those lines is a dotted stub.
+      That is not a drawing problem, it is the dataset showing through: <strong>the part of this
+      view that carries the most meaning is the part we have researched least.</strong>
     </p>
     <p>
       Two things follow. Writing dates should be prioritised in data entry over finer detail like
@@ -751,23 +782,25 @@
 </div>
 
 <script type="module">
-  // `on` maps every release the song appears on to its running-order position there.
-  // Love Me Do is A1 on the single and B1 on the album - one line, two homes.
+  // One row per MASTER, not per song. `on` maps the releases that carry this particular
+  // master to its running-order position there. Love Me Do is two rows: the 4 September
+  // take pressed on the single, and the 11 September remake used on the album.
   const TRACKS = [
-    {t:"Love Me Do",w:"paul",ws:null,ss:["1962-09-04","1962-09-11"],on:{"love-me-do-single":"A1","please-please-me":"B1"}},
-    {t:"P.S. I Love You",w:"paul",ws:"1962-03",ss:["1962-09-11"],on:{"love-me-do-single":"B2","please-please-me":"B2"}},
-    {t:"Please Please Me",w:"john",ws:"1962-06",ss:["1962-09-11","1962-11-26"],on:{"please-please-me-single":"A1","please-please-me":"A7"}},
-    {t:"Ask Me Why",w:"john",ws:"1962-01",ss:["1962-06-06","1962-11-26"],on:{"please-please-me-single":"B2","please-please-me":"A6"}},
-    {t:"I Saw Her Standing There",w:"paul",ws:"1962-10-22",ss:["1963-02-11"],on:{"please-please-me":"A1"}},
-    {t:"Misery",w:"john",ws:"1963-01-26",ss:["1963-02-11","1963-02-20"],on:{"please-please-me":"A2"}},
-    {t:"Anna (Go to Him)",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"A3"}},
-    {t:"Chains",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"A4"}},
-    {t:"Boys",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"A5"}},
-    {t:"Baby It's You",w:"cover",ws:null,ss:["1963-02-11","1963-02-20"],on:{"please-please-me":"B3"}},
-    {t:"Do You Want to Know a Secret",w:"john",ws:"1962-09",ss:["1963-02-11"],on:{"please-please-me":"B4"}},
-    {t:"A Taste of Honey",w:"cover",ws:"1960",ss:["1963-02-11"],on:{"please-please-me":"B5"}},
-    {t:"There's a Place",w:"john",ws:null,ss:["1963-02-11"],on:{"please-please-me":"B6"}},
-    {t:"Twist and Shout",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"B7"}},
+    {t:"Ask Me Why",w:"john",ws:"1962-01",ss:["1962-06-06","1962-11-26"],on:{"please-please-me-single":"B2","please-please-me":"A6"},m:null},
+    {t:"Love Me Do",w:"paul",ws:null,ss:["1962-09-04"],on:{"love-me-do-single":"A1"},m:"4 September 1962 master"},
+    {t:"Love Me Do",w:"paul",ws:null,ss:["1962-09-11"],on:{"please-please-me":"B1"},m:"11 September 1962 remake"},
+    {t:"P.S. I Love You",w:"paul",ws:"1962-03",ss:["1962-09-11"],on:{"love-me-do-single":"B2","please-please-me":"B2"},m:null},
+    {t:"Please Please Me",w:"john",ws:"1962-06",ss:["1962-09-11","1962-11-26"],on:{"please-please-me-single":"A1","please-please-me":"A7"},m:null},
+    {t:"I Saw Her Standing There",w:"paul",ws:"1962-10-22",ss:["1963-02-11"],on:{"please-please-me":"A1"},m:null},
+    {t:"Misery",w:"john",ws:"1963-01-26",ss:["1963-02-11","1963-02-20"],on:{"please-please-me":"A2"},m:null},
+    {t:"Anna (Go to Him)",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"A3"},m:null},
+    {t:"Chains",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"A4"},m:null},
+    {t:"Boys",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"A5"},m:null},
+    {t:"Baby It's You",w:"cover",ws:null,ss:["1963-02-11","1963-02-20"],on:{"please-please-me":"B3"},m:null},
+    {t:"Do You Want to Know a Secret",w:"john",ws:"1962-09",ss:["1963-02-11"],on:{"please-please-me":"B4"},m:null},
+    {t:"A Taste of Honey",w:"cover",ws:"1960",ss:["1963-02-11"],on:{"please-please-me":"B5"},m:null},
+    {t:"There's a Place",w:"john",ws:null,ss:["1963-02-11"],on:{"please-please-me":"B6"},m:null},
+    {t:"Twist and Shout",w:"cover",ws:null,ss:["1963-02-11"],on:{"please-please-me":"B7"},m:null},
   ];
 
   const RELEASES = [
@@ -838,8 +871,13 @@
       const released = Object.keys(tr.on)
         .map((id) => earliest(RELEASES.find((r) => r.id === id).d))
         .sort((a, b) => a - b)[0];
+      const x0 = offScale ? padL : x(start);
       geom.set(tr, {
-        x0: offScale ? padL : x(start),
+        x0,
+        // Leftmost ink, including the dotted lead-in on a track with no writing date. Lane
+        // packing and the hit area both key off this, so the stub can't collide with, or
+        // steal clicks from, whatever sits to its left in the same row.
+        xLead: tr.ws ? x0 : Math.max(4, x0 - 74),
         x1: x(sessions[sessions.length - 1]),
         xr: x(released),
         sessions, start, released, offScale,
@@ -848,12 +886,12 @@
 
     // greedy lane packing: first lane with clear room to the left
     const GAP = 26;
-    const order = [...TRACKS].sort((a, b) => geom.get(a).x0 - geom.get(b).x0);
+    const order = [...TRACKS].sort((a, b) => geom.get(a).xLead - geom.get(b).xLead);
     const laneEnds = [];
     const packRow = new Map();
     for (const tr of order) {
       const g = geom.get(tr);
-      let lane = laneEnds.findIndex((end) => end + GAP < g.x0);
+      let lane = laneEnds.findIndex((end) => end + GAP < g.xLead);
       if (lane === -1) { lane = laneEnds.length; laneEnds.push(-Infinity); }
       laneEnds[lane] = g.xr;
       packRow.set(tr, lane);
@@ -914,7 +952,7 @@
       if (!tr.ws) {
         // No writing date: a dotted line fading in from the left says the composition
         // date is indeterminate and deliberately not placed anywhere on the axis.
-        const gid = `fade-${tr.t.replace(/\W/g, "")}`;
+        const gid = `fade-${tr.t.replace(/\W/g, "")}-${tr.ss[0]}`;
         // A gradient stop cannot take a paint server, so a joint track fades in on Lennon's
         // red and picks up the stripe once the solid line starts.
         const fadeCol = WRITER[tr.w].split ? "var(--w-john)" : col;
@@ -923,7 +961,7 @@
         grad.appendChild(el("stop", { offset: "1", "stop-color": fadeCol, "stop-opacity": "0.85" }));
         defs.appendChild(grad);
         lane.appendChild(el("line", {
-          x1: Math.max(4, g.x0 - 74), x2: g.x0, y1: 0, y2: 0,
+          x1: g.xLead, x2: g.x0, y1: 0, y2: 0,
           stroke: `url(#${gid})`, "stroke-width": 2.5, "stroke-dasharray": "1 4",
           "stroke-linecap": "round",
         }));
@@ -956,12 +994,17 @@
         stroke: WRITER[tr.w].split ? "var(--w-paul)" : col, "stroke-width": 2.5,
       }));
 
+      // The hit area is the track's own extent, not the whole row. Lanes are shared, so a
+      // full-width target would hand every pointer to whichever track happens to sit in
+      // that row - which is exactly the bug this replaces.
+      const hitX = g.xLead - 7;
       const hit = el("rect", {
-        x: 0, y: -laneH / 2, width: W, height: laneH, class: "hit", tabindex: "0",
-        role: "button", "aria-label": `${tr.t}, ${WRITER[tr.w].name}`,
+        x: hitX, y: -laneH / 2, width: Math.max(20, g.xr + 7 - hitX), height: laneH,
+        class: "hit", tabindex: "0", role: "button",
+        "aria-label": `${tr.t}${tr.m ? `, ${tr.m}` : ""}, ${WRITER[tr.w].name}`,
       });
       const show = () => {
-        pop.textContent = tr.t;
+        pop.textContent = tr.m ? `${tr.t} — ${tr.m}` : tr.t;
         pop.dataset.show = "true";
         const box = svg.getBoundingClientRect();
         const scale = box.width / W;
@@ -988,6 +1031,7 @@
         });
         const rowsOut = [
           ["Written", fmt(tr.ws)],
+          ...(tr.m ? [["Master", tr.m]] : []),
           ["Sessions", tr.ss.join(", ")],
           [appearances.length > 1 ? "Appears on" : "Released", appearances.join("\n")],
         ];

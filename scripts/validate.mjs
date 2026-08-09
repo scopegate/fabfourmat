@@ -134,6 +134,8 @@ function checkDateBlock(file, path, block, { full = false, window = SESSION_WIND
 
 const songHome = new Map(); // song id -> { file, releaseId, date }
 const songSessions = new Map(); // song id -> Set of recording dates
+const songMasters = new Map(); // song id -> masters[]
+const songReleases = new Map(); // song id -> Set of release ids it appears on
 const refs = []; // { file, path, id, date }
 const releaseIds = new Map();
 
@@ -203,6 +205,8 @@ for (const filename of files) {
         err(file, path, `ref carries fields that belong on the song: ${extra.join(', ')}`);
       }
       refs.push({ file, path, id: track.ref, date: releaseDate });
+      if (!songReleases.has(track.ref)) songReleases.set(track.ref, new Set());
+      songReleases.get(track.ref).add(release.id);
       return;
     }
 
@@ -214,6 +218,8 @@ for (const filename of files) {
     } else {
       songHome.set(track.id, { file, releaseId: release.id, date: releaseDate });
     }
+    if (!songReleases.has(track.id)) songReleases.set(track.id, new Set());
+    songReleases.get(track.id).add(release.id);
     if (track.duration !== null && track.duration !== undefined && !Number.isInteger(track.duration)) {
       err(file, `${path}.duration`, 'must be an integer number of seconds, or null');
     }
@@ -314,6 +320,34 @@ for (const filename of files) {
       }
     }
 
+    // masters - optional, and only for songs with more than one released recording
+    if (track.masters !== undefined) {
+      if (!Array.isArray(track.masters) || track.masters.length < 2) {
+        err(file, `${path}.masters`, 'must be an array of at least 2; omit it for a single-master song');
+      } else {
+        const ids = new Set();
+        const sessionDates = songSessions.get(track.id) ?? new Set();
+        track.masters.forEach((m, j) => {
+          const mp = `${path}.masters[${j}]`;
+          if (!m.id) err(file, `${mp}.id`, 'missing');
+          else if (ids.has(m.id)) err(file, `${mp}.id`, `duplicate master id "${m.id}"`);
+          else ids.add(m.id);
+          checkCite(file, mp, m.cite);
+          if (!Array.isArray(m.sessions) || m.sessions.length === 0) {
+            err(file, `${mp}.sessions`, 'missing or empty');
+          } else {
+            for (const s of m.sessions) {
+              if (!sessionDates.has(s)) err(file, `${mp}.sessions`, `"${s}" is not a session of this song`);
+            }
+          }
+          if (!Array.isArray(m.usedOn) || m.usedOn.length === 0) {
+            err(file, `${mp}.usedOn`, 'missing or empty - a master nothing was released from is not a master');
+          }
+        });
+        songMasters.set(track.id, track.masters);
+      }
+    }
+
     // personnel
     if (!Array.isArray(track.personnel) || track.personnel.length === 0) {
       err(file, `${path}.personnel`, 'missing or empty');
@@ -336,9 +370,11 @@ for (const filename of files) {
           err(file, `${pp}.role`, `"${p.role}" is not one of ${ROLE.join(', ')}`);
         }
         if (p.master) {
-          const dates = songSessions.get(track.id);
-          if (dates && !dates.has(p.master)) {
-            err(file, `${pp}.master`, `"${p.master}" is not one of this song's session dates`);
+          const ids = new Set((track.masters ?? []).map((m) => m.id));
+          if (ids.size === 0) {
+            err(file, `${pp}.master`, `"${p.master}" set but the song declares no masters`);
+          } else if (!ids.has(p.master)) {
+            err(file, `${pp}.master`, `"${p.master}" is not one of this song's master ids`);
           }
         }
       });
@@ -358,6 +394,34 @@ for (const { file, path, id, date } of refs) {
       `ref "${id}" points forward: the song is defined on ${home.releaseId} (${home.date}), ` +
         `which is later than this release (${date}). Move the definition to the earlier release.`
     );
+  }
+}
+
+// -- every release of a multi-master song is claimed by exactly one master
+for (const [songId, masters] of songMasters) {
+  const home = songHome.get(songId);
+  const appearsOn = songReleases.get(songId) ?? new Set();
+  const claimedBy = new Map(); // release id -> [master ids]
+
+  for (const m of masters) {
+    for (const rel of m.usedOn ?? []) {
+      if (!releaseIds.has(rel)) {
+        err(home.file, `${songId}.masters`, `master "${m.id}" claims unknown release "${rel}"`);
+      } else if (!appearsOn.has(rel)) {
+        err(home.file, `${songId}.masters`, `master "${m.id}" claims "${rel}", which does not carry this song`);
+      }
+      if (!claimedBy.has(rel)) claimedBy.set(rel, []);
+      claimedBy.get(rel).push(m.id);
+    }
+  }
+
+  for (const rel of appearsOn) {
+    const claims = claimedBy.get(rel) ?? [];
+    if (claims.length === 0) {
+      err(home.file, `${songId}.masters`, `no master says which take "${rel}" carries`);
+    } else if (claims.length > 1) {
+      err(home.file, `${songId}.masters`, `"${rel}" is claimed by ${claims.length} masters (${claims.join(', ')})`);
+    }
   }
 }
 

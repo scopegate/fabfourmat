@@ -229,15 +229,39 @@ Some songs exist as more than one released recording — most notoriously *Love 
 the single carries the 4 September 1962 take with Starr drumming and the album carries the
 11 September remake with session drummer Andy White, Starr demoted to tambourine.
 
-The song is still defined once. To disambiguate:
+The song is still defined once, and declares its masters:
 
-- Every session goes in `recording`, with `notes` saying which master it produced.
-- `personnel` entries that differ between masters carry `"master": "<session date>"`. An
+```jsonc
+"masters": [
+  {
+    "id": "1962-09-04",              // the session that produced it
+    "label": "4 September 1962 master",
+    "sessions": ["1962-09-04"],      // dates that must exist in `recording`
+    "usedOn": ["love-me-do-single"], // release ids
+    "notes": "Starr on drums.",
+    "cite": [ … ]
+  },
+  { "id": "1962-09-11", "sessions": ["1962-09-11"], "usedOn": ["please-please-me"], … }
+]
+```
+
+- **`masters` is optional and almost always absent.** A song without it has one implicit
+  master built from all its sessions and used on every release it appears on. Only declare
+  it where a song genuinely has more than one released recording.
+- `usedOn` is the single source of truth for which release carries which master. When
+  `masters` is present, every release the song appears on must be claimed by exactly one —
+  the validator enforces both halves, so a new release can't silently inherit the wrong take.
+- `personnel` entries that differ between masters carry a matching `"master": "<id>"`. An
   entry with no `master` applies to all of them.
-- The ref on the later release carries a `note` saying which master that release uses.
+- Every session still goes in `recording`; `masters[].sessions` selects from it.
 
 Do not split the song into two records. The question "who played on *Love Me Do*" has two
-answers and the data should say so.
+answers and the data should say so — but the writing is shared, and duplicating the song
+would double-count it in every tally.
+
+**Mixes are not masters.** Mono and stereo mixes of the same take, or a later remix, are a
+different axis and out of scope: nearly every song before 1969 would carry two, and the
+distinction answers none of the questions this project exists for.
 
 ### Release-level fields
 
@@ -357,6 +381,10 @@ implementation:
   is a deliberate choice made against the measured advice — see the brief's colour section
   for the numbers. Colour therefore never carries identity alone: the legend is always
   present and hover and panel both name the writer.
+- **A row is a master, not a song.** *Love Me Do*'s two takes are two rows sharing one
+  writing date. Selecting a release lights the master that release actually carries.
+- **The hit area is the track's own horizontal extent**, lead-in included, not the width of
+  its row — rows are shared, so a full-width target picks up the neighbour.
 - **Lanes pack greedily**; vertical position means nothing and carries no labels. Within a
   release, tracks are ordered by running order.
 - **Artwork rail is detached from the axis** — evenly spaced 120px sleeves captioned with
