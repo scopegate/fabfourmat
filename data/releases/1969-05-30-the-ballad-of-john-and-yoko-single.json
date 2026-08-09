@@ -1,0 +1,286 @@
+{
+  "id": "the-ballad-of-john-and-yoko-single",
+  "title": "The Ballad of John and Yoko",
+  "type": "single",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1969-05-30",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "The Ballad of John and Yoko",
+        "url": "https://en.wikipedia.org/wiki/The_Ballad_of_John_and_Yoko",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Apple",
+  "catalogueNumber": "R 5786",
+  "catalogueNumbers": {
+    "mono": "R 5786"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/singles/1969-05-the-ballad-of-john-and-yoko.jpg",
+    "credit": null,
+    "date": null,
+    "description": "Picture sleeve or Parlophone company sleeve as issued.",
+    "sourceUrl": null,
+    "rights": "sleeve art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "Two Beatles play on the A-side and the personnel on the B-side is disputed. By this point the group was barely assembling in one room.",
+  "tracks": [
+    {
+      "id": "the-ballad-of-john-and-yoko",
+      "position": 1,
+      "side": "A",
+      "title": "The Ballad of John and Yoko",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'John Lennon composed the song', credited to the partnership.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Ballad of John and Yoko",
+                "url": "https://en.wikipedia.org/wiki/The_Ballad_of_John_and_Yoko",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established. A reportage lyric about his marriage to Yoko Ono in March 1969, written within weeks of the events it describes.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1969-04-14",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Cut in a single day by Lennon and McCartney alone: Harrison was abroad and Starr was filming.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Ballad of John and Yoko",
+              "url": "https://en.wikipedia.org/wiki/The_Ballad_of_John_and_Yoko",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar",
+            "acoustic-guitar",
+            "percussion"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Ballad of John and Yoko",
+              "url": "https://en.wikipedia.org/wiki/The_Ballad_of_John_and_Yoko",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar",
+            "drums",
+            "piano",
+            "maracas"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Ballad of John and Yoko",
+              "url": "https://en.wikipedia.org/wiki/The_Ballad_of_John_and_Yoko",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "A Beatles single with two Beatles on it."
+    },
+    {
+      "id": "old-brown-shoe",
+      "position": 2,
+      "side": "B",
+      "title": "Old Brown Shoe",
+      "duration": null,
+      "writing": {
+        "category": "harrison",
+        "credit": "George Harrison",
+        "shares": [
+          {
+            "person": "george-harrison",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by George Harrison'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Old Brown Shoe",
+                "url": "https://en.wikipedia.org/wiki/Old_Brown_Shoe",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1969-04-16",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-4",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Four takes to get a satisfactory performance.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Old Brown Shoe",
+              "url": "https://en.wikipedia.org/wiki/Old_Brown_Shoe",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1969-04-18",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Old Brown Shoe",
+              "url": "https://en.wikipedia.org/wiki/Old_Brown_Shoe",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "tack-piano",
+            "hammond-organ",
+            "bass-guitar",
+            "lead-guitar"
+          ],
+          "confidence": "disputed",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Old Brown Shoe",
+              "url": "https://en.wikipedia.org/wiki/Old_Brown_Shoe",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "backing-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "disputed",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Old Brown Shoe",
+              "url": "https://en.wikipedia.org/wiki/Old_Brown_Shoe",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "backing-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "disputed",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Old Brown Shoe",
+              "url": "https://en.wikipedia.org/wiki/Old_Brown_Shoe",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "disputed",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Old Brown Shoe",
+              "url": "https://en.wikipedia.org/wiki/Old_Brown_Shoe",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The personnel is genuinely unsettled. The original credits give the line-up recorded here; the Abbey Road 50th anniversary edition says Starr was away filming The Magic Christian, which would put Lennon on piano and McCartney on drums and bass. Both accounts are noted rather than one being chosen."
+    }
+  ]
+}

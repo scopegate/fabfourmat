@@ -1,0 +1,631 @@
+{
+  "id": "strawberry-fields-forever-single",
+  "title": "Strawberry Fields Forever / Penny Lane",
+  "type": "single",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1967-02-17",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Strawberry Fields Forever",
+        "url": "https://en.wikipedia.org/wiki/Strawberry_Fields_Forever",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "R 5570",
+  "catalogueNumbers": {
+    "mono": "R 5570"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/singles/1967-02-strawberry-fields-forever.jpg",
+    "credit": null,
+    "date": null,
+    "description": "Picture sleeve or Parlophone company sleeve as issued.",
+    "sourceUrl": null,
+    "rights": "sleeve art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "A double A-side, and the first Beatles single since 1962 to miss the top of the UK chart. Both songs were written for the album that became Sgt. Pepper and pulled out for the single instead, which is why neither appears on a UK album in scope.",
+  "tracks": [
+    {
+      "id": "strawberry-fields-forever",
+      "position": 1,
+      "side": "A",
+      "title": "Strawberry Fields Forever",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by John Lennon', credited to Lennon-McCartney.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Strawberry Fields Forever",
+                "url": "https://en.wikipedia.org/wiki/Strawberry_Fields_Forever",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1966-09",
+          "end": "1966-10",
+          "precision": "month",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Begun in Almería, Spain while Lennon was filming How I Won the War.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Strawberry Fields Forever",
+              "url": "https://en.wikipedia.org/wiki/Strawberry_Fields_Forever",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": "Named for a Salvation Army children’s home near Lennon’s childhood address in Liverpool."
+      },
+      "recording": [
+        {
+          "date": "1966-11-24",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "The first of five weeks and roughly 45 hours of studio time, across three quite different versions in different keys and tempos.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Strawberry Fields Forever",
+              "url": "https://en.wikipedia.org/wiki/Strawberry_Fields_Forever",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1966-12-21",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "The last of the recording sessions.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Strawberry Fields Forever",
+              "url": "https://en.wikipedia.org/wiki/Strawberry_Fields_Forever",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1966-12-22",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "mixing",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Martin and Emerick spliced take 7 to take 26 mid-chorus, speeding the first up and slowing the second down to reconcile the key and tempo.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Strawberry Fields Forever",
+              "url": "https://en.wikipedia.org/wiki/Strawberry_Fields_Forever",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar",
+            "mellotron"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Strawberry Fields Forever",
+              "url": "https://en.wikipedia.org/wiki/Strawberry_Fields_Forever",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "mellotron"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Strawberry Fields Forever",
+              "url": "https://en.wikipedia.org/wiki/Strawberry_Fields_Forever",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar",
+            "swarmandal"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Strawberry Fields Forever",
+              "url": "https://en.wikipedia.org/wiki/Strawberry_Fields_Forever",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Strawberry Fields Forever",
+              "url": "https://en.wikipedia.org/wiki/Strawberry_Fields_Forever",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "sound-effects"
+          ],
+          "role": "producer",
+          "note": "Arranged the cellos and trumpets; no instrument played.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Strawberry Fields Forever",
+              "url": "https://en.wikipedia.org/wiki/Strawberry_Fields_Forever",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "joy-hall",
+          "instruments": [
+            "cello"
+          ],
+          "role": "session",
+          "note": "The first woman to play on a Beatles recording.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Strawberry Fields Forever",
+              "url": "https://en.wikipedia.org/wiki/Strawberry_Fields_Forever",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "strawberry-fields-brass",
+          "instruments": [
+            "trumpet"
+          ],
+          "role": "session",
+          "note": "The remaining brass and cello players are not named in the source consulted.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Strawberry Fields Forever",
+              "url": "https://en.wikipedia.org/wiki/Strawberry_Fields_Forever",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The released master is two completely different recordings joined together."
+    },
+    {
+      "id": "penny-lane",
+      "position": 2,
+      "side": "A",
+      "title": "Penny Lane",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written primarily by Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Penny Lane",
+                "url": "https://en.wikipedia.org/wiki/Penny_Lane",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": null,
+            "basis": "Co-wrote the lyric, particularly the third verse.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Penny Lane",
+                "url": "https://en.wikipedia.org/wiki/Penny_Lane",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "A companion piece to the other side: both are Liverpool childhood places, written within weeks of each other."
+      },
+      "recording": [
+        {
+          "date": "1966-12-29",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "6",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Begun with McCartney alone at the piano.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Penny Lane",
+              "url": "https://en.wikipedia.org/wiki/Penny_Lane",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1967-01-17",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "David Mason added the piccolo trumpet solo, for a fee of £27 10s.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Penny Lane",
+              "url": "https://en.wikipedia.org/wiki/Penny_Lane",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "piano",
+            "bass-guitar",
+            "harmonium",
+            "tambourine",
+            "sound-effects"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Penny Lane",
+              "url": "https://en.wikipedia.org/wiki/Penny_Lane",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "backing-vocal",
+            "piano",
+            "rhythm-guitar",
+            "congas",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Penny Lane",
+              "url": "https://en.wikipedia.org/wiki/Penny_Lane",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Penny Lane",
+              "url": "https://en.wikipedia.org/wiki/Penny_Lane",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "handbell"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Penny Lane",
+              "url": "https://en.wikipedia.org/wiki/Penny_Lane",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "piano"
+          ],
+          "role": "producer",
+          "note": "Also wrote the orchestral arrangement.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Penny Lane",
+              "url": "https://en.wikipedia.org/wiki/Penny_Lane",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "david-mason",
+          "instruments": [
+            "piccolo-trumpet"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Penny Lane",
+              "url": "https://en.wikipedia.org/wiki/Penny_Lane",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ray-swinfield",
+          "instruments": [
+            "flute",
+            "piccolo"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Penny Lane",
+              "url": "https://en.wikipedia.org/wiki/Penny_Lane",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "p-goody",
+          "instruments": [
+            "flute",
+            "piccolo"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Penny Lane",
+              "url": "https://en.wikipedia.org/wiki/Penny_Lane",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "manny-winters",
+          "instruments": [
+            "flute",
+            "piccolo"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Penny Lane",
+              "url": "https://en.wikipedia.org/wiki/Penny_Lane",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "leon-calvert",
+          "instruments": [
+            "trumpet",
+            "flugelhorn"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Penny Lane",
+              "url": "https://en.wikipedia.org/wiki/Penny_Lane",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "freddy-clayton",
+          "instruments": [
+            "trumpet"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Penny Lane",
+              "url": "https://en.wikipedia.org/wiki/Penny_Lane",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "bert-courtley",
+          "instruments": [
+            "trumpet"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Penny Lane",
+              "url": "https://en.wikipedia.org/wiki/Penny_Lane",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "duncan-campbell",
+          "instruments": [
+            "trumpet"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Penny Lane",
+              "url": "https://en.wikipedia.org/wiki/Penny_Lane",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "dick-morgan",
+          "instruments": [
+            "oboe",
+            "cor-anglais"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Penny Lane",
+              "url": "https://en.wikipedia.org/wiki/Penny_Lane",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "mike-winfield",
+          "instruments": [
+            "oboe",
+            "cor-anglais"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Penny Lane",
+              "url": "https://en.wikipedia.org/wiki/Penny_Lane",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "frank-clarke",
+          "instruments": [
+            "double-bass"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Penny Lane",
+              "url": "https://en.wikipedia.org/wiki/Penny_Lane",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    }
+  ]
+}

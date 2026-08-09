@@ -1,0 +1,361 @@
+{
+  "id": "get-back-single",
+  "title": "Get Back",
+  "type": "single",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1969-04-11",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Get Back",
+        "url": "https://en.wikipedia.org/wiki/Get_Back",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Apple",
+  "catalogueNumber": "R 5777",
+  "catalogueNumbers": {
+    "mono": "R 5777"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/singles/1969-04-get-back.jpg",
+    "credit": null,
+    "date": null,
+    "description": "Picture sleeve or Parlophone company sleeve as issued.",
+    "sourceUrl": null,
+    "rights": "sleeve art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "Labelled \"The Beatles with Billy Preston\" - the only Beatles single to credit another musician on the label. Both sides come from the Apple basement sessions in January 1969.",
+  "tracks": [
+    {
+      "id": "get-back",
+      "position": 1,
+      "side": "A",
+      "title": "Get Back",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by Paul McCartney', credited to the partnership.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Get Back",
+                "url": "https://en.wikipedia.org/wiki/Get_Back",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established. Worked up from a jam during the January 1969 sessions.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1969-01-27",
+          "precision": "day",
+          "studio": "apple-studios",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-14",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "About fourteen takes; take 11 gave the body of the released single.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Get Back",
+              "url": "https://en.wikipedia.org/wiki/Get_Back",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1969-01-28",
+          "precision": "day",
+          "studio": "apple-studios",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "The coda used on the single comes from this day.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Get Back",
+              "url": "https://en.wikipedia.org/wiki/Get_Back",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Get Back",
+              "url": "https://en.wikipedia.org/wiki/Get_Back",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "harmony-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Get Back",
+              "url": "https://en.wikipedia.org/wiki/Get_Back",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Get Back",
+              "url": "https://en.wikipedia.org/wiki/Get_Back",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Get Back",
+              "url": "https://en.wikipedia.org/wiki/Get_Back",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "billy-preston",
+          "instruments": [
+            "electric-piano"
+          ],
+          "role": "guest",
+          "note": "Fender Rhodes.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Get Back",
+              "url": "https://en.wikipedia.org/wiki/Get_Back",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The single is an edit: the main part from 27 January, the ending from 28 January."
+    },
+    {
+      "id": "dont-let-me-down",
+      "position": 2,
+      "side": "B",
+      "title": "Don't Let Me Down",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by John Lennon as an anguished love song to Yoko Ono'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Don't Let Me Down (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/Don%27t_Let_Me_Down_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Lennon: 'really just letting my vulnerability be seen, so you must not let me down.'"
+      },
+      "recording": [
+        {
+          "date": "1969-01-28",
+          "precision": "day",
+          "studio": "apple-studios",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Don't Let Me Down (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Don%27t_Let_Me_Down_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1969-02-05",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "vocal",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "reported",
+          "notes": "Vocal overdubs in early February; the exact date is not given in the source.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Don't Let Me Down (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Don%27t_Let_Me_Down_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Don't Let Me Down (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Don%27t_Let_Me_Down_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Don't Let Me Down (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Don%27t_Let_Me_Down_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Don't Let Me Down (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Don%27t_Let_Me_Down_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Don't Let Me Down (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Don%27t_Let_Me_Down_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "billy-preston",
+          "instruments": [
+            "electric-piano"
+          ],
+          "role": "guest",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Don't Let Me Down (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Don%27t_Let_Me_Down_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    }
+  ]
+}

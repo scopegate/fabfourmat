@@ -1,0 +1,300 @@
+{
+  "id": "i-feel-fine-single",
+  "title": "I Feel Fine",
+  "type": "single",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1964-11-27",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "I Feel Fine",
+        "url": "https://en.wikipedia.org/wiki/I_Feel_Fine",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "R 5200",
+  "catalogueNumbers": {
+    "mono": "R 5200"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/singles/1964-11-i-feel-fine.jpg",
+    "credit": null,
+    "date": null,
+    "description": "Picture sleeve or Parlophone company sleeve as issued.",
+    "sourceUrl": null,
+    "rights": "sleeve art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "The A-side opens with deliberate feedback, the first commercially released record to do so.",
+  "tracks": [
+    {
+      "id": "i-feel-fine",
+      "position": 1,
+      "side": "A",
+      "title": "I Feel Fine",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by John Lennon', credited to the partnership.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I Feel Fine",
+                "url": "https://en.wikipedia.org/wiki/I_Feel_Fine",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1964-10-18",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Feel Fine",
+              "url": "https://en.wikipedia.org/wiki/I_Feel_Fine",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar",
+            "rhythm-guitar"
+          ],
+          "note": "Vocal double-tracked; plays the riff and the opening feedback.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Feel Fine",
+              "url": "https://en.wikipedia.org/wiki/I_Feel_Fine",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Feel Fine",
+              "url": "https://en.wikipedia.org/wiki/I_Feel_Fine",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "harmony-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Feel Fine",
+              "url": "https://en.wikipedia.org/wiki/I_Feel_Fine",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Feel Fine",
+              "url": "https://en.wikipedia.org/wiki/I_Feel_Fine",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "shes-a-woman",
+      "position": 2,
+      "side": "B",
+      "title": "She's a Woman",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written primarily by Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "She's a Woman",
+                "url": "https://en.wikipedia.org/wiki/She%27s_a_Woman",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1964-10-08",
+          "end": "1964-10-08",
+          "precision": "day",
+          "circa": false,
+          "confidence": "reported",
+          "notes": "Begun and finished on the day it was recorded: McCartney arrived with about one verse and completed the rest in the studio.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She's a Woman",
+              "url": "https://en.wikipedia.org/wiki/She%27s_a_Woman",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": "One of very few songs in the catalogue written and recorded on the same day, which is why the mark has almost no length."
+      },
+      "recording": [
+        {
+          "date": "1964-10-08",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": "Studio Two",
+          "activity": "basic track",
+          "takes": "1-6",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "An early rockabilly attempt, then take 5 ran past six minutes as a jam; take 6 was best, with overdubs after the dinner break.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She's a Woman",
+              "url": "https://en.wikipedia.org/wiki/She%27s_a_Woman",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar",
+            "piano"
+          ],
+          "note": "Vocal double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She's a Woman",
+              "url": "https://en.wikipedia.org/wiki/She%27s_a_Woman",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She's a Woman",
+              "url": "https://en.wikipedia.org/wiki/She%27s_a_Woman",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "note": "Double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She's a Woman",
+              "url": "https://en.wikipedia.org/wiki/She%27s_a_Woman",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "chocalho"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She's a Woman",
+              "url": "https://en.wikipedia.org/wiki/She%27s_a_Woman",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    }
+  ]
+}

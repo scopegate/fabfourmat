@@ -1,0 +1,330 @@
+{
+  "id": "cant-buy-me-love-single",
+  "title": "Can't Buy Me Love",
+  "type": "single",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1964-03-20",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Can't Buy Me Love",
+        "url": "https://en.wikipedia.org/wiki/Can%27t_Buy_Me_Love",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "R 5114",
+  "catalogueNumbers": {
+    "mono": "R 5114"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/singles/1964-03-cant-buy-me-love.jpg",
+    "credit": null,
+    "date": null,
+    "description": "Picture sleeve or Parlophone company sleeve as issued.",
+    "sourceUrl": null,
+    "rights": "sleeve art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "The A-side is the only Beatles master cut outside the United Kingdom until the Bombay session for The Inner Light in 1968.",
+  "tracks": [
+    {
+      "id": "cant-buy-me-love",
+      "position": 1,
+      "side": "A",
+      "title": "Can't Buy Me Love",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by Paul McCartney', credited to the partnership.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Can't Buy Me Love",
+                "url": "https://en.wikipedia.org/wiki/Can%27t_Buy_Me_Love",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1964-01-29",
+          "precision": "day",
+          "studio": "pathe-marconi",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Cut in Paris during the Olympia residency, at the same session as the German-language versions of She Loves You and I Want to Hold Your Hand.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Can't Buy Me Love",
+              "url": "https://en.wikipedia.org/wiki/Can%27t_Buy_Me_Love",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1964-02-25",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Vocal overdubs at Abbey Road on Harrison’s twenty-first birthday.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Can't Buy Me Love",
+              "url": "https://en.wikipedia.org/wiki/Can%27t_Buy_Me_Love",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "note": "Vocal double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Can't Buy Me Love",
+              "url": "https://en.wikipedia.org/wiki/Can%27t_Buy_Me_Love",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "acoustic-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Can't Buy Me Love",
+              "url": "https://en.wikipedia.org/wiki/Can%27t_Buy_Me_Love",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar",
+            "twelve-string-guitar"
+          ],
+          "note": "Lead guitar double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Can't Buy Me Love",
+              "url": "https://en.wikipedia.org/wiki/Can%27t_Buy_Me_Love",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Can't Buy Me Love",
+              "url": "https://en.wikipedia.org/wiki/Can%27t_Buy_Me_Love",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "norman-smith",
+          "instruments": [
+            "hi-hat"
+          ],
+          "role": "session",
+          "note": "The balance engineer overdubbed the hi-hat himself.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Can't Buy Me Love",
+              "url": "https://en.wikipedia.org/wiki/Can%27t_Buy_Me_Love",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "you-cant-do-that",
+      "position": 2,
+      "side": "B",
+      "title": "You Can't Do That",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by John Lennon', credited to Lennon-McCartney.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "You Can't Do That",
+                "url": "https://en.wikipedia.org/wiki/You_Can%27t_Do_That",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1964-02-25",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-9",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Nine takes.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "You Can't Do That",
+              "url": "https://en.wikipedia.org/wiki/You_Can%27t_Do_That",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "You Can't Do That",
+              "url": "https://en.wikipedia.org/wiki/You_Can%27t_Do_That",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "backing-vocal",
+            "bass-guitar",
+            "cowbell"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "You Can't Do That",
+              "url": "https://en.wikipedia.org/wiki/You_Can%27t_Do_That",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "twelve-string-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "You Can't Do That",
+              "url": "https://en.wikipedia.org/wiki/You_Can%27t_Do_That",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "bongos"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "You Can't Do That",
+              "url": "https://en.wikipedia.org/wiki/You_Can%27t_Do_That",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Lennon takes the lead guitar himself, unusually."
+    }
+  ]
+}

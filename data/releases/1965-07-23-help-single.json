@@ -1,0 +1,309 @@
+{
+  "id": "help-single",
+  "title": "Help!",
+  "type": "single",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1965-07-23",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Help! (song)",
+        "url": "https://en.wikipedia.org/wiki/Help!_(song)",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "R 5305",
+  "catalogueNumbers": {
+    "mono": "R 5305"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/singles/1965-07-help.jpg",
+    "credit": null,
+    "date": null,
+    "description": "Picture sleeve or Parlophone company sleeve as issued.",
+    "sourceUrl": null,
+    "rights": "sleeve art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "Issued two weeks before the album of the same name.",
+  "tracks": [
+    {
+      "id": "help",
+      "position": 1,
+      "side": "A",
+      "title": "Help!",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by John Lennon with some assistance from Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Help! (song)",
+                "url": "https://en.wikipedia.org/wiki/Help!_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "'some assistance'; contributed the counter-melody.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Help! (song)",
+                "url": "https://en.wikipedia.org/wiki/Help!_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Lennon later described it as a genuine cry for help rather than a title song written to order."
+      },
+      "recording": [
+        {
+          "date": "1965-04-13",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-12",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Twelve takes on four-track. The stereo release uses take 12; the mono is the opening chorus of take 12 edited to the film mix.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Help! (song)",
+              "url": "https://en.wikipedia.org/wiki/Help!_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "twelve-string-guitar"
+          ],
+          "note": "Vocal double-tracked; acoustic twelve-string.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Help! (song)",
+              "url": "https://en.wikipedia.org/wiki/Help!_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "backing-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Help! (song)",
+              "url": "https://en.wikipedia.org/wiki/Help!_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Help! (song)",
+              "url": "https://en.wikipedia.org/wiki/Help!_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "tambourine"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Help! (song)",
+              "url": "https://en.wikipedia.org/wiki/Help!_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "im-down",
+      "position": 2,
+      "side": "B",
+      "title": "I'm Down",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "Wrote it entirely; allows that Lennon 'may have added a few lyrics or made minor suggestions'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I'm Down",
+                "url": "https://en.wikipedia.org/wiki/I%27m_Down",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Written as a replacement for Long Tall Sally in the live set."
+      },
+      "recording": [
+        {
+          "date": "1965-06-14",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": "Studio Two",
+          "activity": "basic track",
+          "takes": "1-7",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Seven takes; take 7 was best.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I'm Down",
+              "url": "https://en.wikipedia.org/wiki/I%27m_Down",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I'm Down",
+              "url": "https://en.wikipedia.org/wiki/I%27m_Down",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "backing-vocal",
+            "rhythm-guitar",
+            "organ"
+          ],
+          "note": "Vox Continental, played Jerry Lee Lewis style with glissandi from his elbow. The first Beatles recording to use an organ.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I'm Down",
+              "url": "https://en.wikipedia.org/wiki/I%27m_Down",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I'm Down",
+              "url": "https://en.wikipedia.org/wiki/I%27m_Down",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "bongos"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I'm Down",
+              "url": "https://en.wikipedia.org/wiki/I%27m_Down",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    }
+  ]
+}

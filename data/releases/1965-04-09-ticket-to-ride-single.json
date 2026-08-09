@@ -1,0 +1,311 @@
+{
+  "id": "ticket-to-ride-single",
+  "title": "Ticket to Ride",
+  "type": "single",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1965-04-09",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Ticket to Ride (song)",
+        "url": "https://en.wikipedia.org/wiki/Ticket_to_Ride_(song)",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "R 5265",
+  "catalogueNumbers": {
+    "mono": "R 5265"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/singles/1965-04-ticket-to-ride.jpg",
+    "credit": null,
+    "date": null,
+    "description": "Picture sleeve or Parlophone company sleeve as issued.",
+    "sourceUrl": null,
+    "rights": "sleeve art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "The A-side has one of the most flatly contradictory authorship records in the catalogue - three accounts, three different splits.",
+  "tracks": [
+    {
+      "id": "ticket-to-ride",
+      "position": 1,
+      "side": "A",
+      "title": "Ticket to Ride",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "Lennon in 1965: 'three-quarters mine and Paul changed it a bit.' In 1980 he reduced McCartney's part to 'the way Ringo played the drums'.",
+            "confidence": "disputed",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Ticket to Ride (song)",
+                "url": "https://en.wikipedia.org/wiki/Ticket_to_Ride_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "McCartney: 'we sat down and wrote it together... give him 60 percent of it.'",
+            "confidence": "disputed",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Ticket to Ride (song)",
+                "url": "https://en.wikipedia.org/wiki/Ticket_to_Ride_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Three accounts give three different splits - 75/25 from Lennon in 1965, effectively 100/0 from Lennon in 1980, and 60/40 from McCartney. No percentage is recorded because the sources do not agree on one."
+      },
+      "recording": [
+        {
+          "date": "1965-02-15",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Ticket to Ride (song)",
+              "url": "https://en.wikipedia.org/wiki/Ticket_to_Ride_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "note": "Vocal double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Ticket to Ride (song)",
+              "url": "https://en.wikipedia.org/wiki/Ticket_to_Ride_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Ticket to Ride (song)",
+              "url": "https://en.wikipedia.org/wiki/Ticket_to_Ride_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "twelve-string-guitar",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Ticket to Ride (song)",
+              "url": "https://en.wikipedia.org/wiki/Ticket_to_Ride_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "tambourine",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Ticket to Ride (song)",
+              "url": "https://en.wikipedia.org/wiki/Ticket_to_Ride_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "yes-it-is",
+      "position": 2,
+      "side": "B",
+      "title": "Yes It Is",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by John Lennon', credited to Lennon-McCartney.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Yes It Is",
+                "url": "https://en.wikipedia.org/wiki/Yes_It_Is",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1965-02-16",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-14",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Fourteen takes of the backing track, then three hours on the vocal harmonies.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Yes It Is",
+              "url": "https://en.wikipedia.org/wiki/Yes_It_Is",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "note": "Vocal double-tracked; nylon-string guitar.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Yes It Is",
+              "url": "https://en.wikipedia.org/wiki/Yes_It_Is",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Yes It Is",
+              "url": "https://en.wikipedia.org/wiki/Yes_It_Is",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "harmony-vocal",
+            "lead-guitar"
+          ],
+          "note": "An early use of a volume pedal, on the introduction.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Yes It Is",
+              "url": "https://en.wikipedia.org/wiki/Yes_It_Is",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "tambourine"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Yes It Is",
+              "url": "https://en.wikipedia.org/wiki/Yes_It_Is",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "A deliberate rewrite of This Boy, by Lennon’s own account."
+    }
+  ]
+}

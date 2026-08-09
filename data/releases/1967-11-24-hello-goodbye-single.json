@@ -1,0 +1,756 @@
+{
+  "id": "hello-goodbye-single",
+  "title": "Hello, Goodbye",
+  "type": "single",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1967-11-24",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Hello, Goodbye",
+        "url": "https://en.wikipedia.org/wiki/Hello,_Goodbye",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "R 5655",
+  "catalogueNumbers": {
+    "mono": "R 5655"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/singles/1967-11-hello-goodbye.jpg",
+    "credit": null,
+    "date": null,
+    "description": "Picture sleeve or Parlophone company sleeve as issued.",
+    "sourceUrl": null,
+    "rights": "sleeve art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "Lennon objected to his song being relegated to the B-side, and said so for years afterwards.",
+  "tracks": [
+    {
+      "id": "hello-goodbye",
+      "position": 1,
+      "side": "A",
+      "title": "Hello, Goodbye",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written solely by Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Hello, Goodbye",
+                "url": "https://en.wikipedia.org/wiki/Hello,_Goodbye",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1967-10-02",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "14",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Take 14 was the basic track: McCartney on piano, Lennon on Hammond organ, Harrison on maracas, Starr on drums.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hello, Goodbye",
+              "url": "https://en.wikipedia.org/wiki/Hello,_Goodbye",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1967-11-02",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "geoff-emerick",
+          "confidence": "documented",
+          "notes": "The last of a month of overdub sessions.",
+          "secondEngineer": "ken-scott",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hello, Goodbye",
+              "url": "https://en.wikipedia.org/wiki/Hello,_Goodbye",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "backing-vocal",
+            "piano",
+            "bass-guitar",
+            "bongos",
+            "congas"
+          ],
+          "note": "Lead vocal double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hello, Goodbye",
+              "url": "https://en.wikipedia.org/wiki/Hello,_Goodbye",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar",
+            "hammond-organ"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hello, Goodbye",
+              "url": "https://en.wikipedia.org/wiki/Hello,_Goodbye",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hello, Goodbye",
+              "url": "https://en.wikipedia.org/wiki/Hello,_Goodbye",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "maracas",
+            "tambourine",
+            "backing-vocal"
+          ],
+          "note": "Vocal over the coda.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hello, Goodbye",
+              "url": "https://en.wikipedia.org/wiki/Hello,_Goodbye",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "kenneth-essex",
+          "instruments": [
+            "viola"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hello, Goodbye",
+              "url": "https://en.wikipedia.org/wiki/Hello,_Goodbye",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "leo-birnbaum",
+          "instruments": [
+            "viola"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hello, Goodbye",
+              "url": "https://en.wikipedia.org/wiki/Hello,_Goodbye",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "i-am-the-walrus",
+      "position": 2,
+      "side": "B",
+      "title": "I Am the Walrus",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by John Lennon', credited to Lennon-McCartney.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I Am the Walrus",
+                "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established. Assembled from three unfinished song fragments and a nonsense rhyme.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1967-09-05",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "geoff-emerick",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1967-09-06",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "geoff-emerick",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1967-09-27",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "geoff-emerick",
+          "confidence": "documented",
+          "notes": "Orchestra and the Mike Sammes Singers.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1967-09-29",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "mixing",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "geoff-emerick",
+          "confidence": "documented",
+          "notes": "A live BBC broadcast of King Lear was mixed straight into the fade.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "electric-piano",
+            "mellotron"
+          ],
+          "note": "Vocal double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "backing-vocal",
+            "bass-guitar",
+            "tambourine"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "sound-effects"
+          ],
+          "role": "producer",
+          "note": "Orchestration and conducting; no instrument played.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "sidney-sax",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "jack-rothstein",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ralph-elman",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "andrew-mcgee",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "jack-greene",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "louis-stevens",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-jezzard",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "jack-richards",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "lionel-ross",
+          "instruments": [
+            "cello"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "eldon-fox",
+          "instruments": [
+            "cello"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "brian-martin",
+          "instruments": [
+            "cello"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "terry-weil",
+          "instruments": [
+            "cello"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "gordon-lewin",
+          "instruments": [
+            "contrabass-clarinet"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "neill-sanders",
+          "instruments": [
+            "french-horn"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "tony-tunstall",
+          "instruments": [
+            "french-horn"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "morris-miller",
+          "instruments": [
+            "french-horn"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "mike-sammes-singers",
+          "instruments": [
+            "backing-vocal"
+          ],
+          "role": "session",
+          "note": "Sixteen voices.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "mark-dignam",
+          "instruments": [
+            "spoken-word"
+          ],
+          "role": "session",
+          "note": "From the BBC King Lear broadcast mixed into the fade, not a booked session.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "philip-guard",
+          "instruments": [
+            "spoken-word"
+          ],
+          "role": "session",
+          "note": "From the BBC King Lear broadcast mixed into the fade, not a booked session.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-bryning",
+          "instruments": [
+            "spoken-word"
+          ],
+          "role": "session",
+          "note": "From the BBC King Lear broadcast mixed into the fade, not a booked session.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Am the Walrus",
+              "url": "https://en.wikipedia.org/wiki/I_Am_the_Walrus",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The largest number of credited players on any track so far."
+    }
+  ]
+}

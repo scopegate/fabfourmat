@@ -1,0 +1,353 @@
+{
+  "id": "a-hard-days-night-single",
+  "title": "A Hard Day's Night",
+  "type": "single",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1964-07-10",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "A Hard Day's Night (song)",
+        "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(song)",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "R 5160",
+  "catalogueNumbers": {
+    "mono": "R 5160"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/singles/1964-07-a-hard-days-night.jpg",
+    "credit": null,
+    "date": null,
+    "description": "Picture sleeve or Parlophone company sleeve as issued.",
+    "sourceUrl": null,
+    "rights": "sleeve art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "Issued the same day as the album of the same name, so both carry an equal claim to first release.",
+  "tracks": [
+    {
+      "id": "a-hard-days-night",
+      "position": 1,
+      "side": "A",
+      "title": "A Hard Day's Night",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'primarily written by John Lennon'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "A Hard Day's Night (song)",
+                "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "'some minor collaboration from Paul McCartney'; sings the middle eight.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "A Hard Day's Night (song)",
+                "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established. Written to order around a Starr malapropism that had become the film’s title.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1964-04-16",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-9",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Finished in under three hours; take 9 was released.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (song)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "note": "Verses, double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (song)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "note": "Middle eight, double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (song)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "twelve-string-guitar"
+          ],
+          "note": "The opening chord.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (song)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "bongos",
+            "cowbell"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (song)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "piano"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Hard Day's Night (song)",
+              "url": "https://en.wikipedia.org/wiki/A_Hard_Day%27s_Night_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "things-we-said-today",
+      "position": 2,
+      "side": "B",
+      "title": "Things We Said Today",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'Paul McCartney wrote' it.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Things We Said Today",
+                "url": "https://en.wikipedia.org/wiki/Things_We_Said_Today",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1964-05",
+          "end": "1964-05",
+          "precision": "month",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Written on holiday in the United States Virgin Islands.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Things We Said Today",
+              "url": "https://en.wikipedia.org/wiki/Things_We_Said_Today",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1964-06-02",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-3",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "After one false start, take 2 carried vocals and backing; take 3 overdubbed onto it.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Things We Said Today",
+              "url": "https://en.wikipedia.org/wiki/Things_We_Said_Today",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1964-06-03",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Things We Said Today",
+              "url": "https://en.wikipedia.org/wiki/Things_We_Said_Today",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "note": "Vocal double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Things We Said Today",
+              "url": "https://en.wikipedia.org/wiki/Things_We_Said_Today",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "acoustic-guitar",
+            "piano"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Things We Said Today",
+              "url": "https://en.wikipedia.org/wiki/Things_We_Said_Today",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Things We Said Today",
+              "url": "https://en.wikipedia.org/wiki/Things_We_Said_Today",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "tambourine"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Things We Said Today",
+              "url": "https://en.wikipedia.org/wiki/Things_We_Said_Today",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    }
+  ]
+}

@@ -29,7 +29,6 @@
     "born": "1940-07-07",
     "note": "Songwriting credits appear as 'Richard Starkey'; the writing category is 'starkey'."
   },
-
   "george-martin": {
     "name": "George Martin",
     "beatle": false,
@@ -58,7 +57,6 @@
     "pronouns": "he/him",
     "note": "Balance engineer, 20 February 1963 overdub session."
   },
-
   "andy-white": {
     "name": "Andy White",
     "beatle": false,
@@ -66,42 +64,477 @@
     "role": "session",
     "note": "Session drummer booked by George Martin for the 11 September 1962 session."
   },
-  "arthur-alexander": { "name": "Arthur Alexander", "beatle": false, "pronouns": "he/him" },
-  "gerry-goffin": { "name": "Gerry Goffin", "beatle": false, "pronouns": "he/him" },
-  "carole-king": { "name": "Carole King", "beatle": false, "pronouns": "she/her" },
+  "arthur-alexander": {
+    "name": "Arthur Alexander",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "gerry-goffin": {
+    "name": "Gerry Goffin",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "carole-king": {
+    "name": "Carole King",
+    "beatle": false,
+    "pronouns": "she/her"
+  },
   "luther-dixon": {
     "name": "Luther Dixon",
     "beatle": false,
     "pronouns": "he/him",
     "note": "Credited as 'Barney Williams' on Baby It's You."
   },
-  "wes-farrell": { "name": "Wes Farrell", "beatle": false, "pronouns": "he/him" },
-  "burt-bacharach": { "name": "Burt Bacharach", "beatle": false, "pronouns": "he/him" },
-  "mack-david": { "name": "Mack David", "beatle": false, "pronouns": "he/him" },
-  "bobby-scott": { "name": "Bobby Scott", "beatle": false, "pronouns": "he/him" },
-  "ric-marlow": { "name": "Ric Marlow", "beatle": false, "pronouns": "he/him" },
-  "phil-medley": { "name": "Phil Medley", "beatle": false, "pronouns": "he/him" },
+  "wes-farrell": {
+    "name": "Wes Farrell",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "burt-bacharach": {
+    "name": "Burt Bacharach",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "mack-david": {
+    "name": "Mack David",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "bobby-scott": {
+    "name": "Bobby Scott",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "ric-marlow": {
+    "name": "Ric Marlow",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "phil-medley": {
+    "name": "Phil Medley",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
   "bert-berns": {
     "name": "Bert Berns",
     "beatle": false,
     "pronouns": "he/him",
     "note": "Credited as 'Bert Russell' on Twist and Shout."
   },
-
-  "meredith-willson": { "name": "Meredith Willson", "beatle": false, "pronouns": "he/him" },
-  "georgia-dobbins": { "name": "Georgia Dobbins", "beatle": false, "pronouns": "she/her" },
-  "william-garrett": { "name": "William Garrett", "beatle": false, "pronouns": "he/him" },
-  "freddie-gorman": { "name": "Freddie Gorman", "beatle": false, "pronouns": "he/him" },
-  "brian-holland": { "name": "Brian Holland", "beatle": false, "pronouns": "he/him" },
-  "robert-bateman": { "name": "Robert Bateman", "beatle": false, "pronouns": "he/him" },
-  "chuck-berry": { "name": "Chuck Berry", "beatle": false, "pronouns": "he/him" },
-  "smokey-robinson": { "name": "Smokey Robinson", "beatle": false, "pronouns": "he/him" },
+  "meredith-willson": {
+    "name": "Meredith Willson",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "georgia-dobbins": {
+    "name": "Georgia Dobbins",
+    "beatle": false,
+    "pronouns": "she/her"
+  },
+  "william-garrett": {
+    "name": "William Garrett",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "freddie-gorman": {
+    "name": "Freddie Gorman",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "brian-holland": {
+    "name": "Brian Holland",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "robert-bateman": {
+    "name": "Robert Bateman",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "chuck-berry": {
+    "name": "Chuck Berry",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "smokey-robinson": {
+    "name": "Smokey Robinson",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
   "richard-drapkin": {
     "name": "Richard B. Drapkin",
     "beatle": false,
     "pronouns": "he/him",
     "note": "Released his own version as 'Ricky Dee'; credited on the sleeve as Richard Drapkin."
   },
-  "berry-gordy": { "name": "Berry Gordy", "beatle": false, "pronouns": "he/him" },
-  "janie-bradford": { "name": "Janie Bradford", "beatle": false, "pronouns": "she/her" }
+  "berry-gordy": {
+    "name": "Berry Gordy",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "janie-bradford": {
+    "name": "Janie Bradford",
+    "beatle": false,
+    "pronouns": "she/her"
+  },
+  "brian-jones": {
+    "name": "Brian Jones",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Of the Rolling Stones."
+  },
+  "pattie-boyd": {
+    "name": "Pattie Boyd",
+    "beatle": false,
+    "pronouns": "she/her"
+  },
+  "marianne-faithfull": {
+    "name": "Marianne Faithfull",
+    "beatle": false,
+    "pronouns": "she/her"
+  },
+  "mal-evans": {
+    "name": "Mal Evans",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Road manager."
+  },
+  "neil-aspinall": {
+    "name": "Neil Aspinall",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Road manager, later head of Apple."
+  },
+  "tony-gilbert": {
+    "name": "Tony Gilbert",
+    "beatle": false
+  },
+  "sidney-sax": {
+    "name": "Sidney Sax",
+    "beatle": false
+  },
+  "john-sharpe": {
+    "name": "John Sharpe",
+    "beatle": false
+  },
+  "juergen-hess": {
+    "name": "Juergen Hess",
+    "beatle": false
+  },
+  "stephen-shingles": {
+    "name": "Stephen Shingles",
+    "beatle": false
+  },
+  "john-underwood": {
+    "name": "John Underwood",
+    "beatle": false
+  },
+  "derek-simpson": {
+    "name": "Derek Simpson",
+    "beatle": false
+  },
+  "norman-jones": {
+    "name": "Norman Jones",
+    "beatle": false
+  },
+  "david-mason": {
+    "name": "David Mason",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Played the piccolo trumpet solo on Penny Lane, for a fee of £27 10s."
+  },
+  "ray-swinfield": {
+    "name": "Ray Swinfield",
+    "beatle": false
+  },
+  "p-goody": {
+    "name": "P. Goody",
+    "beatle": false,
+    "note": "Credited by initial only in the session paperwork."
+  },
+  "manny-winters": {
+    "name": "Manny Winters",
+    "beatle": false
+  },
+  "leon-calvert": {
+    "name": "Leon Calvert",
+    "beatle": false
+  },
+  "freddy-clayton": {
+    "name": "Freddy Clayton",
+    "beatle": false
+  },
+  "bert-courtley": {
+    "name": "Bert Courtley",
+    "beatle": false
+  },
+  "duncan-campbell": {
+    "name": "Duncan Campbell",
+    "beatle": false
+  },
+  "dick-morgan": {
+    "name": "Dick Morgan",
+    "beatle": false
+  },
+  "mike-winfield": {
+    "name": "Mike Winfield",
+    "beatle": false
+  },
+  "frank-clarke": {
+    "name": "Frank Clarke",
+    "beatle": false
+  },
+  "joy-hall": {
+    "name": "Joy Hall",
+    "beatle": false,
+    "pronouns": "she/her",
+    "note": "Cellist; the first woman to play on a Beatles recording."
+  },
+  "strawberry-fields-brass": {
+    "name": "Brass section (unnamed)",
+    "beatle": false,
+    "type": "ensemble",
+    "note": "Trumpets and cellos on the second half of Strawberry Fields Forever. The players are not named in the source consulted."
+  },
+  "mike-vickers": {
+    "name": "Mike Vickers",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Conducted the orchestra for the All You Need Is Love broadcast."
+  },
+  "keith-moon": {
+    "name": "Keith Moon",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Of the Who."
+  },
+  "mick-jagger": {
+    "name": "Mick Jagger",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Of the Rolling Stones."
+  },
+  "keith-richards": {
+    "name": "Keith Richards",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Of the Rolling Stones."
+  },
+  "eric-clapton": {
+    "name": "Eric Clapton",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "jane-asher": {
+    "name": "Jane Asher",
+    "beatle": false,
+    "pronouns": "she/her"
+  },
+  "mike-mcgear": {
+    "name": "Mike McGear",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "McCartney's brother, born Michael McCartney."
+  },
+  "graham-nash": {
+    "name": "Graham Nash",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Of the Hollies."
+  },
+  "hunter-davies": {
+    "name": "Hunter Davies",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "The group’s authorised biographer."
+  },
+  "all-you-need-orchestra": {
+    "name": "Orchestra (thirteen players)",
+    "beatle": false,
+    "type": "ensemble",
+    "note": "Strings, brass, woodwind and accordion for the Our World broadcast, conducted by Mike Vickers. Individual players not named in the source consulted."
+  },
+  "eddie-kramer": {
+    "name": "Eddie Kramer",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Engineer at Olympic Sound Studios."
+  },
+  "geoff-emerick": {
+    "name": "Geoff Emerick",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Balance engineer from Revolver onward."
+  },
+  "ken-scott": {
+    "name": "Ken Scott",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Balance engineer."
+  },
+  "kenneth-essex": {
+    "name": "Kenneth Essex",
+    "beatle": false
+  },
+  "leo-birnbaum": {
+    "name": "Leo Birnbaum",
+    "beatle": false
+  },
+  "jack-rothstein": {
+    "name": "Jack Rothstein",
+    "beatle": false
+  },
+  "ralph-elman": {
+    "name": "Ralph Elman",
+    "beatle": false
+  },
+  "andrew-mcgee": {
+    "name": "Andrew McGee",
+    "beatle": false
+  },
+  "jack-greene": {
+    "name": "Jack Greene",
+    "beatle": false
+  },
+  "louis-stevens": {
+    "name": "Louis Stevens",
+    "beatle": false
+  },
+  "john-jezzard": {
+    "name": "John Jezzard",
+    "beatle": false
+  },
+  "jack-richards": {
+    "name": "Jack Richards",
+    "beatle": false
+  },
+  "lionel-ross": {
+    "name": "Lionel Ross",
+    "beatle": false
+  },
+  "eldon-fox": {
+    "name": "Eldon Fox",
+    "beatle": false
+  },
+  "brian-martin": {
+    "name": "Brian Martin",
+    "beatle": false
+  },
+  "terry-weil": {
+    "name": "Terry Weil",
+    "beatle": false
+  },
+  "gordon-lewin": {
+    "name": "Gordon Lewin",
+    "beatle": false
+  },
+  "neill-sanders": {
+    "name": "Neill Sanders",
+    "beatle": false
+  },
+  "tony-tunstall": {
+    "name": "Tony Tunstall",
+    "beatle": false
+  },
+  "morris-miller": {
+    "name": "Morris Miller",
+    "beatle": false
+  },
+  "mike-sammes-singers": {
+    "name": "The Mike Sammes Singers",
+    "beatle": false,
+    "type": "ensemble",
+    "note": "Sixteen-voice session choir."
+  },
+  "mark-dignam": {
+    "name": "Mark Dignam",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "philip-guard": {
+    "name": "Philip Guard",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "john-bryning": {
+    "name": "John Bryning",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "ronnie-scott": {
+    "name": "Ronnie Scott",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Jazz saxophonist and club owner."
+  },
+  "bill-povey": {
+    "name": "Bill Povey",
+    "beatle": false
+  },
+  "harry-klein": {
+    "name": "Harry Klein",
+    "beatle": false
+  },
+  "bill-jackman": {
+    "name": "Bill Jackman",
+    "beatle": false
+  },
+  "aashish-khan": {
+    "name": "Aashish Khan",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "hanuman-jadev": {
+    "name": "Hanuman Jadev",
+    "beatle": false
+  },
+  "hariprasad-chaurasia": {
+    "name": "Hariprasad Chaurasia",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "mahapurush-misra": {
+    "name": "Mahapurush Misra",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "rijram-desad": {
+    "name": "Rijram Desad",
+    "beatle": false
+  },
+  "inner-light-tabla-tarang": {
+    "name": "Tabla tarang player (uncredited)",
+    "beatle": false,
+    "type": "ensemble",
+    "note": "Not named in the source consulted."
+  },
+  "nicky-hopkins": {
+    "name": "Nicky Hopkins",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Session pianist."
+  },
+  "hey-jude-orchestra": {
+    "name": "Orchestra (36 players)",
+    "beatle": false,
+    "type": "ensemble",
+    "note": "Ten violins, three violas, three cellos, two flutes, contrabassoon, bassoon, two clarinets, contrabass clarinet, four trumpets, four trombones, two horns, percussion and two string basses. Individual players not named in the source consulted."
+  },
+  "billy-preston": {
+    "name": "Billy Preston",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Credited on the Get Back label as \"The Beatles with Billy Preston\", the only such credit on a Beatles single."
+  },
+  "linda-mccartney": {
+    "name": "Linda McCartney",
+    "beatle": false,
+    "pronouns": "she/her"
+  },
+  "let-it-be-orchestra": {
+    "name": "Orchestra (uncredited)",
+    "beatle": false,
+    "type": "ensemble",
+    "note": "Strings and brass arranged by George Martin. Individual players not named in the source consulted."
+  }
 }

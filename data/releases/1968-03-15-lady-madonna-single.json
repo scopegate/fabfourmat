@@ -1,0 +1,513 @@
+{
+  "id": "lady-madonna-single",
+  "title": "Lady Madonna",
+  "type": "single",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1968-03-15",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Lady Madonna",
+        "url": "https://en.wikipedia.org/wiki/Lady_Madonna",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "R 5675",
+  "catalogueNumbers": {
+    "mono": "R 5675"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/singles/1968-03-lady-madonna.jpg",
+    "credit": null,
+    "date": null,
+    "description": "Picture sleeve or Parlophone company sleeve as issued.",
+    "sourceUrl": null,
+    "rights": "sleeve art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "The last single issued on Parlophone before Apple. Its B-side is the first Harrison composition to appear on a Beatles single, and the only Beatles master recorded in India.",
+  "tracks": [
+    {
+      "id": "lady-madonna",
+      "position": 1,
+      "side": "A",
+      "title": "Lady Madonna",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written primarily by Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Lady Madonna",
+                "url": "https://en.wikipedia.org/wiki/Lady_Madonna",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": null,
+            "basis": "Contributed to the lyrics.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Lady Madonna",
+                "url": "https://en.wikipedia.org/wiki/Lady_Madonna",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-02-03",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Lady Madonna",
+              "url": "https://en.wikipedia.org/wiki/Lady_Madonna",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-02-06",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "The saxophones were overdubbed with no written arrangement given to the players.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Lady Madonna",
+              "url": "https://en.wikipedia.org/wiki/Lady_Madonna",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "piano",
+            "bass-guitar",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Lady Madonna",
+              "url": "https://en.wikipedia.org/wiki/Lady_Madonna",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Lady Madonna",
+              "url": "https://en.wikipedia.org/wiki/Lady_Madonna",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Lady Madonna",
+              "url": "https://en.wikipedia.org/wiki/Lady_Madonna",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "handclaps"
+          ],
+          "note": "Played partly with brushes.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Lady Madonna",
+              "url": "https://en.wikipedia.org/wiki/Lady_Madonna",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ronnie-scott",
+          "instruments": [
+            "tenor-saxophone"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Lady Madonna",
+              "url": "https://en.wikipedia.org/wiki/Lady_Madonna",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "bill-povey",
+          "instruments": [
+            "tenor-saxophone"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Lady Madonna",
+              "url": "https://en.wikipedia.org/wiki/Lady_Madonna",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "harry-klein",
+          "instruments": [
+            "baritone-saxophone"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Lady Madonna",
+              "url": "https://en.wikipedia.org/wiki/Lady_Madonna",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "bill-jackman",
+          "instruments": [
+            "baritone-saxophone"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Lady Madonna",
+              "url": "https://en.wikipedia.org/wiki/Lady_Madonna",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "the-inner-light",
+      "position": 2,
+      "side": "B",
+      "title": "The Inner Light",
+      "duration": null,
+      "writing": {
+        "category": "harrison",
+        "credit": "George Harrison",
+        "shares": [
+          {
+            "person": "george-harrison",
+            "primary": true,
+            "percent": null,
+            "basis": "Sole writer. The lyric is chapter 47 of the Tao Te Ching in Juan Mascaró’s translation, barely altered.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Inner Light (song)",
+                "url": "https://en.wikipedia.org/wiki/The_Inner_Light_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established. Mascaró, a Sanskrit scholar at Cambridge, suggested the passage to Harrison; the title is Mascaró’s own from his 1958 anthology Lamps of Fire.",
+          "cite": []
+        },
+        "notes": "Harrison’s first song on a Beatles single, and the only one whose words are somebody else’s translation of a sixth-century BC text."
+      },
+      "recording": [
+        {
+          "date": "1968-01-13",
+          "precision": "day",
+          "studio": "emi-bombay",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-harrison",
+          "engineer": null,
+          "confidence": "documented",
+          "notes": "The instrumental backing, cut in Bombay with Indian session players while Harrison was there scoring Wonderwall.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Inner Light (song)",
+              "url": "https://en.wikipedia.org/wiki/The_Inner_Light_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-02-06",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "vocal",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Harrison added his lead vocal in London.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Inner Light (song)",
+              "url": "https://en.wikipedia.org/wiki/The_Inner_Light_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-02-08",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Lennon and McCartney overdubbed the harmony on the closing line.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Inner Light (song)",
+              "url": "https://en.wikipedia.org/wiki/The_Inner_Light_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal"
+          ],
+          "note": "Also directed the Bombay session.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Inner Light (song)",
+              "url": "https://en.wikipedia.org/wiki/The_Inner_Light_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "harmony-vocal"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Inner Light (song)",
+              "url": "https://en.wikipedia.org/wiki/The_Inner_Light_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Inner Light (song)",
+              "url": "https://en.wikipedia.org/wiki/The_Inner_Light_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "aashish-khan",
+          "instruments": [
+            "sarod"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Inner Light (song)",
+              "url": "https://en.wikipedia.org/wiki/The_Inner_Light_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "hanuman-jadev",
+          "instruments": [
+            "shehnai"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Inner Light (song)",
+              "url": "https://en.wikipedia.org/wiki/The_Inner_Light_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "hariprasad-chaurasia",
+          "instruments": [
+            "bansuri"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Inner Light (song)",
+              "url": "https://en.wikipedia.org/wiki/The_Inner_Light_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "mahapurush-misra",
+          "instruments": [
+            "pakhavaj"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Inner Light (song)",
+              "url": "https://en.wikipedia.org/wiki/The_Inner_Light_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "rijram-desad",
+          "instruments": [
+            "harmonium"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Inner Light (song)",
+              "url": "https://en.wikipedia.org/wiki/The_Inner_Light_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "inner-light-tabla-tarang",
+          "instruments": [
+            "tabla-tarang"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Inner Light (song)",
+              "url": "https://en.wikipedia.org/wiki/The_Inner_Light_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "No Beatle plays an instrument on it."
+    }
+  ]
+}

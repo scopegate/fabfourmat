@@ -1,0 +1,347 @@
+{
+  "id": "she-loves-you-single",
+  "title": "She Loves You",
+  "type": "single",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1963-08-23",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "She Loves You",
+        "url": "https://en.wikipedia.org/wiki/She_Loves_You",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "R 5055",
+  "catalogueNumbers": {
+    "mono": "R 5055"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/singles/1963-08-she-loves-you.jpg",
+    "credit": null,
+    "date": null,
+    "description": "Picture sleeve or Parlophone company sleeve as issued.",
+    "sourceUrl": null,
+    "rights": "sleeve art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "Both sides cut at the same session on 1 July 1963. EMI kept no take documentation for the A-side.",
+  "tracks": [
+    {
+      "id": "she-loves-you",
+      "position": 1,
+      "side": "A",
+      "title": "She Loves You",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": null,
+            "basis": "Written face to face with McCartney; no primary named.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "She Loves You",
+                "url": "https://en.wikipedia.org/wiki/She_Loves_You",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "Written face to face with Lennon; no primary named.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "She Loves You",
+                "url": "https://en.wikipedia.org/wiki/She_Loves_You",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1963-06-26",
+          "end": "1963-06-27",
+          "precision": "day",
+          "circa": false,
+          "confidence": "reported",
+          "notes": "Started on the tour bus after a concert at the Majestic Ballroom, Newcastle upon Tyne on 26 June 1963, continued that night at their hotel, and finished the next day at Forthlin Road.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She Loves You",
+              "url": "https://en.wikipedia.org/wiki/She_Loves_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": "The credit order switched to Lennon-McCartney with this single and stayed that way."
+      },
+      "recording": [
+        {
+          "date": "1963-07-01",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "EMI kept no documentation of the number of takes for this session.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She Loves You",
+              "url": "https://en.wikipedia.org/wiki/She_Loves_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1963-07-04",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "mixing",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Mixed for release.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She Loves You",
+              "url": "https://en.wikipedia.org/wiki/She_Loves_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She Loves You",
+              "url": "https://en.wikipedia.org/wiki/She_Loves_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She Loves You",
+              "url": "https://en.wikipedia.org/wiki/She_Loves_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "harmony-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She Loves You",
+              "url": "https://en.wikipedia.org/wiki/She_Loves_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She Loves You",
+              "url": "https://en.wikipedia.org/wiki/She_Loves_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Recorded on two-track, the last Beatles single made that way."
+    },
+    {
+      "id": "ill-get-you",
+      "position": 2,
+      "side": "B",
+      "title": "I'll Get You",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": 50,
+            "basis": "McCartney describes it as a 50/50 collaboration.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I'll Get You",
+                "url": "https://en.wikipedia.org/wiki/I%27ll_Get_You",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": 50,
+            "basis": "McCartney describes it as a 50/50 collaboration.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I'll Get You",
+                "url": "https://en.wikipedia.org/wiki/I%27ll_Get_You",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "One of the few songs where a source actually apportions the split rather than describing it, so the percentages are recorded."
+      },
+      "recording": [
+        {
+          "date": "1963-07-01",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Cut at the same session as the A-side.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I'll Get You",
+              "url": "https://en.wikipedia.org/wiki/I%27ll_Get_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar",
+            "harmonica"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I'll Get You",
+              "url": "https://en.wikipedia.org/wiki/I%27ll_Get_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I'll Get You",
+              "url": "https://en.wikipedia.org/wiki/I%27ll_Get_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "harmony-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I'll Get You",
+              "url": "https://en.wikipedia.org/wiki/I%27ll_Get_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I'll Get You",
+              "url": "https://en.wikipedia.org/wiki/I%27ll_Get_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    }
+  ]
+}

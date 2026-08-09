@@ -1,0 +1,417 @@
+{
+  "id": "hey-jude-single",
+  "title": "Hey Jude",
+  "type": "single",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1968-08-30",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Hey Jude",
+        "url": "https://en.wikipedia.org/wiki/Hey_Jude",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Apple",
+  "catalogueNumber": "R 5722",
+  "catalogueNumbers": {
+    "mono": "R 5722"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/singles/1968-08-hey-jude.jpg",
+    "credit": null,
+    "date": null,
+    "description": "Picture sleeve or Parlophone company sleeve as issued.",
+    "sourceUrl": null,
+    "rights": "sleeve art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "The first Apple single, and the first Beatles master cut at Trident rather than EMI. At over seven minutes the A-side was the longest single to top the UK chart at the time.",
+  "tracks": [
+    {
+      "id": "hey-jude",
+      "position": 1,
+      "side": "A",
+      "title": "Hey Jude",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'composed the track', credited to the partnership.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Hey Jude",
+                "url": "https://en.wikipedia.org/wiki/Hey_Jude",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established. Written for Julian Lennon during his parents’ separation, starting as \"Hey Jules\".",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-07-31",
+          "precision": "day",
+          "studio": "trident",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-4",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Four takes; the first was the master.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hey Jude",
+              "url": "https://en.wikipedia.org/wiki/Hey_Jude",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-08-01",
+          "precision": "day",
+          "studio": "trident",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "The thirty-six piece orchestra overdubbed onto the coda, paid double to sing and clap along as well.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hey Jude",
+              "url": "https://en.wikipedia.org/wiki/Hey_Jude",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "piano"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hey Jude",
+              "url": "https://en.wikipedia.org/wiki/Hey_Jude",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "backing-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hey Jude",
+              "url": "https://en.wikipedia.org/wiki/Hey_Jude",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hey Jude",
+              "url": "https://en.wikipedia.org/wiki/Hey_Jude",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "tambourine"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hey Jude",
+              "url": "https://en.wikipedia.org/wiki/Hey_Jude",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "hey-jude-orchestra",
+          "instruments": [
+            "violin",
+            "viola",
+            "cello",
+            "flute",
+            "contrabassoon",
+            "bassoon",
+            "clarinet",
+            "contrabass-clarinet",
+            "trumpet",
+            "trombone",
+            "french-horn",
+            "double-bass",
+            "backing-vocal"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hey Jude",
+              "url": "https://en.wikipedia.org/wiki/Hey_Jude",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Starr missed the start of the first session and came back in time for the second verse."
+    },
+    {
+      "id": "revolution",
+      "position": 2,
+      "side": "B",
+      "title": "Revolution",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by John Lennon', credited to the partnership.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Revolution (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/Revolution_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established. Written in India in early 1968.",
+          "cite": []
+        },
+        "notes": "The fast single version is a remake: a slower take had already been cut on 30 May as Revolution 1, which Lennon thought too sluggish for a single."
+      },
+      "recording": [
+        {
+          "date": "1968-07-10",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "The fast remake, after a day of rehearsal on 9 July.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Revolution (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Revolution_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-07-11",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Nicky Hopkins added the electric piano.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Revolution (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Revolution_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-07-13",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Final overdubs.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Revolution (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Revolution_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-07-15",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "mixing",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Mono mix.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Revolution (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Revolution_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Revolution (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Revolution_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "hammond-organ",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Revolution (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Revolution_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Revolution (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Revolution_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Revolution (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Revolution_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "nicky-hopkins",
+          "instruments": [
+            "electric-piano"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Revolution (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Revolution_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The distorted guitar sound comes from overloading the mixing desk preamps."
+    }
+  ]
+}

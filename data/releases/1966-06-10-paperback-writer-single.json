@@ -1,0 +1,335 @@
+{
+  "id": "paperback-writer-single",
+  "title": "Paperback Writer",
+  "type": "single",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1966-06-10",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Paperback Writer",
+        "url": "https://en.wikipedia.org/wiki/Paperback_Writer",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "R 5452",
+  "catalogueNumbers": {
+    "mono": "R 5452"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/singles/1966-06-paperback-writer.jpg",
+    "credit": null,
+    "date": null,
+    "description": "Picture sleeve or Parlophone company sleeve as issued.",
+    "sourceUrl": null,
+    "rights": "sleeve art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "Both sides cut in the same three days of April 1966, and both push the bass far louder than anything the group had released before.",
+  "tracks": [
+    {
+      "id": "paperback-writer",
+      "position": 1,
+      "side": "A",
+      "title": "Paperback Writer",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written primarily by Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Paperback Writer",
+                "url": "https://en.wikipedia.org/wiki/Paperback_Writer",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "The first Beatles A-side whose lyric is not about love."
+      },
+      "recording": [
+        {
+          "date": "1966-04-13",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Paperback Writer",
+              "url": "https://en.wikipedia.org/wiki/Paperback_Writer",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1966-04-14",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Paperback Writer",
+              "url": "https://en.wikipedia.org/wiki/Paperback_Writer",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar",
+            "bass-guitar"
+          ],
+          "note": "Plays the riff.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Paperback Writer",
+              "url": "https://en.wikipedia.org/wiki/Paperback_Writer",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "backing-vocal",
+            "tambourine"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Paperback Writer",
+              "url": "https://en.wikipedia.org/wiki/Paperback_Writer",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "rhythm-guitar",
+            "lead-guitar"
+          ],
+          "note": "Fills.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Paperback Writer",
+              "url": "https://en.wikipedia.org/wiki/Paperback_Writer",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Paperback Writer",
+              "url": "https://en.wikipedia.org/wiki/Paperback_Writer",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "rain",
+      "position": 2,
+      "side": "B",
+      "title": "Rain",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by John Lennon', credited to the partnership.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Rain (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/Rain_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1966-04-14",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Begun in the same session as Paperback Writer.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Rain (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Rain_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1966-04-16",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Completed with a series of overdubs and mixed the same day.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Rain (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Rain_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "backing-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Rain (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Rain_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "backing-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Rain (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Rain_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Rain (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Rain_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "tambourine"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Rain (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Rain_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Ends with the first backwards vocal on a Beatles record."
+    }
+  ]
+}
