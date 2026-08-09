@@ -86,7 +86,7 @@
         {
           "date": "1963-02-11",
           "precision": "day",
-          "studio": "EMI Studios, Abbey Road",
+          "studio": "emi-abbey-road",
           "room": "Studio Two",
           "activity": "basic track",
           "takes": "1-9",
@@ -156,7 +156,7 @@
         {
           "date": "1963-02-11",
           "precision": "day",
-          "studio": "EMI Studios, Abbey Road",
+          "studio": "emi-abbey-road",
           "room": "Studio Two",
           "activity": "basic track",
           "takes": "11",
@@ -172,7 +172,7 @@
         {
           "date": "1963-02-20",
           "precision": "day",
-          "studio": "EMI Studios, Abbey Road",
+          "studio": "emi-abbey-road",
           "room": null,
           "activity": "overdub",
           "takes": null,
@@ -233,7 +233,7 @@
         {
           "date": "1963-02-11",
           "precision": "day",
-          "studio": "EMI Studios, Abbey Road",
+          "studio": "emi-abbey-road",
           "room": "Studio Two",
           "activity": "basic track",
           "takes": "3",
@@ -285,7 +285,7 @@
         {
           "date": "1963-02-11",
           "precision": "day",
-          "studio": "EMI Studios, Abbey Road",
+          "studio": "emi-abbey-road",
           "room": "Studio Two",
           "activity": "basic track",
           "takes": "4",
@@ -337,7 +337,7 @@
         {
           "date": "1963-02-11",
           "precision": "day",
-          "studio": "EMI Studios, Abbey Road",
+          "studio": "emi-abbey-road",
           "room": "Studio Two",
           "activity": "basic track",
           "takes": "1",
@@ -401,7 +401,7 @@
         {
           "date": "1963-02-11",
           "precision": "day",
-          "studio": "EMI Studios, Abbey Road",
+          "studio": "emi-abbey-road",
           "room": "Studio Two",
           "activity": "basic track",
           "takes": null,
@@ -417,7 +417,7 @@
         {
           "date": "1963-02-20",
           "precision": "day",
-          "studio": "EMI Studios, Abbey Road",
+          "studio": "emi-abbey-road",
           "room": null,
           "activity": "overdub",
           "takes": null,
@@ -477,7 +477,7 @@
         {
           "date": "1963-02-11",
           "precision": "day",
-          "studio": "EMI Studios, Abbey Road",
+          "studio": "emi-abbey-road",
           "room": "Studio Two",
           "activity": "basic track",
           "takes": null,
@@ -529,7 +529,7 @@
         {
           "date": "1963-02-11",
           "precision": "day",
-          "studio": "EMI Studios, Abbey Road",
+          "studio": "emi-abbey-road",
           "room": "Studio Two",
           "activity": "basic track",
           "takes": null,
@@ -599,7 +599,7 @@
         {
           "date": "1963-02-11",
           "precision": "day",
-          "studio": "EMI Studios, Abbey Road",
+          "studio": "emi-abbey-road",
           "room": "Studio Two",
           "activity": "basic track",
           "takes": "1-13",
@@ -652,7 +652,7 @@
         {
           "date": "1963-02-11",
           "precision": "day",
-          "studio": "EMI Studios, Abbey Road",
+          "studio": "emi-abbey-road",
           "room": "Studio Two",
           "activity": "basic track",
           "takes": "2",

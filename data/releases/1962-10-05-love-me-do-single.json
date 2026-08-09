@@ -64,7 +64,7 @@
         {
           "date": "1962-09-04",
           "precision": "day",
-          "studio": "EMI Studios, Abbey Road",
+          "studio": "emi-abbey-road",
           "room": null,
           "activity": "basic track",
           "takes": "15",
@@ -79,7 +79,7 @@
         {
           "date": "1962-09-11",
           "precision": "day",
-          "studio": "EMI Studios, Abbey Road",
+          "studio": "emi-abbey-road",
           "room": null,
           "activity": "remake",
           "takes": null,
@@ -186,7 +186,7 @@
         {
           "date": "1962-09-11",
           "precision": "day",
-          "studio": "EMI Studios, Abbey Road",
+          "studio": "emi-abbey-road",
           "room": null,
           "activity": "basic track",
           "takes": "10",

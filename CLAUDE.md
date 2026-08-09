@@ -51,6 +51,7 @@ data/
   index.json            # generated — the ordered list of releases, do not hand-edit
   people.json           # person registry (Beatles, guests, session players)
   instruments.json      # controlled vocabulary for instrument names
+  studios.json          # studio registry, with rooms
   sources.json          # registry of books/sites cited repeatedly
   releases/
     1963-03-22-please-please-me.json
@@ -187,8 +188,8 @@ An array — songs were frequently recorded across multiple sessions, and the sp
   {
     "date": "1963-02-11",
     "precision": "day",
-    "studio": "EMI Studios, Abbey Road",
-    "room": "Studio Two",
+    "studio": "emi-abbey-road",       // id from studios.json
+    "room": "Studio Two",             // must be one of that studio's rooms
     "activity": "basic track",        // basic track | overdub | vocal | mixing | remake
     "takes": "1-9",
     "producer": "george-martin",
@@ -258,6 +259,40 @@ came out separately, as it did for *Please Please Me*.
 Pronouns are recorded because the UI writes prose about these people; use they/them for
 anyone whose pronouns aren't in the registry.
 
+### `data/studios.json`
+
+`recording[].studio` is an id into this registry, never a free-text name. The same room
+gets written a dozen different ways otherwise ("Abbey Road", "EMI Studios", "EMI Studio
+Two"), and a studios view — where the catalogue was actually made, and how that scatters
+after 1967 — falls apart if the strings don't match.
+
+```jsonc
+{
+  "emi-abbey-road": {
+    "name": "EMI Studios",
+    "address": "3 Abbey Road, St John's Wood",
+    "city": "London",
+    "country": "United Kingdom",
+    "type": "recording",              // recording | film
+    "rooms": ["Studio One", "Studio Two", "Studio Three"],
+    "note": "Renamed Abbey Road Studios after the 1969 album."
+  }
+}
+```
+
+- `rooms` is a closed list when known, and `recording[].room` is validated against it. Set
+  `rooms: null` where the room breakdown isn't established — the field then goes unchecked
+  rather than being wrongly rejected.
+- `type: "film"` marks sound stages such as Twickenham. Useful to keep separate: the
+  January 1969 Twickenham rehearsals are part of the chronology but produced no released
+  master.
+- Unlike `people.json`, this registry may be populated ahead of the data. Studios are a
+  small, stable, publicly documented set, so seeding them costs nothing and carries no
+  fabrication risk; the validator does not warn about unreferenced studios.
+
+Anything asserting that a *particular session* happened at a particular studio is a claim
+and lives in the release file with its citation. The registry only says what the studio is.
+
 ## Citations
 
 Two tiers, to avoid retyping a book's details 200 times:
@@ -319,7 +354,8 @@ node scripts/build-index.mjs
 
   It checks unique release and song ids, that every `ref` resolves *and points backwards in
   time* (a ref to a song defined on a later release means the definition is in the wrong
-  file), controlled vocabularies, that people and instruments exist in their registries,
+  file), controlled vocabularies, that people, instruments and studios exist in their
+  registries and that a `room` belongs to the studio claimed for it,
   that every `cite.source` exists in `sources.json`, that `percent` values are all-or-none
   and sum to 100, that at most one sharer is `primary`, that `confidence: "unknown"` really
   does carry a null, that no session postdates its release or predates the song's writing,

@@ -45,6 +45,7 @@ function readJson(path) {
 const people = readJson(join(root, 'data', 'people.json')) ?? {};
 const instruments = readJson(join(root, 'data', 'instruments.json')) ?? {};
 const sources = readJson(join(root, 'data', 'sources.json')) ?? {};
+const studios = readJson(join(root, 'data', 'studios.json')) ?? {};
 
 const files = readdirSync(releasesDir)
   .filter((f) => f.endsWith('.json'))
@@ -290,7 +291,16 @@ for (const filename of files) {
         if (!ACTIVITY.includes(r.activity)) {
           err(file, `${rp}.activity`, `"${r.activity}" is not one of ${ACTIVITY.join(', ')}`);
         }
-        if (!r.studio) warn(file, `${rp}.studio`, 'missing');
+        if (!r.studio) {
+          warn(file, `${rp}.studio`, 'missing');
+        } else if (!(r.studio in studios)) {
+          err(file, `${rp}.studio`, `"${r.studio}" is not in studios.json`);
+        } else if (r.room) {
+          const rooms = studios[r.studio].rooms;
+          if (Array.isArray(rooms) && !rooms.includes(r.room)) {
+            err(file, `${rp}.room`, `"${r.room}" is not a room of ${r.studio}: ${rooms.join(', ')}`);
+          }
+        }
         if (r.producer) checkPerson(file, `${rp}.producer`, r.producer);
         if (r.engineer) checkPerson(file, `${rp}.engineer`, r.engineer);
         if (r.secondEngineer) checkPerson(file, `${rp}.secondEngineer`, r.secondEngineer);

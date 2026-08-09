@@ -1,0 +1,74 @@
+{
+  "emi-abbey-road": {
+    "name": "EMI Studios",
+    "address": "3 Abbey Road, St John's Wood",
+    "city": "London",
+    "country": "United Kingdom",
+    "type": "recording",
+    "rooms": ["Studio One", "Studio Two", "Studio Three"],
+    "note": "Known as EMI Studios throughout the period covered here; renamed Abbey Road Studios after the 1969 album. Studio Two is the room the group worked in most."
+  },
+  "pathe-marconi": {
+    "name": "EMI Pathe Marconi Studios",
+    "address": "62 rue de Sevres",
+    "city": "Paris",
+    "country": "France",
+    "type": "recording",
+    "rooms": null,
+    "note": "Used once, on 29 January 1964, for Can't Buy Me Love and the German-language versions of She Loves You and I Want to Hold Your Hand. The group's first EMI session outside the UK."
+  },
+  "emi-bombay": {
+    "name": "EMI Studios",
+    "address": null,
+    "city": "Bombay",
+    "country": "India",
+    "type": "recording",
+    "rooms": null,
+    "note": "Used in January 1968 for the instrumental backing of The Inner Light, recorded with Indian session musicians."
+  },
+  "olympic": {
+    "name": "Olympic Sound Studios",
+    "address": "117 Church Road, Barnes",
+    "city": "London",
+    "country": "United Kingdom",
+    "type": "recording",
+    "rooms": null,
+    "note": null
+  },
+  "trident": {
+    "name": "Trident Studios",
+    "address": "17 St Anne's Court, Soho",
+    "city": "London",
+    "country": "United Kingdom",
+    "type": "recording",
+    "rooms": null,
+    "note": "Eight-track before EMI was, which is why certain 1968 sessions went there."
+  },
+  "de-lane-lea": {
+    "name": "De Lane Lea Studios",
+    "address": null,
+    "city": "London",
+    "country": "United Kingdom",
+    "type": "recording",
+    "rooms": null,
+    "note": null
+  },
+  "apple-studios": {
+    "name": "Apple Studios",
+    "address": "3 Savile Row",
+    "city": "London",
+    "country": "United Kingdom",
+    "type": "recording",
+    "rooms": null,
+    "note": "The basement studio at Apple's own headquarters. The January 1969 rooftop performance took place on the same building."
+  },
+  "twickenham": {
+    "name": "Twickenham Film Studios",
+    "address": "St Margarets",
+    "city": "Twickenham",
+    "country": "United Kingdom",
+    "type": "film",
+    "rooms": null,
+    "note": "A film sound stage rather than a recording studio. The January 1969 Get Back rehearsals were filmed here; nothing from Twickenham was released as a master, so sessions here are recorded for the chronology rather than as sources of released takes."
+  }
+}
