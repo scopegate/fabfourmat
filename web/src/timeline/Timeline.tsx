@@ -4,7 +4,7 @@ import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 
 import { artworkUrl, useCatalogue, useInstruments, usePeople, useStudios } from '../catalogue';
 import type { Release } from '../types';
-import { buildRows, domainOf, packRows, yearTicks, type Row, type Writer } from './layout';
+import { buildRows, DOMAIN_FLOOR, domainOf, packRows, yearTicks, type Row, type Writer } from './layout';
 import { LANE_HEIGHT, TrackMark, paintFor, stripeId } from './TrackMark';
 
 const BASE_WIDTH = 960;
@@ -45,8 +45,8 @@ export default function Timeline() {
   }, [domain, width]);
 
   const { geometry, laneCount } = useMemo(
-    () => packRows(rows, scale, domain[0]),
-    [rows, scale, domain]
+    () => packRows(rows, scale, DOMAIN_FLOOR),
+    [rows, scale]
   );
 
   // Running order on the selected release, so its tracks arrive at the bottom as the

@@ -131,6 +131,14 @@ export function buildRows(catalogue: Catalogue): Row[] {
   return rows;
 }
 
+/**
+ * Where the axis starts. A handful of songs were written years before the group existed -
+ * When I'm Sixty-Four in 1956, I'll Follow the Sun around 1958, What Goes On in 1959 - and
+ * letting them set the scale squeezes the decade everything else happened in into the right
+ * half of the chart. The axis floors here and those three are pinned to it instead.
+ */
+export const DOMAIN_FLOOR = Date.UTC(1962, 0, 1);
+
 /** The time window the rows actually occupy, padded so nothing sits on the edge. */
 export function domainOf(rows: Row[]): [number, number] {
   const points: number[] = [];
@@ -140,15 +148,15 @@ export function domainOf(rows: Row[]): [number, number] {
     for (const s of row.sessions) points.push(earliest(s)!);
     for (const a of row.appearances) points.push(earliest(a.date)!);
   }
-  if (points.length === 0) return [Date.UTC(1962, 0, 1), Date.UTC(1970, 11, 31)];
-  const lo = Math.min(...points);
+  if (points.length === 0) return [DOMAIN_FLOOR, Date.UTC(1970, 11, 31)];
+  const lo = Math.max(Math.min(...points), DOMAIN_FLOOR);
   const hi = Math.max(...points);
   const pad = Math.max((hi - lo) * 0.04, 30 * 86400000);
   return [lo - pad, hi + pad];
 }
 
 export interface RowGeometry {
-  /** Composition dot, or the first session where there is no writing date. */
+  /** Composition dot, the pinned floor where the date predates it, or the first session. */
   x0: number;
   /** Leftmost ink, including the dotted lead-in. Packing keys off this. */
   xLead: number;
@@ -158,7 +166,7 @@ export interface RowGeometry {
   xLastRelease: number;
   rings: number[];
   sessions: number[];
-  /** The writing date falls before the visible window, so it gets a chevron. */
+  /** The writing date predates the axis floor, so the mark is pinned and gets a chevron. */
   offScale: boolean;
   row: number;
 }
@@ -178,7 +186,7 @@ export interface PackOptions {
 export function packRows(
   rows: Row[],
   x: (t: number) => number,
-  domainStart: number,
+  floor: number,
   { gap = 26, stub = 74 }: PackOptions = {}
 ): { geometry: Map<string, RowGeometry>; laneCount: number } {
   const geometry = new Map<string, RowGeometry>();
@@ -187,8 +195,10 @@ export function packRows(
     const sessions = row.sessions.map((s) => earliest(s)!);
     const written = earliest(row.writingStart);
     const start = written ?? sessions[0];
-    const offScale = written !== null && written < domainStart;
-    const x0 = offScale ? x(domainStart) : x(start);
+    // A writing date older than the floor is pinned to it and flagged, rather than being
+    // allowed to drag the whole scale back past the group's existence.
+    const offScale = written !== null && written < floor;
+    const x0 = offScale ? x(floor) : x(start);
     const rings = row.appearances.map((a) => x(earliest(a.date)!));
 
     geometry.set(row.key, {

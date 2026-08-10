@@ -395,8 +395,12 @@ implementation:
 - **No writing date → no terminal circle.** A dotted line fades in from the left and the
   sessions stay small dots. The large circle means "end of a span that began somewhere
   known"; a song without a writing date has not earned one. This is most covers.
-- **A writing date earlier than the visible window** gets a chevron pinned to the left edge
-  rather than being drawn off-canvas.
+- **The axis floors at 1 January 1962.** A handful of songs were written years before the
+  group existed — *When I'm Sixty-Four* in 1956, *I'll Follow the Sun* around 1958, *What
+  Goes On* in 1959, *Hold Me Tight* in 1961 — and letting them set the scale squeezes the
+  decade everything else happened in into the right-hand half. Those four are **pinned to
+  the floor and marked with a right-pointing chevron** instead of a composition dot: the
+  mark says "starts here or earlier, and runs this way".
 - **Writer is colour**: John red, Paul blue, George green, Ringo yellow, covers grey. This
   is a deliberate choice made against the measured advice — see the brief's colour section
   for the numbers. Colour therefore never carries identity alone: the legend is always

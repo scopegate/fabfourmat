@@ -102,7 +102,7 @@ function TrackMarkImpl({ row, geo, y, dimmed, suppressComposition, onHover, onSe
       {!suppressComposition && row.writingStart && (
         geo.offScale ? (
           <path
-            d={`M ${geo.x0 + 7} -5.5 L ${geo.x0 + 0.5} 0 L ${geo.x0 + 7} 5.5`}
+            d={`M ${geo.x0 - 1} -5.5 L ${geo.x0 + 5.5} 0 L ${geo.x0 - 1} 5.5`}
             fill="none"
             stroke={solid}
             strokeWidth={2.5}
