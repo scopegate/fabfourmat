@@ -637,5 +637,142 @@
     "name": "Peter Coe",
     "beatle": false,
     "pronouns": "he/him"
+  },
+  "mike-leander": {
+    "name": "Mike Leander",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Arranged the strings on She's Leaving Home - the only Beatles track arranged by anyone other than George Martin."
+  },
+  "sheila-bromberg": {
+    "name": "Sheila Bromberg",
+    "beatle": false,
+    "pronouns": "she/her",
+    "note": "Harpist on She's Leaving Home."
+  },
+  "erich-gruenberg": {
+    "name": "Erich Gruenberg",
+    "beatle": false
+  },
+  "derek-jacobs": {
+    "name": "Derek Jacobs",
+    "beatle": false
+  },
+  "trevor-williams": {
+    "name": "Trevor Williams",
+    "beatle": false
+  },
+  "jose-luis-garcia": {
+    "name": "José Luis García",
+    "beatle": false
+  },
+  "dennis-vigay": {
+    "name": "Dennis Vigay",
+    "beatle": false
+  },
+  "alan-dalziel": {
+    "name": "Alan Dalziel",
+    "beatle": false
+  },
+  "gordon-pearce": {
+    "name": "Gordon Pearce",
+    "beatle": false
+  },
+  "anna-joshi": {
+    "name": "Anna Joshi",
+    "beatle": false,
+    "pronouns": "she/her"
+  },
+  "amrit-gajjar": {
+    "name": "Amrit Gajjar",
+    "beatle": false
+  },
+  "natwar-soni": {
+    "name": "Natwar Soni",
+    "beatle": false
+  },
+  "buddhadev-kansara": {
+    "name": "Buddhadev Kansara",
+    "beatle": false
+  },
+  "alan-loveday": {
+    "name": "Alan Loveday",
+    "beatle": false
+  },
+  "julien-gaillard": {
+    "name": "Julien Gaillard",
+    "beatle": false
+  },
+  "paul-scherman": {
+    "name": "Paul Scherman",
+    "beatle": false
+  },
+  "david-wolfsthal": {
+    "name": "David Wolfsthal",
+    "beatle": false
+  },
+  "reginald-kilbey": {
+    "name": "Reginald Kilbey",
+    "beatle": false
+  },
+  "allen-ford": {
+    "name": "Allen Ford",
+    "beatle": false
+  },
+  "peter-beavan": {
+    "name": "Peter Beavan",
+    "beatle": false
+  },
+  "robert-burns": {
+    "name": "Robert Burns",
+    "beatle": false
+  },
+  "henry-mackenzie": {
+    "name": "Henry MacKenzie",
+    "beatle": false
+  },
+  "frank-reidy": {
+    "name": "Frank Reidy",
+    "beatle": false
+  },
+  "james-w-buck": {
+    "name": "James W. Buck",
+    "beatle": false
+  },
+  "tony-randell": {
+    "name": "Tony Randell",
+    "beatle": false
+  },
+  "john-burden": {
+    "name": "John Burden",
+    "beatle": false
+  },
+  "barrie-cameron": {
+    "name": "Barrie Cameron",
+    "beatle": false
+  },
+  "david-glyde": {
+    "name": "David Glyde",
+    "beatle": false
+  },
+  "alan-holmes": {
+    "name": "Alan Holmes",
+    "beatle": false
+  },
+  "john-lee": {
+    "name": "John Lee",
+    "beatle": false
+  },
+  "sounds-incorporated": {
+    "name": "Sounds Incorporated",
+    "beatle": false,
+    "type": "ensemble",
+    "note": "Brass on Good Morning Good Morning. One trombonist and a French horn player named only as \"Tom\" are unidentified in the source."
+  },
+  "day-in-the-life-orchestra": {
+    "name": "Orchestra (forty players)",
+    "beatle": false,
+    "type": "ensemble",
+    "note": "The orchestral crescendo on A Day in the Life. McCartney wanted ninety players; forty were booked and overdubbed several times. Individually named in the source but not entered here."
   }
 }

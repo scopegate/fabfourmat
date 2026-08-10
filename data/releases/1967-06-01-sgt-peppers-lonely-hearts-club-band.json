@@ -1,0 +1,2670 @@
+{
+  "id": "sgt-peppers-lonely-hearts-club-band",
+  "title": "Sgt. Pepper's Lonely Hearts Club Band",
+  "type": "album",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1967-06-01",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "jpgr",
+        "locator": "PMC 7027 / PCS 7027",
+        "url": "https://jpgr.co.uk/pcs7027.html",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "PMC 7027",
+  "catalogueNumbers": {
+    "mono": "PMC 7027",
+    "stereo": "PCS 7027"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/albums/1967-06-sgt-pepper.jpeg",
+    "credit": "Michael Cooper; sleeve design by Peter Blake and Jann Haworth",
+    "date": null,
+    "description": "The group in satin band uniforms before a collage crowd of cut-out figures.",
+    "sourceUrl": null,
+    "rights": "cover art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "Thirteen songs and no covers, made over five months with no touring to interrupt it. Two tracks have only one Beatle playing - Within You Without You is Harrison alone with session players, and no Beatle plays an instrument on She's Leaving Home at all. When I'm Sixty-Four was written a decade before it was recorded.",
+  "tracks": [
+    {
+      "id": "sgt-peppers-lonely-hearts-club-band",
+      "position": 1,
+      "side": "A",
+      "title": "Sgt. Pepper's Lonely Hearts Club Band",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Sgt. Pepper's Lonely Hearts Club Band (song)",
+                "url": "https://en.wikipedia.org/wiki/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "The framing conceit of the album: an invented band whose show this is."
+      },
+      "recording": [
+        {
+          "date": "1967-02-01",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-9",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7027 / PCS 7027",
+              "url": "https://jpgr.co.uk/pcs7027.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Sgt. Pepper's Lonely Hearts Club Band (song)",
+              "url": "https://en.wikipedia.org/wiki/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "harmony-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Sgt. Pepper's Lonely Hearts Club Band (song)",
+              "url": "https://en.wikipedia.org/wiki/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "harmony-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Sgt. Pepper's Lonely Hearts Club Band (song)",
+              "url": "https://en.wikipedia.org/wiki/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Sgt. Pepper's Lonely Hearts Club Band (song)",
+              "url": "https://en.wikipedia.org/wiki/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "organ"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Sgt. Pepper's Lonely Hearts Club Band (song)",
+              "url": "https://en.wikipedia.org/wiki/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "neill-sanders",
+          "instruments": [
+            "french-horn"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Sgt. Pepper's Lonely Hearts Club Band (song)",
+              "url": "https://en.wikipedia.org/wiki/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "james-w-buck",
+          "instruments": [
+            "french-horn"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Sgt. Pepper's Lonely Hearts Club Band (song)",
+              "url": "https://en.wikipedia.org/wiki/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "tony-randell",
+          "instruments": [
+            "french-horn"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Sgt. Pepper's Lonely Hearts Club Band (song)",
+              "url": "https://en.wikipedia.org/wiki/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-burden",
+          "instruments": [
+            "french-horn"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Sgt. Pepper's Lonely Hearts Club Band (song)",
+              "url": "https://en.wikipedia.org/wiki/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "with-a-little-help-from-my-friends",
+      "position": 2,
+      "side": "A",
+      "title": "With a Little Help from My Friends",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": null,
+            "basis": "'written by John Lennon and Paul McCartney'; no primary named.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "With a Little Help from My Friends",
+                "url": "https://en.wikipedia.org/wiki/With_a_Little_Help_from_My_Friends",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "'written by John Lennon and Paul McCartney'; no primary named.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "With a Little Help from My Friends",
+                "url": "https://en.wikipedia.org/wiki/With_a_Little_Help_from_My_Friends",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1967-03-29",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-10",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7027 / PCS 7027",
+              "url": "https://jpgr.co.uk/pcs7027.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "lead-vocal",
+            "drums",
+            "tambourine"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "With a Little Help from My Friends",
+              "url": "https://en.wikipedia.org/wiki/With_a_Little_Help_from_My_Friends",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "backing-vocal",
+            "rhythm-guitar",
+            "cowbell"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "With a Little Help from My Friends",
+              "url": "https://en.wikipedia.org/wiki/With_a_Little_Help_from_My_Friends",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "backing-vocal",
+            "piano",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "With a Little Help from My Friends",
+              "url": "https://en.wikipedia.org/wiki/With_a_Little_Help_from_My_Friends",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "With a Little Help from My Friends",
+              "url": "https://en.wikipedia.org/wiki/With_a_Little_Help_from_My_Friends",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "hammond-organ"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "With a Little Help from My Friends",
+              "url": "https://en.wikipedia.org/wiki/With_a_Little_Help_from_My_Friends",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Written for Starr to sing, in character as Billy Shears."
+    },
+    {
+      "id": "lucy-in-the-sky-with-diamonds",
+      "position": 3,
+      "side": "A",
+      "title": "Lucy in the Sky with Diamonds",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written primarily by John Lennon with assistance from Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Lucy in the Sky with Diamonds",
+                "url": "https://en.wikipedia.org/wiki/Lucy_in_the_Sky_with_Diamonds",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "Contributed the 'newspaper taxis' and 'cellophane flowers' lyrics.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Lucy in the Sky with Diamonds",
+                "url": "https://en.wikipedia.org/wiki/Lucy_in_the_Sky_with_Diamonds",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Named after a drawing by Lennon’s son Julian, not the initials."
+      },
+      "recording": [
+        {
+          "date": "1967-03-01",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-8",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7027 / PCS 7027",
+              "url": "https://jpgr.co.uk/pcs7027.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "maracas",
+            "rhythm-guitar"
+          ],
+          "note": "Vocal double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Lucy in the Sky with Diamonds",
+              "url": "https://en.wikipedia.org/wiki/Lucy_in_the_Sky_with_Diamonds",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "backing-vocal",
+            "organ",
+            "bass-guitar"
+          ],
+          "note": "Lowrey organ, playing the introduction.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Lucy in the Sky with Diamonds",
+              "url": "https://en.wikipedia.org/wiki/Lucy_in_the_Sky_with_Diamonds",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "acoustic-guitar",
+            "tambura",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Lucy in the Sky with Diamonds",
+              "url": "https://en.wikipedia.org/wiki/Lucy_in_the_Sky_with_Diamonds",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Lucy in the Sky with Diamonds",
+              "url": "https://en.wikipedia.org/wiki/Lucy_in_the_Sky_with_Diamonds",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "piano"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Lucy in the Sky with Diamonds",
+              "url": "https://en.wikipedia.org/wiki/Lucy_in_the_Sky_with_Diamonds",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "getting-better",
+      "position": 4,
+      "side": "A",
+      "title": "Getting Better",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written mainly by Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Getting Better",
+                "url": "https://en.wikipedia.org/wiki/Getting_Better",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": null,
+            "basis": "Wrote some of the lyrics - the darker lines answering McCartney's optimism.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Getting Better",
+                "url": "https://en.wikipedia.org/wiki/Getting_Better",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1967-03-09",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-12",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7027 / PCS 7027",
+              "url": "https://jpgr.co.uk/pcs7027.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar",
+            "handclaps"
+          ],
+          "note": "Vocal double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Getting Better",
+              "url": "https://en.wikipedia.org/wiki/Getting_Better",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "backing-vocal",
+            "rhythm-guitar",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Getting Better",
+              "url": "https://en.wikipedia.org/wiki/Getting_Better",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar",
+            "tambura",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Getting Better",
+              "url": "https://en.wikipedia.org/wiki/Getting_Better",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "congas",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Getting Better",
+              "url": "https://en.wikipedia.org/wiki/Getting_Better",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "piano",
+            "pianet"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Getting Better",
+              "url": "https://en.wikipedia.org/wiki/Getting_Better",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "fixing-a-hole",
+      "position": 5,
+      "side": "A",
+      "title": "Fixing a Hole",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Fixing a Hole",
+                "url": "https://en.wikipedia.org/wiki/Fixing_a_Hole",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1967-02-09",
+          "precision": "day",
+          "studio": "regent-sound",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-3",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Cut at Regent Sound in Denmark Street because Abbey Road was unavailable.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7027 / PCS 7027",
+              "url": "https://jpgr.co.uk/pcs7027.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "note": "Vocal double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Fixing a Hole",
+              "url": "https://en.wikipedia.org/wiki/Fixing_a_Hole",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "backing-vocal"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Fixing a Hole",
+              "url": "https://en.wikipedia.org/wiki/Fixing_a_Hole",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar",
+            "maracas"
+          ],
+          "note": "Guitar double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Fixing a Hole",
+              "url": "https://en.wikipedia.org/wiki/Fixing_a_Hole",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Fixing a Hole",
+              "url": "https://en.wikipedia.org/wiki/Fixing_a_Hole",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "harpsichord"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Fixing a Hole",
+              "url": "https://en.wikipedia.org/wiki/Fixing_a_Hole",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The first Beatles song recorded outside EMI in Britain, at Regent Sound rather than Abbey Road."
+    },
+    {
+      "id": "shes-leaving-home",
+      "position": 6,
+      "side": "A",
+      "title": "She's Leaving Home",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "Wrote and sang the verse.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "She's Leaving Home",
+                "url": "https://en.wikipedia.org/wiki/She%27s_Leaving_Home",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": null,
+            "basis": "Wrote the chorus, which they sang together.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "She's Leaving Home",
+                "url": "https://en.wikipedia.org/wiki/She%27s_Leaving_Home",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "The only Beatles track whose arrangement was written by someone other than George Martin - McCartney went to Mike Leander because Martin was busy."
+      },
+      "recording": [
+        {
+          "date": "1967-03-17",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-6",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "The strings recorded first, three days before any vocal.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7027 / PCS 7027",
+              "url": "https://jpgr.co.uk/pcs7027.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1967-03-20",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "vocal",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7027 / PCS 7027",
+              "url": "https://jpgr.co.uk/pcs7027.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "backing-vocal"
+          ],
+          "note": "Double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She's Leaving Home",
+              "url": "https://en.wikipedia.org/wiki/She%27s_Leaving_Home",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "harmony-vocal",
+            "backing-vocal"
+          ],
+          "note": "Double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She's Leaving Home",
+              "url": "https://en.wikipedia.org/wiki/She%27s_Leaving_Home",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "mike-leander",
+          "instruments": [
+            "sound-effects"
+          ],
+          "role": "session",
+          "note": "Wrote the string arrangement; no instrument played.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She's Leaving Home",
+              "url": "https://en.wikipedia.org/wiki/She%27s_Leaving_Home",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "sound-effects"
+          ],
+          "role": "producer",
+          "note": "Conducted; no instrument played.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She's Leaving Home",
+              "url": "https://en.wikipedia.org/wiki/She%27s_Leaving_Home",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "erich-gruenberg",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She's Leaving Home",
+              "url": "https://en.wikipedia.org/wiki/She%27s_Leaving_Home",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "derek-jacobs",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She's Leaving Home",
+              "url": "https://en.wikipedia.org/wiki/She%27s_Leaving_Home",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "trevor-williams",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She's Leaving Home",
+              "url": "https://en.wikipedia.org/wiki/She%27s_Leaving_Home",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "jose-luis-garcia",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She's Leaving Home",
+              "url": "https://en.wikipedia.org/wiki/She%27s_Leaving_Home",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-underwood",
+          "instruments": [
+            "viola"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She's Leaving Home",
+              "url": "https://en.wikipedia.org/wiki/She%27s_Leaving_Home",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "stephen-shingles",
+          "instruments": [
+            "viola"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She's Leaving Home",
+              "url": "https://en.wikipedia.org/wiki/She%27s_Leaving_Home",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "dennis-vigay",
+          "instruments": [
+            "cello"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She's Leaving Home",
+              "url": "https://en.wikipedia.org/wiki/She%27s_Leaving_Home",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "alan-dalziel",
+          "instruments": [
+            "cello"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She's Leaving Home",
+              "url": "https://en.wikipedia.org/wiki/She%27s_Leaving_Home",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "gordon-pearce",
+          "instruments": [
+            "double-bass"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She's Leaving Home",
+              "url": "https://en.wikipedia.org/wiki/She%27s_Leaving_Home",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "sheila-bromberg",
+          "instruments": [
+            "harp"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "She's Leaving Home",
+              "url": "https://en.wikipedia.org/wiki/She%27s_Leaving_Home",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "No Beatle plays an instrument on it."
+    },
+    {
+      "id": "being-for-the-benefit-of-mr-kite",
+      "position": 7,
+      "side": "A",
+      "title": "Being for the Benefit of Mr. Kite!",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'Lennon said he had written it entirely himself'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Being for the Benefit of Mr. Kite!",
+                "url": "https://en.wikipedia.org/wiki/Being_for_the_Benefit_of_Mr._Kite!",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "The lyric is almost entirely lifted from a Victorian circus poster Lennon had bought."
+      },
+      "recording": [
+        {
+          "date": "1967-02-17",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-7",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7027 / PCS 7027",
+              "url": "https://jpgr.co.uk/pcs7027.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "hammond-organ",
+            "harmonica"
+          ],
+          "note": "Vocal double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Being for the Benefit of Mr. Kite!",
+              "url": "https://en.wikipedia.org/wiki/Being_for_the_Benefit_of_Mr._Kite!",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Being for the Benefit of Mr. Kite!",
+              "url": "https://en.wikipedia.org/wiki/Being_for_the_Benefit_of_Mr._Kite!",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "harmony-vocal",
+            "harmonica",
+            "tambourine",
+            "shaker"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Being for the Benefit of Mr. Kite!",
+              "url": "https://en.wikipedia.org/wiki/Being_for_the_Benefit_of_Mr._Kite!",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "harmonica",
+            "tambourine"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Being for the Benefit of Mr. Kite!",
+              "url": "https://en.wikipedia.org/wiki/Being_for_the_Benefit_of_Mr._Kite!",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "piano",
+            "harmonium",
+            "organ",
+            "mellotron",
+            "glockenspiel",
+            "tape-loops"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Being for the Benefit of Mr. Kite!",
+              "url": "https://en.wikipedia.org/wiki/Being_for_the_Benefit_of_Mr._Kite!",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "mal-evans",
+          "instruments": [
+            "bass-harmonica"
+          ],
+          "role": "guest",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Being for the Benefit of Mr. Kite!",
+              "url": "https://en.wikipedia.org/wiki/Being_for_the_Benefit_of_Mr._Kite!",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "neil-aspinall",
+          "instruments": [
+            "harmonica"
+          ],
+          "role": "guest",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Being for the Benefit of Mr. Kite!",
+              "url": "https://en.wikipedia.org/wiki/Being_for_the_Benefit_of_Mr._Kite!",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "geoff-emerick",
+          "instruments": [
+            "tape-loops"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Being for the Benefit of Mr. Kite!",
+              "url": "https://en.wikipedia.org/wiki/Being_for_the_Benefit_of_Mr._Kite!",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The steam-organ effect is tape of fairground organs cut up, thrown in the air and reassembled at random."
+    },
+    {
+      "id": "within-you-without-you",
+      "position": 1,
+      "side": "B",
+      "title": "Within You Without You",
+      "duration": null,
+      "writing": {
+        "category": "harrison",
+        "credit": "George Harrison",
+        "shares": [
+          {
+            "person": "george-harrison",
+            "primary": true,
+            "percent": null,
+            "basis": "'Written by George Harrison'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Within You Without You",
+                "url": "https://en.wikipedia.org/wiki/Within_You_Without_You",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1967-03-15",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7027 / PCS 7027",
+              "url": "https://jpgr.co.uk/pcs7027.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "tambura",
+            "sitar",
+            "swarmandal",
+            "acoustic-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Within You Without You",
+              "url": "https://en.wikipedia.org/wiki/Within_You_Without_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "neil-aspinall",
+          "instruments": [
+            "tambura"
+          ],
+          "role": "guest",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Within You Without You",
+              "url": "https://en.wikipedia.org/wiki/Within_You_Without_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "anna-joshi",
+          "instruments": [
+            "dilruba"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Within You Without You",
+              "url": "https://en.wikipedia.org/wiki/Within_You_Without_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "amrit-gajjar",
+          "instruments": [
+            "dilruba"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Within You Without You",
+              "url": "https://en.wikipedia.org/wiki/Within_You_Without_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "natwar-soni",
+          "instruments": [
+            "tabla"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Within You Without You",
+              "url": "https://en.wikipedia.org/wiki/Within_You_Without_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "buddhadev-kansara",
+          "instruments": [
+            "tambura"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Within You Without You",
+              "url": "https://en.wikipedia.org/wiki/Within_You_Without_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "erich-gruenberg",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Within You Without You",
+              "url": "https://en.wikipedia.org/wiki/Within_You_Without_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "alan-loveday",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Within You Without You",
+              "url": "https://en.wikipedia.org/wiki/Within_You_Without_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "julien-gaillard",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Within You Without You",
+              "url": "https://en.wikipedia.org/wiki/Within_You_Without_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-scherman",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Within You Without You",
+              "url": "https://en.wikipedia.org/wiki/Within_You_Without_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ralph-elman",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Within You Without You",
+              "url": "https://en.wikipedia.org/wiki/Within_You_Without_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "david-wolfsthal",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Within You Without You",
+              "url": "https://en.wikipedia.org/wiki/Within_You_Without_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "jack-rothstein",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Within You Without You",
+              "url": "https://en.wikipedia.org/wiki/Within_You_Without_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "jack-greene",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Within You Without You",
+              "url": "https://en.wikipedia.org/wiki/Within_You_Without_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "reginald-kilbey",
+          "instruments": [
+            "cello"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Within You Without You",
+              "url": "https://en.wikipedia.org/wiki/Within_You_Without_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "allen-ford",
+          "instruments": [
+            "cello"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Within You Without You",
+              "url": "https://en.wikipedia.org/wiki/Within_You_Without_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "peter-beavan",
+          "instruments": [
+            "cello"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Within You Without You",
+              "url": "https://en.wikipedia.org/wiki/Within_You_Without_You",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The only track with one Beatle on it and no other - Harrison alone among the group, with Indian and Western session players around him."
+    },
+    {
+      "id": "when-im-sixty-four",
+      "position": 2,
+      "side": "B",
+      "title": "When I'm Sixty-Four",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "When I'm Sixty-Four",
+                "url": "https://en.wikipedia.org/wiki/When_I%27m_Sixty-Four",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1956-04",
+          "end": "1956-05",
+          "precision": "month",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "McCartney wrote the melody at about fourteen, probably in April or May 1956, at home in Liverpool.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "When I'm Sixty-Four",
+              "url": "https://en.wikipedia.org/wiki/When_I%27m_Sixty-Four",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1966-12-06",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-2",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7027 / PCS 7027",
+              "url": "https://jpgr.co.uk/pcs7027.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "piano",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "When I'm Sixty-Four",
+              "url": "https://en.wikipedia.org/wiki/When_I%27m_Sixty-Four",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "backing-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "When I'm Sixty-Four",
+              "url": "https://en.wikipedia.org/wiki/When_I%27m_Sixty-Four",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "When I'm Sixty-Four",
+              "url": "https://en.wikipedia.org/wiki/When_I%27m_Sixty-Four",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "chimes"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "When I'm Sixty-Four",
+              "url": "https://en.wikipedia.org/wiki/When_I%27m_Sixty-Four",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "robert-burns",
+          "instruments": [
+            "clarinet"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "When I'm Sixty-Four",
+              "url": "https://en.wikipedia.org/wiki/When_I%27m_Sixty-Four",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "henry-mackenzie",
+          "instruments": [
+            "clarinet"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "When I'm Sixty-Four",
+              "url": "https://en.wikipedia.org/wiki/When_I%27m_Sixty-Four",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "frank-reidy",
+          "instruments": [
+            "bass-clarinet"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "When I'm Sixty-Four",
+              "url": "https://en.wikipedia.org/wiki/When_I%27m_Sixty-Four",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Written a decade before it was recorded - the longest gap between writing and release in the catalogue."
+    },
+    {
+      "id": "lovely-rita",
+      "position": 3,
+      "side": "B",
+      "title": "Lovely Rita",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written mainly by Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Lovely Rita",
+                "url": "https://en.wikipedia.org/wiki/Lovely_Rita",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1967-02-23",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-9",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7027 / PCS 7027",
+              "url": "https://jpgr.co.uk/pcs7027.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "backing-vocal",
+            "piano",
+            "bass-guitar",
+            "comb-and-paper"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Lovely Rita",
+              "url": "https://en.wikipedia.org/wiki/Lovely_Rita",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "backing-vocal",
+            "acoustic-guitar",
+            "comb-and-paper"
+          ],
+          "note": "Also vocal percussion.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Lovely Rita",
+              "url": "https://en.wikipedia.org/wiki/Lovely_Rita",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "acoustic-guitar",
+            "comb-and-paper"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Lovely Rita",
+              "url": "https://en.wikipedia.org/wiki/Lovely_Rita",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "comb-and-paper"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Lovely Rita",
+              "url": "https://en.wikipedia.org/wiki/Lovely_Rita",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "piano"
+          ],
+          "role": "producer",
+          "note": "Plays the solo.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Lovely Rita",
+              "url": "https://en.wikipedia.org/wiki/Lovely_Rita",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "All four play comb and tissue paper on it."
+    },
+    {
+      "id": "good-morning-good-morning",
+      "position": 4,
+      "side": "B",
+      "title": "Good Morning Good Morning",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'John Lennon wrote the song'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Good Morning Good Morning",
+                "url": "https://en.wikipedia.org/wiki/Good_Morning_Good_Morning",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "The title came from a television advertisement for Kellogg’s Corn Flakes."
+      },
+      "recording": [
+        {
+          "date": "1967-02-08",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-8",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7027 / PCS 7027",
+              "url": "https://jpgr.co.uk/pcs7027.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Good Morning Good Morning",
+              "url": "https://en.wikipedia.org/wiki/Good_Morning_Good_Morning",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "backing-vocal",
+            "bass-guitar",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Good Morning Good Morning",
+              "url": "https://en.wikipedia.org/wiki/Good_Morning_Good_Morning",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Good Morning Good Morning",
+              "url": "https://en.wikipedia.org/wiki/Good_Morning_Good_Morning",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Good Morning Good Morning",
+              "url": "https://en.wikipedia.org/wiki/Good_Morning_Good_Morning",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "barrie-cameron",
+          "instruments": [
+            "saxophone"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Good Morning Good Morning",
+              "url": "https://en.wikipedia.org/wiki/Good_Morning_Good_Morning",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "david-glyde",
+          "instruments": [
+            "saxophone"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Good Morning Good Morning",
+              "url": "https://en.wikipedia.org/wiki/Good_Morning_Good_Morning",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "alan-holmes",
+          "instruments": [
+            "saxophone"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Good Morning Good Morning",
+              "url": "https://en.wikipedia.org/wiki/Good_Morning_Good_Morning",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lee",
+          "instruments": [
+            "trombone"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Good Morning Good Morning",
+              "url": "https://en.wikipedia.org/wiki/Good_Morning_Good_Morning",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "sounds-incorporated",
+          "instruments": [
+            "trombone",
+            "french-horn"
+          ],
+          "role": "session",
+          "note": "A second trombonist and a French horn player named only as \"Tom\" are unidentified.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Good Morning Good Morning",
+              "url": "https://en.wikipedia.org/wiki/Good_Morning_Good_Morning",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The animal noises at the end are sequenced so each creature could plausibly eat the one before it."
+    },
+    {
+      "id": "sgt-peppers-lonely-hearts-club-band-reprise",
+      "position": 5,
+      "side": "B",
+      "title": "Sgt. Pepper's Lonely Hearts Club Band (Reprise)",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Sgt. Pepper's Lonely Hearts Club Band (song)",
+                "url": "https://en.wikipedia.org/wiki/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "The same composition as the opening track but a separate recording, so it is entered as its own song rather than a second master - the masters model maps one master to one release, and both are on this album."
+      },
+      "recording": [
+        {
+          "date": "1967-04-01",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-9",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Cut in one evening session, the last song recorded for the album.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7027 / PCS 7027",
+              "url": "https://jpgr.co.uk/pcs7027.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar",
+            "hammond-organ"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Sgt. Pepper's Lonely Hearts Club Band (song)",
+              "url": "https://en.wikipedia.org/wiki/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Sgt. Pepper's Lonely Hearts Club Band (song)",
+              "url": "https://en.wikipedia.org/wiki/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Sgt. Pepper's Lonely Hearts Club Band (song)",
+              "url": "https://en.wikipedia.org/wiki/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "lead-vocal",
+            "drums",
+            "tambourine",
+            "maracas"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Sgt. Pepper's Lonely Hearts Club Band (song)",
+              "url": "https://en.wikipedia.org/wiki/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "All four sing lead."
+    },
+    {
+      "id": "a-day-in-the-life",
+      "position": 6,
+      "side": "B",
+      "title": "A Day in the Life",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "Wrote the opening and closing sections, the melody and most of the verse lyrics.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "A Day in the Life",
+                "url": "https://en.wikipedia.org/wiki/A_Day_in_the_Life",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "Wrote the middle section; Lennon credited him with 'the pivotal line' about turning someone on.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "A Day in the Life",
+                "url": "https://en.wikipedia.org/wiki/A_Day_in_the_Life",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1967-01",
+          "end": null,
+          "precision": "month",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Lennon wrote his sections in mid-January 1967, largely from newspaper stories.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Day in the Life",
+              "url": "https://en.wikipedia.org/wiki/A_Day_in_the_Life",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": "Two unfinished songs joined: Lennon’s verses and a McCartney fragment that had nowhere else to go."
+      },
+      "recording": [
+        {
+          "date": "1967-01-19",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-4",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7027 / PCS 7027",
+              "url": "https://jpgr.co.uk/pcs7027.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1967-02-10",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "The forty-piece orchestral crescendo, overdubbed several times and played in evening dress with novelty noses.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7027 / PCS 7027",
+              "url": "https://jpgr.co.uk/pcs7027.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1967-02-22",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "The final chord: three pianos and a harmonium struck simultaneously and held for forty seconds, the faders pushed up as it decayed.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7027 / PCS 7027",
+              "url": "https://jpgr.co.uk/pcs7027.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar",
+            "piano"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Day in the Life",
+              "url": "https://en.wikipedia.org/wiki/A_Day_in_the_Life",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "piano",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Day in the Life",
+              "url": "https://en.wikipedia.org/wiki/A_Day_in_the_Life",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "maracas"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Day in the Life",
+              "url": "https://en.wikipedia.org/wiki/A_Day_in_the_Life",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "congas",
+            "piano"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Day in the Life",
+              "url": "https://en.wikipedia.org/wiki/A_Day_in_the_Life",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "harmonium"
+          ],
+          "role": "producer",
+          "note": "Also wrote and conducted the orchestral parts.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Day in the Life",
+              "url": "https://en.wikipedia.org/wiki/A_Day_in_the_Life",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "mal-evans",
+          "instruments": [
+            "alarm-clock",
+            "piano",
+            "spoken-word"
+          ],
+          "role": "guest",
+          "note": "Counted the twenty-four bars aloud.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Day in the Life",
+              "url": "https://en.wikipedia.org/wiki/A_Day_in_the_Life",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "day-in-the-life-orchestra",
+          "instruments": [
+            "violin",
+            "viola",
+            "cello",
+            "double-bass",
+            "clarinet",
+            "oboe",
+            "bassoon",
+            "trumpet",
+            "trombone",
+            "french-horn",
+            "tuba",
+            "timpani"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "A Day in the Life",
+              "url": "https://en.wikipedia.org/wiki/A_Day_in_the_Life",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The most-credited track in the catalogue after I Am the Walrus."
+    }
+  ]
+}

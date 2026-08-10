@@ -21,7 +21,9 @@ const REF_KEYS = ['ref', 'position', 'side', 'duration', 'note'];
 
 // The catalogue opens with the Love Me Do single and closes with Let It Be.
 const RELEASE_WINDOW = ['1962-10-01', '1970-12-31'];
-const SESSION_WINDOW = ['1957-01-01', '1970-12-31'];
+// Writing and recording dates. The lower bound is not 1957: McCartney wrote the melody of
+// When I'm Sixty-Four at about fourteen, in 1956, and it sat unrecorded for a decade.
+const SESSION_WINDOW = ['1954-01-01', '1970-12-31'];
 
 const issues = [];
 const err = (file, path, message) => issues.push({ level: 'error', file, path, message });

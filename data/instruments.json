@@ -386,5 +386,25 @@
   "yawn": {
     "name": "Yawn",
     "family": "vocal"
+  },
+  "dilruba": {
+    "name": "Dilruba",
+    "family": "strings"
+  },
+  "chimes": {
+    "name": "Chimes",
+    "family": "percussion"
+  },
+  "bass-harmonica": {
+    "name": "Bass harmonica",
+    "family": "woodwind"
+  },
+  "alarm-clock": {
+    "name": "Alarm clock",
+    "family": "other"
+  },
+  "pianet": {
+    "name": "Pianet",
+    "family": "keyboard"
   }
 }

@@ -5,7 +5,11 @@
     "city": "London",
     "country": "United Kingdom",
     "type": "recording",
-    "rooms": ["Studio One", "Studio Two", "Studio Three"],
+    "rooms": [
+      "Studio One",
+      "Studio Two",
+      "Studio Three"
+    ],
     "note": "Known as EMI Studios throughout the period covered here; renamed Abbey Road Studios after the 1969 album. Studio Two is the room the group worked in most."
   },
   "pathe-marconi": {
@@ -70,5 +74,14 @@
     "type": "film",
     "rooms": null,
     "note": "A film sound stage rather than a recording studio. The January 1969 Get Back rehearsals were filmed here; nothing from Twickenham was released as a master, so sessions here are recorded for the chronology rather than as sources of released takes."
+  },
+  "regent-sound": {
+    "name": "Regent Sound Studios",
+    "address": "4 Denmark Street, Soho",
+    "city": "London",
+    "country": "United Kingdom",
+    "type": "recording",
+    "rooms": null,
+    "note": "Used once, for Fixing a Hole on 9 February 1967 - the first Beatles master recorded outside EMI in Britain."
   }
 }
