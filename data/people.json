@@ -1000,5 +1000,14 @@
     "beatle": false,
     "type": "ensemble",
     "note": "The cellist on Blue Jay Way is not named in the source consulted."
+  },
+  "enotris-johnson": {
+    "name": "Enotris Johnson",
+    "beatle": false
+  },
+  "robert-blackwell": {
+    "name": "Robert \"Bumps\" Blackwell",
+    "beatle": false,
+    "pronouns": "he/him"
   }
 }

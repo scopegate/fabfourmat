@@ -1,0 +1,659 @@
+{
+  "id": "long-tall-sally",
+  "title": "Long Tall Sally",
+  "type": "ep",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1964-06-19",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "wikipedia",
+        "locator": "Long Tall Sally (EP)",
+        "url": "https://en.wikipedia.org/wiki/Long_Tall_Sally_(EP)",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "GEP 8913",
+  "catalogueNumbers": {
+    "mono": "GEP 8913"
+  },
+  "producer": "george-martin",
+  "containsNewTracks": true,
+  "artwork": {
+    "file": "assets/artwork/eps/1964-06-long-tall-sally.jpg",
+    "credit": null,
+    "date": null,
+    "description": "Colour portrait of the four against a plain ground.",
+    "sourceUrl": null,
+    "rights": "cover art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "The only Beatles EP besides Magical Mystery Tour to carry material not already released, and the only one where every track is new. Three of the four are covers - the last rock and roll covers the group would record - and it is the last release to carry any cover at all until Maggie Mae six years later.",
+  "tracks": [
+    {
+      "id": "long-tall-sally",
+      "position": 1,
+      "side": "A",
+      "title": "Long Tall Sally",
+      "duration": null,
+      "writing": {
+        "category": "cover",
+        "credit": "Enotris Johnson, Robert Blackwell, Richard Penniman",
+        "shares": [
+          {
+            "person": "enotris-johnson",
+            "primary": false,
+            "percent": null,
+            "basis": "Co-writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Long Tall Sally",
+                "url": "https://en.wikipedia.org/wiki/Long_Tall_Sally",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "robert-blackwell",
+            "primary": false,
+            "percent": null,
+            "basis": "Co-writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Long Tall Sally",
+                "url": "https://en.wikipedia.org/wiki/Long_Tall_Sally",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "richard-penniman",
+            "primary": false,
+            "percent": null,
+            "basis": "Co-writer of the original, and its performer as Little Richard.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Long Tall Sally",
+                "url": "https://en.wikipedia.org/wiki/Long_Tall_Sally",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Deliberately not recorded: composition dates for songs written outside the group are out of scope. Little Richard released the original in March 1956.",
+          "cite": []
+        },
+        "notes": "Three credited writers with no sourced apportionment, so no percentages are recorded."
+      },
+      "recording": [
+        {
+          "date": "1964-03-01",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Cut in one take during the A Hard Day's Night sessions.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Long Tall Sally",
+              "url": "https://en.wikipedia.org/wiki/Long_Tall_Sally",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Long Tall Sally",
+              "url": "https://en.wikipedia.org/wiki/Long_Tall_Sally",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "rhythm-guitar",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Long Tall Sally",
+              "url": "https://en.wikipedia.org/wiki/Long_Tall_Sally",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Long Tall Sally",
+              "url": "https://en.wikipedia.org/wiki/Long_Tall_Sally",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Long Tall Sally",
+              "url": "https://en.wikipedia.org/wiki/Long_Tall_Sally",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "piano"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Long Tall Sally",
+              "url": "https://en.wikipedia.org/wiki/Long_Tall_Sally",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "A staple of the live set since Hamburg, recorded in a single take."
+    },
+    {
+      "id": "i-call-your-name",
+      "position": 2,
+      "side": "A",
+      "title": "I Call Your Name",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written primarily by John Lennon, with assistance from Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I Call Your Name",
+                "url": "https://en.wikipedia.org/wiki/I_Call_Your_Name",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "'with assistance from Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I Call Your Name",
+                "url": "https://en.wikipedia.org/wiki/I_Call_Your_Name",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1957",
+          "end": null,
+          "precision": "year",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "'Lennon wrote the song prior to the formation of the Beatles' - so no later than 1960, and the source places it earlier still. Recorded as a circa 1957 date, pinned to the axis floor.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Call Your Name",
+              "url": "https://en.wikipedia.org/wiki/I_Call_Your_Name",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": "Already given away once: Billy J. Kramer released it in 1963 before the group recorded their own version."
+      },
+      "recording": [
+        {
+          "date": "1964-03-01",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Call Your Name",
+              "url": "https://en.wikipedia.org/wiki/I_Call_Your_Name",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Call Your Name",
+              "url": "https://en.wikipedia.org/wiki/I_Call_Your_Name",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Call Your Name",
+              "url": "https://en.wikipedia.org/wiki/I_Call_Your_Name",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "twelve-string-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Call Your Name",
+              "url": "https://en.wikipedia.org/wiki/I_Call_Your_Name",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "cowbell"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Call Your Name",
+              "url": "https://en.wikipedia.org/wiki/I_Call_Your_Name",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "One of the oldest Lennon compositions in the catalogue."
+    },
+    {
+      "id": "slow-down",
+      "position": 1,
+      "side": "B",
+      "title": "Slow Down",
+      "duration": null,
+      "writing": {
+        "category": "cover",
+        "credit": "Larry Williams",
+        "shares": [
+          {
+            "person": "larry-williams",
+            "primary": true,
+            "percent": 100,
+            "basis": "Sole writer of the original.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Slow Down (Larry Williams song)",
+                "url": "https://en.wikipedia.org/wiki/Slow_Down_(Larry_Williams_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Deliberately not recorded: composition dates for songs written outside the group are out of scope. Williams recorded it in 1957 and released it as a single in 1958.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1964-06-01",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Slow Down (Larry Williams song)",
+              "url": "https://en.wikipedia.org/wiki/Slow_Down_(Larry_Williams_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1964-06-04",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Martin's piano overdub, three days after the basic track.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Slow Down (Larry Williams song)",
+              "url": "https://en.wikipedia.org/wiki/Slow_Down_(Larry_Williams_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar",
+            "lead-guitar"
+          ],
+          "note": "MacDonald gives Lennon the lead guitar; Winn and Everett give it to Harrison.",
+          "confidence": "disputed",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Slow Down (Larry Williams song)",
+              "url": "https://en.wikipedia.org/wiki/Slow_Down_(Larry_Williams_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "note": "Winn and Everett give Harrison the lead guitar; MacDonald gives it to Lennon.",
+          "confidence": "disputed",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Slow Down (Larry Williams song)",
+              "url": "https://en.wikipedia.org/wiki/Slow_Down_(Larry_Williams_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Slow Down (Larry Williams song)",
+              "url": "https://en.wikipedia.org/wiki/Slow_Down_(Larry_Williams_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Slow Down (Larry Williams song)",
+              "url": "https://en.wikipedia.org/wiki/Slow_Down_(Larry_Williams_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "piano"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Slow Down (Larry Williams song)",
+              "url": "https://en.wikipedia.org/wiki/Slow_Down_(Larry_Williams_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Sources disagree about who plays lead guitar, so both are recorded as disputed."
+    },
+    {
+      "id": "matchbox",
+      "position": 2,
+      "side": "B",
+      "title": "Matchbox",
+      "duration": null,
+      "writing": {
+        "category": "cover",
+        "credit": "Carl Perkins",
+        "shares": [
+          {
+            "person": "carl-perkins",
+            "primary": true,
+            "percent": 100,
+            "basis": "Sole writer of the original as released.",
+            "confidence": "documented",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Matchbox (song)",
+                "url": "https://en.wikipedia.org/wiki/Matchbox_(song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Deliberately not recorded: composition dates for songs written outside the group are out of scope. Perkins released it in 1957, drawing on Blind Lemon Jefferson's Match Box Blues of 1927, which itself drew on Ma Rainey's Lost Wandering Blues of 1924.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1964-06-01",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Recorded with Carl Perkins himself in the control room.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Matchbox (song)",
+              "url": "https://en.wikipedia.org/wiki/Matchbox_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "lead-vocal",
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Matchbox (song)",
+              "url": "https://en.wikipedia.org/wiki/Matchbox_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Matchbox (song)",
+              "url": "https://en.wikipedia.org/wiki/Matchbox_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Matchbox (song)",
+              "url": "https://en.wikipedia.org/wiki/Matchbox_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Matchbox (song)",
+              "url": "https://en.wikipedia.org/wiki/Matchbox_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "piano"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Matchbox (song)",
+              "url": "https://en.wikipedia.org/wiki/Matchbox_(song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Perkins was in the studio watching the group record two of his songs that day."
+    }
+  ]
+}
