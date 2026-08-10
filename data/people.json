@@ -963,5 +963,11 @@
     "beatle": false,
     "type": "ensemble",
     "note": "Eighteen violins, four violas, four cellos, harp, three trumpets, three trombones, two guitars and fourteen female voices, overdubbed under Phil Spector in April 1970. Individual players not named."
+  },
+  "abbey-road-orchestra": {
+    "name": "Orchestra (uncredited)",
+    "beatle": false,
+    "type": "ensemble",
+    "note": "Twelve violins, four violas, four cellos and a string bass on Something, plus the strings and brass across the side-two medley. Individual players not named in the sources consulted."
   }
 }

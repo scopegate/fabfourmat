@@ -438,5 +438,9 @@
   "tom-tom": {
     "name": "Tom-tom",
     "family": "percussion"
+  },
+  "anvil": {
+    "name": "Anvil",
+    "family": "percussion"
   }
 }
