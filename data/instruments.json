@@ -426,5 +426,9 @@
   "vocal-bass": {
     "name": "Vocal bass",
     "family": "vocal"
+  },
+  "zill": {
+    "name": "Zill",
+    "family": "percussion"
   }
 }

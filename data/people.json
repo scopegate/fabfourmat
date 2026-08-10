@@ -921,5 +921,15 @@
   "henry-myerscough": {
     "name": "Henry Myerscough",
     "beatle": false
+  },
+  "paul-harvey": {
+    "name": "Paul Harvey",
+    "beatle": false
+  },
+  "its-all-too-much-trumpets": {
+    "name": "Trumpet section (unnamed)",
+    "beatle": false,
+    "type": "ensemble",
+    "note": "Three uncredited trumpeters alongside David Mason on It's All Too Much."
   }
 }

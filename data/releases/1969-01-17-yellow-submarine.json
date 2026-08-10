@@ -1,0 +1,706 @@
+{
+  "id": "yellow-submarine",
+  "title": "Yellow Submarine",
+  "type": "album",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1969-01-17",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "jpgr",
+        "locator": "PMC 7070 / PCS 7070",
+        "url": "https://jpgr.co.uk/pcs7070.html",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "PMC 7070",
+  "catalogueNumbers": {
+    "mono": "PMC 7070",
+    "stereo": "PCS 7070"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/albums/1969-01-yellow-submarine.jpeg",
+    "credit": "Heinz Edelmann",
+    "date": null,
+    "description": "Cartoon artwork from the film, the four in psychedelic uniform.",
+    "sourceUrl": null,
+    "rights": "cover art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "Side two is George Martin's orchestral film score and is deliberately not entered - it is not Beatles material and would distort every tally. Side one is six songs, of which only four are new: two had already been released. Only a Northern Song and It's All Too Much are both Sgt. Pepper-era leftovers handed to the film, which is why their sessions predate the album by nearly two years.",
+  "tracks": [
+    {
+      "ref": "yellow-submarine",
+      "position": 1,
+      "side": "A",
+      "note": "Already issued on the 1966 double A-side single and Revolver."
+    },
+    {
+      "id": "only-a-northern-song",
+      "position": 2,
+      "side": "A",
+      "title": "Only a Northern Song",
+      "duration": null,
+      "writing": {
+        "category": "harrison",
+        "credit": "George Harrison",
+        "shares": [
+          {
+            "person": "george-harrison",
+            "primary": true,
+            "percent": null,
+            "basis": "'George Harrison wrote Only a Northern Song'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Only a Northern Song",
+                "url": "https://en.wikipedia.org/wiki/Only_a_Northern_Song",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "A complaint about his publishing contract set to music. Harrison: 'It was a joke relating to Liverpool, the Holy City in the North of England. In addition, the song was copyrighted Northern Songs Ltd., which I don't own.'"
+      },
+      "recording": [
+        {
+          "date": "1967-02-13",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-9",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Backing track only.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7070 / PCS 7070",
+              "url": "https://jpgr.co.uk/pcs7070.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1967-02-14",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "vocal",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7070 / PCS 7070",
+              "url": "https://jpgr.co.uk/pcs7070.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "hammond-organ",
+            "organ",
+            "spoken-word",
+            "sound-effects"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Only a Northern Song",
+              "url": "https://en.wikipedia.org/wiki/Only_a_Northern_Song",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "glockenspiel",
+            "piano",
+            "spoken-word",
+            "sound-effects"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Only a Northern Song",
+              "url": "https://en.wikipedia.org/wiki/Only_a_Northern_Song",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "trumpet",
+            "sound-effects"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Only a Northern Song",
+              "url": "https://en.wikipedia.org/wiki/Only_a_Northern_Song",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "sound-effects"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Only a Northern Song",
+              "url": "https://en.wikipedia.org/wiki/Only_a_Northern_Song",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Recorded for Sgt. Pepper and rejected, then handed over for the film."
+    },
+    {
+      "id": "all-together-now",
+      "position": 3,
+      "side": "A",
+      "title": "All Together Now",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'written primarily by Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "All Together Now (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/All_Together_Now_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": null,
+            "basis": "Sings and wrote the middle eight.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "All Together Now (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/All_Together_Now_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1967-05-12",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-9",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Written and recorded in a single day.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7070 / PCS 7070",
+              "url": "https://jpgr.co.uk/pcs7070.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar",
+            "acoustic-guitar",
+            "handclaps",
+            "percussion"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "All Together Now (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/All_Together_Now_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "backing-vocal",
+            "ukulele",
+            "harmonica",
+            "handclaps"
+          ],
+          "note": "Middle eight, double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "All Together Now (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/All_Together_Now_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "acoustic-guitar",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "All Together Now (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/All_Together_Now_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "backing-vocal",
+            "drums",
+            "zill",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "All Together Now (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/All_Together_Now_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "hey-bulldog",
+      "position": 4,
+      "side": "A",
+      "title": "Hey Bulldog",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written primarily by John Lennon, it was finished in the recording studio by both Lennon and Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Hey Bulldog",
+                "url": "https://en.wikipedia.org/wiki/Hey_Bulldog",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "Helped finish it in the studio.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Hey Bulldog",
+                "url": "https://en.wikipedia.org/wiki/Hey_Bulldog",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-02-11",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-10",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Cut during a session booked to film a promotional clip for Lady Madonna; the day was spare so they made a record instead.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7070 / PCS 7070",
+              "url": "https://jpgr.co.uk/pcs7070.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "piano",
+            "lead-guitar"
+          ],
+          "note": "Vocal double-tracked.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hey Bulldog",
+              "url": "https://en.wikipedia.org/wiki/Hey_Bulldog",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar",
+            "tambourine"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hey Bulldog",
+              "url": "https://en.wikipedia.org/wiki/Hey_Bulldog",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hey Bulldog",
+              "url": "https://en.wikipedia.org/wiki/Hey_Bulldog",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Hey Bulldog",
+              "url": "https://en.wikipedia.org/wiki/Hey_Bulldog",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The last thing the four recorded together before India, and the only track here made after the film was underway."
+    },
+    {
+      "id": "its-all-too-much",
+      "position": 5,
+      "side": "A",
+      "title": "It's All Too Much",
+      "duration": null,
+      "writing": {
+        "category": "harrison",
+        "credit": "George Harrison",
+        "shares": [
+          {
+            "person": "george-harrison",
+            "primary": true,
+            "percent": null,
+            "basis": "'Written by George Harrison in 1967'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "It's All Too Much",
+                "url": "https://en.wikipedia.org/wiki/It%27s_All_Too_Much",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1967",
+          "end": null,
+          "precision": "year",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "'Written by George Harrison in 1967'.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "It's All Too Much",
+              "url": "https://en.wikipedia.org/wiki/It%27s_All_Too_Much",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1967-05-25",
+          "precision": "day",
+          "studio": "olympic",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-4",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7070 / PCS 7070",
+              "url": "https://jpgr.co.uk/pcs7070.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1967-06-02",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Vocals and the brass overdubs.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7070 / PCS 7070",
+              "url": "https://jpgr.co.uk/pcs7070.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "backing-vocal",
+            "hammond-organ",
+            "lead-guitar",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "It's All Too Much",
+              "url": "https://en.wikipedia.org/wiki/It%27s_All_Too_Much",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "harmony-vocal",
+            "lead-guitar",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "It's All Too Much",
+              "url": "https://en.wikipedia.org/wiki/It%27s_All_Too_Much",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar",
+            "cowbell",
+            "handclaps"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "It's All Too Much",
+              "url": "https://en.wikipedia.org/wiki/It%27s_All_Too_Much",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "tambourine"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "It's All Too Much",
+              "url": "https://en.wikipedia.org/wiki/It%27s_All_Too_Much",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "david-mason",
+          "instruments": [
+            "trumpet"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "It's All Too Much",
+              "url": "https://en.wikipedia.org/wiki/It%27s_All_Too_Much",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "its-all-too-much-trumpets",
+          "instruments": [
+            "trumpet"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "It's All Too Much",
+              "url": "https://en.wikipedia.org/wiki/It%27s_All_Too_Much",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-harvey",
+          "instruments": [
+            "bass-clarinet"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "It's All Too Much",
+              "url": "https://en.wikipedia.org/wiki/It%27s_All_Too_Much",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "ref": "all-you-need-is-love",
+      "position": 6,
+      "side": "A",
+      "note": "Already issued as a single in July 1967."
+    }
+  ]
+}
