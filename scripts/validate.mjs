@@ -140,6 +140,7 @@ const songMasters = new Map(); // song id -> masters[]
 const songReleases = new Map(); // song id -> Set of release ids it appears on
 const refs = []; // { file, path, id, date }
 const releaseIds = new Map();
+const releaseDates = new Map(); // release id -> release date
 
 for (const filename of files) {
   const file = `data/releases/${filename}`;
@@ -163,6 +164,7 @@ for (const filename of files) {
   } else {
     releaseIds.set(release.id, file);
   }
+  releaseDates.set(release.id, release.releaseDate?.value ?? '9999-99-99');
 
   if (!RELEASE_TYPE.includes(release.type)) {
     err(file, 'type', `"${release.type}" is not one of ${RELEASE_TYPE.join(', ')}`);
@@ -309,7 +311,6 @@ for (const filename of files) {
         if (r.date) {
           if (dates.has(r.date)) warn(file, rp, `duplicate session date "${r.date}"`);
           dates.add(r.date);
-          if (r.date > releaseDate) err(file, `${rp}.date`, `session "${r.date}" postdates the release "${releaseDate}"`);
         }
         if (!ACTIVITY.includes(r.activity)) {
           err(file, `${rp}.activity`, `"${r.activity}" is not one of ${ACTIVITY.join(', ')}`);
@@ -411,6 +412,37 @@ for (const { file, path, id, date } of refs) {
       `ref "${id}" points forward: the song is defined on ${home.releaseId} (${home.date}), ` +
         `which is later than this release (${date}). Move the definition to the earlier release.`
     );
+  }
+}
+
+// -- a session cannot postdate the release that carries what it produced.
+//    With masters declared, each master is checked against its own earliest release: a
+//    later master's sessions legitimately postdate an earlier one's release, which is
+//    exactly what Let It Be does - the album remix was cut a month after the single came
+//    out. Without masters, every session must precede the last release the song appears on.
+for (const [songId, dates] of songSessions) {
+  const home = songHome.get(songId);
+  if (!home) continue;
+  const masters = songMasters.get(songId);
+  const dateOf = (rel) => releaseDates.get(rel) ?? '9999-99-99';
+
+  if (masters) {
+    for (const m of masters) {
+      const first = [...(m.usedOn ?? [])].map(dateOf).sort()[0];
+      if (!first) continue;
+      for (const session of m.sessions ?? []) {
+        if (session > first) {
+          err(home.file, `${songId}.masters[${m.id}]`, `session "${session}" postdates its release "${first}"`);
+        }
+      }
+    }
+  } else {
+    const last = [...(songReleases.get(songId) ?? [])].map(dateOf).sort().pop();
+    for (const session of dates) {
+      if (last && session > last) {
+        err(home.file, songId, `session "${session}" postdates every release carrying it (latest "${last}")`);
+      }
+    }
   }
 }
 

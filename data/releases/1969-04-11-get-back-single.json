@@ -193,7 +193,60 @@
           ]
         }
       ],
-      "notes": "The single is an edit: the main part from 27 January, the ending from 28 January."
+      "notes": "One composition, two released masters: the single edit and the album version that ends with the rooftop sign-off.",
+      "masters": [
+        {
+          "id": "single",
+          "label": "Single version",
+          "sessions": [
+            "1969-01-27",
+            "1969-01-28"
+          ],
+          "usedOn": [
+            "get-back-single"
+          ],
+          "notes": "The main body from 27 January edited to the coda from 28 January.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Get Back",
+              "url": "https://en.wikipedia.org/wiki/Get_Back",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PXS 1 / PCS 7096",
+              "url": "https://jpgr.co.uk/pcs7096.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "id": "album",
+          "label": "Album version",
+          "sessions": [
+            "1969-01-27"
+          ],
+          "usedOn": [
+            "let-it-be"
+          ],
+          "notes": "A different edit, closing with Lennon's remark from the rooftop performance - \"I'd like to say thank you on behalf of the group and ourselves, and I hope we passed the audition.\"",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Get Back",
+              "url": "https://en.wikipedia.org/wiki/Get_Back",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PXS 1 / PCS 7096",
+              "url": "https://jpgr.co.uk/pcs7096.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "dont-let-me-down",

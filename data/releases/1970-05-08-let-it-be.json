@@ -1,0 +1,1689 @@
+{
+  "id": "let-it-be",
+  "title": "Let It Be",
+  "type": "album",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1970-05-08",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "jpgr",
+        "locator": "PXS 1 / PCS 7096",
+        "url": "https://jpgr.co.uk/pcs7096.html",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "PXS 1",
+  "catalogueNumbers": {
+    "mono": "PXS 1",
+    "stereo": "PCS 7096"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/albums/1970-05-let-it-be.jpeg",
+    "credit": "Ethan Russell",
+    "date": null,
+    "description": "Four separate portraits on a black ground, one per Beatle.",
+    "sourceUrl": null,
+    "rights": "cover art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "Released a month after the group announced they had broken up, from tapes recorded sixteen months earlier and reproduced by Phil Spector. Two tracks are refs: Let It Be and Get Back are the same compositions as their singles but different masters. I Me Mine, cut on 3 January 1970 with Lennon absent, is the last new recording the Beatles made.",
+  "tracks": [
+    {
+      "id": "two-of-us",
+      "position": 1,
+      "side": "A",
+      "title": "Two of Us",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'a song written by Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Two of Us (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/Two_of_Us_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Written about driving into the country with Linda Eastman and getting deliberately lost."
+      },
+      "recording": [
+        {
+          "date": "1969-01-31",
+          "precision": "day",
+          "studio": "apple-studios",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "phil-spector",
+          "engineer": null,
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PXS 1 / PCS 7096",
+              "url": "https://jpgr.co.uk/pcs7096.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Two of Us (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Two_of_Us_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Two of Us (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Two_of_Us_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "note": "Playing the bass part on a six-string Telecaster.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Two of Us (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Two_of_Us_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Two of Us (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Two_of_Us_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "No bass guitar on it: Harrison covers the part on a six-string."
+    },
+    {
+      "id": "dig-a-pony",
+      "position": 2,
+      "side": "A",
+      "title": "Dig a Pony",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by John Lennon and credited to Lennon-McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Dig a Pony",
+                "url": "https://en.wikipedia.org/wiki/Dig_a_Pony",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1969-01-30",
+          "precision": "day",
+          "studio": "apple-studios",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "phil-spector",
+          "engineer": null,
+          "confidence": "documented",
+          "notes": "From the rooftop performance on the Apple building.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PXS 1 / PCS 7096",
+              "url": "https://jpgr.co.uk/pcs7096.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Dig a Pony",
+              "url": "https://en.wikipedia.org/wiki/Dig_a_Pony",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Dig a Pony",
+              "url": "https://en.wikipedia.org/wiki/Dig_a_Pony",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Dig a Pony",
+              "url": "https://en.wikipedia.org/wiki/Dig_a_Pony",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Dig a Pony",
+              "url": "https://en.wikipedia.org/wiki/Dig_a_Pony",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "billy-preston",
+          "instruments": [
+            "electric-piano"
+          ],
+          "role": "guest",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Dig a Pony",
+              "url": "https://en.wikipedia.org/wiki/Dig_a_Pony",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "across-the-universe",
+      "position": 3,
+      "side": "A",
+      "title": "Across the Universe",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by John Lennon and credited to Lennon-McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Across the Universe",
+                "url": "https://en.wikipedia.org/wiki/Across_the_Universe",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1967",
+          "end": null,
+          "precision": "year",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "One night in 1967 the phrase 'words are flowing out like endless rain into a paper cup' came to Lennon and would not leave.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Across the Universe",
+              "url": "https://en.wikipedia.org/wiki/Across_the_Universe",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-02-04",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Cut a year before the Get Back sessions and shelved.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PXS 1 / PCS 7096",
+              "url": "https://jpgr.co.uk/pcs7096.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-02-08",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PXS 1 / PCS 7096",
+              "url": "https://jpgr.co.uk/pcs7096.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1970-04-01",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "phil-spector",
+          "engineer": null,
+          "confidence": "documented",
+          "notes": "Spector slowed the tape and added orchestra and choir.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PXS 1 / PCS 7096",
+              "url": "https://jpgr.co.uk/pcs7096.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Across the Universe",
+              "url": "https://en.wikipedia.org/wiki/Across_the_Universe",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "piano"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Across the Universe",
+              "url": "https://en.wikipedia.org/wiki/Across_the_Universe",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "tambura"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Across the Universe",
+              "url": "https://en.wikipedia.org/wiki/Across_the_Universe",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "maracas"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Across the Universe",
+              "url": "https://en.wikipedia.org/wiki/Across_the_Universe",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "spector-orchestra",
+          "instruments": [
+            "violin",
+            "viola",
+            "cello",
+            "harp",
+            "trumpet",
+            "trombone",
+            "backing-vocal"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Across the Universe",
+              "url": "https://en.wikipedia.org/wiki/Across_the_Universe",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Recorded in February 1968 and left unreleased for two years - the longest a finished Beatles recording sat before coming out."
+    },
+    {
+      "id": "i-me-mine",
+      "position": 4,
+      "side": "A",
+      "title": "I Me Mine",
+      "duration": null,
+      "writing": {
+        "category": "harrison",
+        "credit": "George Harrison",
+        "shares": [
+          {
+            "person": "george-harrison",
+            "primary": true,
+            "percent": null,
+            "basis": "'Written by George Harrison'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I Me Mine",
+                "url": "https://en.wikipedia.org/wiki/I_Me_Mine",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1970-01-03",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Lennon did not attend: he had privately left the group in September and was in Denmark.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PXS 1 / PCS 7096",
+              "url": "https://jpgr.co.uk/pcs7096.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1970-04-01",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "phil-spector",
+          "engineer": null,
+          "confidence": "documented",
+          "notes": "Spector’s orchestral overdub, extending the track by nearly a minute.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PXS 1 / PCS 7096",
+              "url": "https://jpgr.co.uk/pcs7096.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "harmony-vocal",
+            "acoustic-guitar",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Me Mine",
+              "url": "https://en.wikipedia.org/wiki/I_Me_Mine",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar",
+            "hammond-organ",
+            "electric-piano"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Me Mine",
+              "url": "https://en.wikipedia.org/wiki/I_Me_Mine",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Me Mine",
+              "url": "https://en.wikipedia.org/wiki/I_Me_Mine",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "richard-hewson",
+          "instruments": [
+            "sound-effects"
+          ],
+          "role": "session",
+          "note": "Brass and string arrangements; no instrument played.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Me Mine",
+              "url": "https://en.wikipedia.org/wiki/I_Me_Mine",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "spector-orchestra",
+          "instruments": [
+            "violin",
+            "viola",
+            "cello",
+            "harp",
+            "trumpet",
+            "trombone",
+            "backing-vocal"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I Me Mine",
+              "url": "https://en.wikipedia.org/wiki/I_Me_Mine",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The last new recording the Beatles made, on 3 January 1970, and only three of them were there."
+    },
+    {
+      "id": "dig-it",
+      "position": 5,
+      "side": "A",
+      "title": "Dig It",
+      "duration": null,
+      "writing": {
+        "category": "other",
+        "credit": "Lennon-McCartney-Harrison-Starkey",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "Led the jam and sings it.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Dig It (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/Dig_It_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "Credited arranger of the improvisation.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Dig It (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/Dig_It_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "george-harrison",
+            "primary": false,
+            "percent": null,
+            "basis": "Credited arranger of the improvisation.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Dig It (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/Dig_It_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "ringo-starr",
+            "primary": false,
+            "percent": null,
+            "basis": "Credited arranger of the improvisation.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Dig It (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/Dig_It_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "The only song credited to all four Beatles, which is why its category is \"other\" rather than the partnership."
+      },
+      "recording": [
+        {
+          "date": "1969-01-26",
+          "precision": "day",
+          "studio": "apple-studios",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "phil-spector",
+          "engineer": null,
+          "confidence": "documented",
+          "notes": "An excerpt from a much longer studio jam.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PXS 1 / PCS 7096",
+              "url": "https://jpgr.co.uk/pcs7096.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "six-string-bass"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Dig It (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Dig_It_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "backing-vocal",
+            "piano"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Dig It (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Dig_It_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Dig It (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Dig_It_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Dig It (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Dig_It_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "billy-preston",
+          "instruments": [
+            "hammond-organ"
+          ],
+          "role": "guest",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Dig It (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Dig_It_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "shaker"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Dig It (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Dig_It_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "heather-mccartney",
+          "instruments": [
+            "backing-vocal"
+          ],
+          "role": "guest",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Dig It (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Dig_It_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "An improvisation, trimmed to fifty seconds."
+    },
+    {
+      "ref": "let-it-be",
+      "position": 6,
+      "side": "A",
+      "note": "The album carries Spector's remix with the January 1970 guitar solo, not the single mix."
+    },
+    {
+      "id": "maggie-mae",
+      "position": 7,
+      "side": "A",
+      "title": "Maggie Mae",
+      "duration": null,
+      "writing": {
+        "category": "cover",
+        "credit": "Traditional, arranged Lennon-McCartney-Harrison-Starkey",
+        "shares": [
+          {
+            "person": "traditional",
+            "primary": true,
+            "percent": null,
+            "basis": "A traditional Liverpool folk song in the public domain; no author known.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Maggie May (folk song)",
+                "url": "https://en.wikipedia.org/wiki/Maggie_May_(folk_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "All four were credited as arrangers of a public-domain song, which let them collect the writers' share. The arrangement credit is recorded in `credit`; the share stays with the unknown traditional author."
+      },
+      "recording": [
+        {
+          "date": "1969-01-24",
+          "precision": "day",
+          "studio": "apple-studios",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "phil-spector",
+          "engineer": null,
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PXS 1 / PCS 7096",
+              "url": "https://jpgr.co.uk/pcs7096.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Maggie May (folk song)",
+              "url": "https://en.wikipedia.org/wiki/Maggie_May_(folk_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "harmony-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Maggie May (folk song)",
+              "url": "https://en.wikipedia.org/wiki/Maggie_May_(folk_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Maggie May (folk song)",
+              "url": "https://en.wikipedia.org/wiki/Maggie_May_(folk_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Maggie May (folk song)",
+              "url": "https://en.wikipedia.org/wiki/Maggie_May_(folk_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Forty seconds of a Liverpool folk song about a prostitute robbing a homeward-bound sailor."
+    },
+    {
+      "id": "ive-got-a-feeling",
+      "position": 1,
+      "side": "B",
+      "title": "I've Got a Feeling",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "Wrote his half, I've Got a Feeling; no primary named across the whole.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I've Got a Feeling",
+                "url": "https://en.wikipedia.org/wiki/I%27ve_Got_a_Feeling",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": null,
+            "basis": "Wrote the other half, Everybody Had a Hard Year.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "I've Got a Feeling",
+                "url": "https://en.wikipedia.org/wiki/I%27ve_Got_a_Feeling",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Two unfinished songs sung simultaneously, one each. Neither is primary because neither wrote the other's half."
+      },
+      "recording": [
+        {
+          "date": "1969-01-30",
+          "precision": "day",
+          "studio": "apple-studios",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "phil-spector",
+          "engineer": null,
+          "confidence": "documented",
+          "notes": "From the rooftop performance.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PXS 1 / PCS 7096",
+              "url": "https://jpgr.co.uk/pcs7096.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I've Got a Feeling",
+              "url": "https://en.wikipedia.org/wiki/I%27ve_Got_a_Feeling",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I've Got a Feeling",
+              "url": "https://en.wikipedia.org/wiki/I%27ve_Got_a_Feeling",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "backing-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I've Got a Feeling",
+              "url": "https://en.wikipedia.org/wiki/I%27ve_Got_a_Feeling",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I've Got a Feeling",
+              "url": "https://en.wikipedia.org/wiki/I%27ve_Got_a_Feeling",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "billy-preston",
+          "instruments": [
+            "electric-piano"
+          ],
+          "role": "guest",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "I've Got a Feeling",
+              "url": "https://en.wikipedia.org/wiki/I%27ve_Got_a_Feeling",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The last genuinely collaborative Lennon-McCartney song."
+    },
+    {
+      "id": "one-after-909",
+      "position": 2,
+      "side": "B",
+      "title": "One After 909",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by John Lennon, with input from Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "One After 909",
+                "url": "https://en.wikipedia.org/wiki/One_After_909",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": null,
+            "basis": "'with input from Paul McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "One After 909",
+                "url": "https://en.wikipedia.org/wiki/One_After_909",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1960",
+          "end": null,
+          "precision": "year",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Composed 'no later than spring 1960' and 'perhaps as early as 1957'; the earlier bound is not settled, so 1960 is recorded.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "One After 909",
+              "url": "https://en.wikipedia.org/wiki/One_After_909",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1969-01-30",
+          "precision": "day",
+          "studio": "apple-studios",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "phil-spector",
+          "engineer": null,
+          "confidence": "documented",
+          "notes": "From the rooftop performance.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PXS 1 / PCS 7096",
+              "url": "https://jpgr.co.uk/pcs7096.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "rhythm-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "One After 909",
+              "url": "https://en.wikipedia.org/wiki/One_After_909",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "backing-vocal",
+            "bass-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "One After 909",
+              "url": "https://en.wikipedia.org/wiki/One_After_909",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "One After 909",
+              "url": "https://en.wikipedia.org/wiki/One_After_909",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "One After 909",
+              "url": "https://en.wikipedia.org/wiki/One_After_909",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "billy-preston",
+          "instruments": [
+            "electric-piano"
+          ],
+          "role": "guest",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "One After 909",
+              "url": "https://en.wikipedia.org/wiki/One_After_909",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Written around 1960 and attempted at EMI in 1963 without success. Ten years from writing to release."
+    },
+    {
+      "id": "the-long-and-winding-road",
+      "position": 3,
+      "side": "B",
+      "title": "The Long and Winding Road",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'Paul McCartney, credited to Lennon-McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Long and Winding Road",
+                "url": "https://en.wikipedia.org/wiki/The_Long_and_Winding_Road",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1969-01-26",
+          "precision": "day",
+          "studio": "apple-studios",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "phil-spector",
+          "engineer": null,
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PXS 1 / PCS 7096",
+              "url": "https://jpgr.co.uk/pcs7096.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1970-04-01",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "phil-spector",
+          "engineer": null,
+          "confidence": "documented",
+          "notes": "Spector added orchestra, harp and a fourteen-voice female choir without consulting McCartney.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PXS 1 / PCS 7096",
+              "url": "https://jpgr.co.uk/pcs7096.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "piano"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Long and Winding Road",
+              "url": "https://en.wikipedia.org/wiki/The_Long_and_Winding_Road",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "six-string-bass"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Long and Winding Road",
+              "url": "https://en.wikipedia.org/wiki/The_Long_and_Winding_Road",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Long and Winding Road",
+              "url": "https://en.wikipedia.org/wiki/The_Long_and_Winding_Road",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Long and Winding Road",
+              "url": "https://en.wikipedia.org/wiki/The_Long_and_Winding_Road",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "billy-preston",
+          "instruments": [
+            "electric-piano"
+          ],
+          "role": "guest",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Long and Winding Road",
+              "url": "https://en.wikipedia.org/wiki/The_Long_and_Winding_Road",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "richard-hewson",
+          "instruments": [
+            "sound-effects"
+          ],
+          "role": "session",
+          "note": "Orchestral arrangement; no instrument played.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Long and Winding Road",
+              "url": "https://en.wikipedia.org/wiki/The_Long_and_Winding_Road",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-barham",
+          "instruments": [
+            "sound-effects"
+          ],
+          "role": "session",
+          "note": "Choral arrangement; no instrument played.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Long and Winding Road",
+              "url": "https://en.wikipedia.org/wiki/The_Long_and_Winding_Road",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "spector-orchestra",
+          "instruments": [
+            "violin",
+            "viola",
+            "cello",
+            "harp",
+            "trumpet",
+            "trombone",
+            "backing-vocal"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Long and Winding Road",
+              "url": "https://en.wikipedia.org/wiki/The_Long_and_Winding_Road",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The overdub McCartney objected to in writing: 'I would never have female voices on a Beatles record.' He demanded the harp go and the rest be cut back, ending the letter 'Don't ever do it again.'"
+    },
+    {
+      "id": "for-you-blue",
+      "position": 4,
+      "side": "B",
+      "title": "For You Blue",
+      "duration": null,
+      "writing": {
+        "category": "harrison",
+        "credit": "George Harrison",
+        "shares": [
+          {
+            "person": "george-harrison",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by George Harrison'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "For You Blue",
+                "url": "https://en.wikipedia.org/wiki/For_You_Blue",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1969-01-25",
+          "precision": "day",
+          "studio": "apple-studios",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "phil-spector",
+          "engineer": null,
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PXS 1 / PCS 7096",
+              "url": "https://jpgr.co.uk/pcs7096.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "For You Blue",
+              "url": "https://en.wikipedia.org/wiki/For_You_Blue",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lap-steel-guitar"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "For You Blue",
+              "url": "https://en.wikipedia.org/wiki/For_You_Blue",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "piano"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "For You Blue",
+              "url": "https://en.wikipedia.org/wiki/For_You_Blue",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "For You Blue",
+              "url": "https://en.wikipedia.org/wiki/For_You_Blue",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "ref": "get-back",
+      "position": 5,
+      "side": "B",
+      "note": "The album version, ending with Lennon's rooftop sign-off rather than the single's coda edit."
+    }
+  ]
+}

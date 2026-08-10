@@ -430,5 +430,13 @@
   "zill": {
     "name": "Zill",
     "family": "percussion"
+  },
+  "lap-steel-guitar": {
+    "name": "Lap steel guitar",
+    "family": "guitar"
+  },
+  "tom-tom": {
+    "name": "Tom-tom",
+    "family": "percussion"
   }
 }

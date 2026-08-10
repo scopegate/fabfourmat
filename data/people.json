@@ -931,5 +931,37 @@
     "beatle": false,
     "type": "ensemble",
     "note": "Three uncredited trumpeters alongside David Mason on It's All Too Much."
+  },
+  "phil-spector": {
+    "name": "Phil Spector",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Reproduced the Let It Be tapes in 1970, adding orchestra and choir to several tracks."
+  },
+  "richard-hewson": {
+    "name": "Richard Hewson",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "john-barham": {
+    "name": "John Barham",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "heather-mccartney": {
+    "name": "Heather McCartney",
+    "beatle": false,
+    "pronouns": "she/her"
+  },
+  "traditional": {
+    "name": "Traditional (author unknown)",
+    "beatle": false,
+    "note": "Stands in for public-domain material with no known author, so a share can still be recorded honestly rather than left blank."
+  },
+  "spector-orchestra": {
+    "name": "Orchestra and choir (uncredited)",
+    "beatle": false,
+    "type": "ensemble",
+    "note": "Eighteen violins, four violas, four cellos, harp, three trumpets, three trombones, two guitars and fourteen female voices, overdubbed under Phil Spector in April 1970. Individual players not named."
   }
 }
