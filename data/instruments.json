@@ -442,5 +442,13 @@
   "anvil": {
     "name": "Anvil",
     "family": "percussion"
+  },
+  "penny-whistle": {
+    "name": "Penny whistle",
+    "family": "woodwind"
+  },
+  "jews-harp": {
+    "name": "Jew's harp",
+    "family": "other"
   }
 }

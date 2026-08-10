@@ -969,5 +969,36 @@
     "beatle": false,
     "type": "ensemble",
     "note": "Twelve violins, four violas, four cellos and a string bass on Something, plus the strings and brass across the side-two medley. Individual players not named in the sources consulted."
+  },
+  "elgar-howarth": {
+    "name": "Elgar Howarth",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "roy-copestake": {
+    "name": "Roy Copestake",
+    "beatle": false
+  },
+  "john-wilbraham": {
+    "name": "John Wilbraham",
+    "beatle": false
+  },
+  "christopher-taylor": {
+    "name": "Christopher Taylor",
+    "beatle": false
+  },
+  "richard-taylor": {
+    "name": "Richard Taylor",
+    "beatle": false
+  },
+  "jack-ellory": {
+    "name": "Jack Ellory",
+    "beatle": false
+  },
+  "blue-jay-way-cello": {
+    "name": "Cellist (unnamed)",
+    "beatle": false,
+    "type": "ensemble",
+    "note": "The cellist on Blue Jay Way is not named in the source consulted."
   }
 }
