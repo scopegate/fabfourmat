@@ -370,5 +370,21 @@
   "bass-drum": {
     "name": "Bass drum",
     "family": "percussion"
+  },
+  "finger-snaps": {
+    "name": "Finger snaps",
+    "family": "percussion"
+  },
+  "clavichord": {
+    "name": "Clavichord",
+    "family": "keyboard"
+  },
+  "shaker": {
+    "name": "Shaker",
+    "family": "percussion"
+  },
+  "yawn": {
+    "name": "Yawn",
+    "family": "vocal"
   }
 }

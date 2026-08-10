@@ -595,5 +595,47 @@
     "name": "Voni Morrison",
     "beatle": false,
     "pronouns": "she/her"
+  },
+  "alan-civil": {
+    "name": "Alan Civil",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Principal horn of the Philharmonia."
+  },
+  "anil-bhagwat": {
+    "name": "Anil Bhagwat",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "asian-music-circle": {
+    "name": "Asian Music Circle musicians (unnamed)",
+    "beatle": false,
+    "type": "ensemble",
+    "note": "Sitar and tambura players on Love You To, not named in the source consulted."
+  },
+  "eddie-thornton": {
+    "name": "Eddie Thornton",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "ian-hamer": {
+    "name": "Ian Hamer",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "les-condon": {
+    "name": "Les Condon",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "alan-branscombe": {
+    "name": "Alan Branscombe",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "peter-coe": {
+    "name": "Peter Coe",
+    "beatle": false,
+    "pronouns": "he/him"
   }
 }
