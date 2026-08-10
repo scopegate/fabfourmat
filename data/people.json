@@ -186,7 +186,8 @@
   "pattie-boyd": {
     "name": "Pattie Boyd",
     "beatle": false,
-    "pronouns": "she/her"
+    "pronouns": "she/her",
+    "note": "Credited as Pattie Harrison on the White Album."
   },
   "marianne-faithfull": {
     "name": "Marianne Faithfull",
@@ -713,7 +714,8 @@
   },
   "reginald-kilbey": {
     "name": "Reginald Kilbey",
-    "beatle": false
+    "beatle": false,
+    "note": "Spelled Kilby in the White Album credits."
   },
   "allen-ford": {
     "name": "Allen Ford",
@@ -774,5 +776,150 @@
     "beatle": false,
     "type": "ensemble",
     "note": "The orchestral crescendo on A Day in the Life. McCartney wanted ninety players; forty were booked and overdubbed several times. Individually named in the source but not entered here."
+  },
+  "yoko-ono": {
+    "name": "Yoko Ono",
+    "beatle": false,
+    "pronouns": "she/her"
+  },
+  "jackie-lomax": {
+    "name": "Jackie Lomax",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "john-mccartney": {
+    "name": "John McCartney",
+    "beatle": false,
+    "note": "Credited on Dear Prudence; a relative of Paul McCartney."
+  },
+  "maureen-starkey": {
+    "name": "Maureen Starkey",
+    "beatle": false,
+    "pronouns": "she/her"
+  },
+  "jack-fallon": {
+    "name": "Jack Fallon",
+    "beatle": false,
+    "pronouns": "he/him"
+  },
+  "chris-thomas": {
+    "name": "Chris Thomas",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Produced several White Album sessions in George Martin's absence, and plays on four tracks."
+  },
+  "barry-sheffield": {
+    "name": "Barry Sheffield",
+    "beatle": false,
+    "pronouns": "he/him",
+    "note": "Engineer at Trident."
+  },
+  "ted-barker": {
+    "name": "Ted Barker",
+    "beatle": false
+  },
+  "henry-datyner": {
+    "name": "Henry Datyner",
+    "beatle": false
+  },
+  "eric-bowie": {
+    "name": "Eric Bowie",
+    "beatle": false
+  },
+  "norman-lederman": {
+    "name": "Norman Lederman",
+    "beatle": false
+  },
+  "ronald-thomas": {
+    "name": "Ronald Thomas",
+    "beatle": false
+  },
+  "bernard-miller": {
+    "name": "Bernard Miller",
+    "beatle": false
+  },
+  "dennis-mcconnell": {
+    "name": "Dennis McConnell",
+    "beatle": false
+  },
+  "lou-soufier": {
+    "name": "Lou Soufier",
+    "beatle": false
+  },
+  "les-maddox": {
+    "name": "Les Maddox",
+    "beatle": false
+  },
+  "frederick-alexander": {
+    "name": "Frederick Alexander",
+    "beatle": false
+  },
+  "dennis-walton": {
+    "name": "Dennis Walton",
+    "beatle": false
+  },
+  "ronald-chamberlain": {
+    "name": "Ronald Chamberlain",
+    "beatle": false
+  },
+  "jim-chest": {
+    "name": "Jim Chest",
+    "beatle": false
+  },
+  "rex-morris": {
+    "name": "Rex Morris",
+    "beatle": false
+  },
+  "raymond-newman": {
+    "name": "Raymond Newman",
+    "beatle": false
+  },
+  "david-smith": {
+    "name": "David Smith",
+    "beatle": false
+  },
+  "art-ellefson": {
+    "name": "Art Ellefson",
+    "beatle": false
+  },
+  "danny-moss": {
+    "name": "Danny Moss",
+    "beatle": false
+  },
+  "derek-collins": {
+    "name": "Derek Collins",
+    "beatle": false
+  },
+  "ronnie-ross": {
+    "name": "Ronnie Ross",
+    "beatle": false
+  },
+  "bernard-george": {
+    "name": "Bernard George",
+    "beatle": false
+  },
+  "alf-reece": {
+    "name": "Alf Reece",
+    "beatle": false
+  },
+  "stanley-reynolds": {
+    "name": "Stanley Reynolds",
+    "beatle": false
+  },
+  "ronnie-hughes": {
+    "name": "Ronnie Hughes",
+    "beatle": false
+  },
+  "chris-shepard": {
+    "name": "Chris Shepard",
+    "beatle": false
+  },
+  "keith-cummings": {
+    "name": "Keith Cummings",
+    "beatle": false
+  },
+  "henry-myerscough": {
+    "name": "Henry Myerscough",
+    "beatle": false
   }
 }

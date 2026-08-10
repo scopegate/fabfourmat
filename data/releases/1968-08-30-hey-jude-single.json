@@ -247,6 +247,58 @@
       },
       "recording": [
         {
+          "date": "1968-05-30",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-18",
+          "producer": "george-martin",
+          "engineer": "geoff-emerick",
+          "confidence": "documented",
+          "notes": "The slow original, the first thing recorded for the White Album. Take 18 ran past ten minutes; its final six minutes became the raw material for Revolution 9.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Revolution (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Revolution_(Beatles_song)",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-06-21",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "geoff-emerick",
+          "confidence": "documented",
+          "notes": "Revolution 1 completed.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Revolution (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Revolution_(Beatles_song)",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
           "date": "1968-07-10",
           "precision": "day",
           "studio": "emi-abbey-road",
@@ -343,7 +395,8 @@
               "url": "https://en.wikipedia.org/wiki/Revolution_(Beatles_song)",
               "accessed": "2026-08-09"
             }
-          ]
+          ],
+          "master": "1968-07-10"
         },
         {
           "person": "paul-mccartney",
@@ -360,7 +413,8 @@
               "url": "https://en.wikipedia.org/wiki/Revolution_(Beatles_song)",
               "accessed": "2026-08-09"
             }
-          ]
+          ],
+          "master": "1968-07-10"
         },
         {
           "person": "george-harrison",
@@ -376,7 +430,8 @@
               "url": "https://en.wikipedia.org/wiki/Revolution_(Beatles_song)",
               "accessed": "2026-08-09"
             }
-          ]
+          ],
+          "master": "1968-07-10"
         },
         {
           "person": "ringo-starr",
@@ -392,7 +447,8 @@
               "url": "https://en.wikipedia.org/wiki/Revolution_(Beatles_song)",
               "accessed": "2026-08-09"
             }
-          ]
+          ],
+          "master": "1968-07-10"
         },
         {
           "person": "nicky-hopkins",
@@ -408,10 +464,132 @@
               "url": "https://en.wikipedia.org/wiki/Revolution_(Beatles_song)",
               "accessed": "2026-08-09"
             }
+          ],
+          "master": "1968-07-10"
+        },
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar",
+            "lead-guitar"
+          ],
+          "master": "1968-05-30",
+          "note": "Sang the vocal lying on his back on the studio floor.",
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "piano",
+            "hammond-organ",
+            "backing-vocal"
+          ],
+          "master": "1968-05-30",
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar",
+            "backing-vocal"
+          ],
+          "master": "1968-05-30",
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "master": "1968-05-30",
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
           ]
         }
       ],
-      "notes": "The distorted guitar sound comes from overloading the mixing desk preamps."
+      "notes": "Two released masters of one composition. The slow Revolution 1 was recorded first and released second, on the White Album; the fast remake was cut in July because Lennon thought the original too sluggish for a single, and reached the shops first as the B-side of Hey Jude.",
+      "masters": [
+        {
+          "id": "1968-05-30",
+          "label": "Revolution 1",
+          "sessions": [
+            "1968-05-30",
+            "1968-06-21"
+          ],
+          "usedOn": [
+            "the-beatles"
+          ],
+          "notes": "The slower original, released on the White Album five months after the faster remake reached the shops as a B-side.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Revolution (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Revolution_(Beatles_song)",
+              "accessed": "2026-08-09"
+            },
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "id": "1968-07-10",
+          "label": "Single version",
+          "sessions": [
+            "1968-07-10",
+            "1968-07-11",
+            "1968-07-13",
+            "1968-07-15"
+          ],
+          "usedOn": [
+            "hey-jude-single"
+          ],
+          "notes": "The fast remake, cut because Lennon thought the original too sluggish for a single.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "Revolution (Beatles song)",
+              "url": "https://en.wikipedia.org/wiki/Revolution_(Beatles_song)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

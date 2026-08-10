@@ -406,5 +406,25 @@
   "pianet": {
     "name": "Pianet",
     "family": "keyboard"
+  },
+  "stumpf-fiddle": {
+    "name": "Stumpf fiddle",
+    "family": "other"
+  },
+  "recorder": {
+    "name": "Recorder",
+    "family": "woodwind"
+  },
+  "castanets": {
+    "name": "Castanets",
+    "family": "percussion"
+  },
+  "cymbals": {
+    "name": "Cymbals",
+    "family": "percussion"
+  },
+  "vocal-bass": {
+    "name": "Vocal bass",
+    "family": "vocal"
   }
 }

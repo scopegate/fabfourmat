@@ -1,0 +1,5146 @@
+{
+  "id": "the-beatles",
+  "title": "The Beatles",
+  "type": "album",
+  "market": "UK",
+  "releaseDate": {
+    "value": "1968-11-22",
+    "precision": "day",
+    "confidence": "documented",
+    "cite": [
+      {
+        "source": "jpgr",
+        "locator": "PMC 7067/8 / PCS 7067/8",
+        "url": "https://jpgr.co.uk/pcs7067.html",
+        "accessed": "2026-08-09"
+      },
+      {
+        "source": "wikipedia",
+        "locator": "The Beatles (album)",
+        "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "label": "Parlophone",
+  "catalogueNumber": "PMC 7067/8",
+  "catalogueNumbers": {
+    "mono": "PMC 7067/8",
+    "stereo": "PCS 7067/8"
+  },
+  "producer": "george-martin",
+  "artwork": {
+    "file": "assets/artwork/albums/1968-11-white-album.jpeg",
+    "credit": "Richard Hamilton",
+    "date": null,
+    "description": "Plain white sleeve with the band name blind-embossed and a stamped serial number.",
+    "sourceUrl": null,
+    "rights": "cover art, low-res, editorial use",
+    "note": null
+  },
+  "notes": "Thirty tracks, and the point where the group stops recording as a band. Six tracks have one Beatle on them and several more have two. Starr quit during the sessions for Back in the U.S.S.R. and the other three shared the drumming. Revolution 1 is a ref: it is the same composition as the single, released three months later in its slower original form.",
+  "tracks": [
+    {
+      "id": "back-in-the-ussr",
+      "position": 1,
+      "side": "A",
+      "title": "Back in the U.S.S.R.",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'McCartney wrote Back in the U.S.S.R. as a parody of Chuck Berry's song'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-08-22",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Starr walked out of the group during this session and was away a fortnight.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-08-23",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "bass-guitar",
+            "lead-guitar",
+            "drums",
+            "backing-vocal",
+            "handclaps"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar",
+            "lead-guitar",
+            "piano",
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "bass-guitar",
+            "lead-guitar",
+            "drums",
+            "backing-vocal",
+            "handclaps"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "No Starr: he had quit, and the other three shared the drumming between them."
+    },
+    {
+      "id": "dear-prudence",
+      "position": 2,
+      "side": "A",
+      "title": "Dear Prudence",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'Lennon wrote the track about Mia Farrow's sister Prudence Farrow'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1968-02",
+          "end": "1968-04",
+          "precision": "month",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Written in Rishikesh during the group's stay with the Maharishi, February to April 1968. Prudence Farrow had been meditating in her chalet for days and would not come out.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-08-28",
+          "precision": "day",
+          "studio": "trident",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "barry-sheffield",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "piano",
+            "drums",
+            "backing-vocal"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar",
+            "backing-vocal"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "mal-evans",
+          "instruments": [
+            "backing-vocal",
+            "handclaps"
+          ],
+          "role": "guest",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "jackie-lomax",
+          "instruments": [
+            "backing-vocal",
+            "handclaps"
+          ],
+          "role": "guest",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-mccartney",
+          "instruments": [
+            "backing-vocal",
+            "handclaps"
+          ],
+          "role": "guest",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Still no Starr; McCartney drums."
+    },
+    {
+      "id": "glass-onion",
+      "position": 3,
+      "side": "A",
+      "title": "Glass Onion",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'Lennon deliberately wrote the lyrics to mock fans who claimed to find hidden messages'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "A deliberate joke at the expense of listeners hunting for meaning, stuffed with references to earlier songs."
+      },
+      "recording": [
+        {
+          "date": "1968-09-11",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-09-16",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-10-10",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Martin’s string arrangement.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "recorder"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "tambourine"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "henry-datyner",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "eric-bowie",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "norman-lederman",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ronald-thomas",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "john-underwood",
+          "instruments": [
+            "viola"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "keith-cummings",
+          "instruments": [
+            "viola"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "reginald-kilbey",
+          "instruments": [
+            "cello"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "eldon-fox",
+          "instruments": [
+            "cello"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "ob-la-di-ob-la-da",
+      "position": 4,
+      "side": "A",
+      "title": "Ob-La-Di, Ob-La-Da",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'McCartney wrote Ob-La-Di, Ob-La-Da as a pastiche of ska music'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-07-03",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-07-15",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "remake",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Remade twice across a fortnight; the sessions became notorious for tedium.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "piano",
+            "backing-vocal"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar",
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "acoustic-guitar",
+            "backing-vocal"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "bongos"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "wild-honey-pie",
+      "position": 5,
+      "side": "A",
+      "title": "Wild Honey Pie",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'Paul McCartney, credited to Lennon-McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Wild Honey Pie",
+                "url": "https://en.wikipedia.org/wiki/Wild_Honey_Pie",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-08-20",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Improvised alone at the end of a session.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar",
+            "bass-drum",
+            "harpsichord"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "McCartney alone, in one pass. Kept on the album because Pattie Harrison liked it."
+    },
+    {
+      "id": "the-continuing-story-of-bungalow-bill",
+      "position": 6,
+      "side": "A",
+      "title": "The Continuing Story of Bungalow Bill",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'Written by Lennon after an American visitor to Rishikesh left for a few weeks'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1968-02",
+          "end": "1968-04",
+          "precision": "month",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Written in Rishikesh during the group's stay with the Maharishi, February to April 1968. The visitor had gone tiger hunting.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-10-08",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar",
+            "organ"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "piano",
+            "backing-vocal"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "acoustic-guitar",
+            "backing-vocal"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "tambourine"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "yoko-ono",
+          "instruments": [
+            "lead-vocal",
+            "backing-vocal",
+            "handclaps"
+          ],
+          "role": "guest",
+          "note": "Sings one line - the only lead vocal by a woman on a Beatles record.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "maureen-starkey",
+          "instruments": [
+            "backing-vocal"
+          ],
+          "role": "guest",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "chris-thomas",
+          "instruments": [
+            "mellotron"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "chris-shepard",
+          "instruments": [
+            "stumpf-fiddle"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Yoko Ono sings a line, the only woman to take a lead vocal on a Beatles track."
+    },
+    {
+      "id": "while-my-guitar-gently-weeps",
+      "position": 7,
+      "side": "A",
+      "title": "While My Guitar Gently Weeps",
+      "duration": null,
+      "writing": {
+        "category": "harrison",
+        "credit": "George Harrison",
+        "shares": [
+          {
+            "person": "george-harrison",
+            "primary": true,
+            "percent": null,
+            "basis": "'Written by Harrison during a visit he made to his parents' home'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-07-25",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "A first version, Harrison alone with an acoustic guitar.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-08-16",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "remake",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-09-03",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "remake",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-09-06",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Clapton overdubbed the solo, brought in by Harrison to make the others behave.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "piano",
+            "organ",
+            "backing-vocal"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar",
+            "organ"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "tambourine",
+            "castanets"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "eric-clapton",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "role": "guest",
+          "note": "Plays the solo.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The first outside musician to play a lead part on a Beatles track."
+    },
+    {
+      "id": "happiness-is-a-warm-gun",
+      "position": 8,
+      "side": "A",
+      "title": "Happiness Is a Warm Gun",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'Evolved out of several song fragments that Lennon compiled into one piece'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Three unfinished fragments welded together, which is why the metre changes so often."
+      },
+      "recording": [
+        {
+          "date": "1968-09-23",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-70",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Seventy takes across three days.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-09-25",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "organ",
+            "backing-vocal"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar",
+            "backing-vocal"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "tambourine"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "All four named it their favourite track on the album."
+    },
+    {
+      "id": "martha-my-dear",
+      "position": 1,
+      "side": "B",
+      "title": "Martha My Dear",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'McCartney got the title of Martha My Dear from his Old English Sheepdog'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-10-04",
+          "precision": "day",
+          "studio": "trident",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-10-05",
+          "precision": "day",
+          "studio": "trident",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "piano",
+            "bass-guitar",
+            "lead-guitar",
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "sound-effects"
+          ],
+          "role": "producer",
+          "note": "Wrote and conducted the brass and string arrangement; no instrument played.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "bernard-miller",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "dennis-mcconnell",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "lou-soufier",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "les-maddox",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "leo-birnbaum",
+          "instruments": [
+            "viola"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "henry-myerscough",
+          "instruments": [
+            "viola"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "reginald-kilbey",
+          "instruments": [
+            "cello"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "frederick-alexander",
+          "instruments": [
+            "cello"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "leon-calvert",
+          "instruments": [
+            "trumpet",
+            "flugelhorn"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "stanley-reynolds",
+          "instruments": [
+            "trumpet"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ronnie-hughes",
+          "instruments": [
+            "trumpet"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ted-barker",
+          "instruments": [
+            "trombone"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "tony-tunstall",
+          "instruments": [
+            "french-horn"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "alf-reece",
+          "instruments": [
+            "tuba"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "McCartney alone among the Beatles, with fourteen session players."
+    },
+    {
+      "id": "im-so-tired",
+      "position": 2,
+      "side": "B",
+      "title": "I'm So Tired",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'Written in India when Lennon was having difficulty sleeping'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1968-02",
+          "end": "1968-04",
+          "precision": "month",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Written in Rishikesh during the group's stay with the Maharishi, February to April 1968.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-10-08",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar",
+            "organ"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "electric-piano",
+            "backing-vocal"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "blackbird",
+      "position": 3,
+      "side": "B",
+      "title": "Blackbird",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'It was written by Paul McCartney and credited to Lennon-McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Blackbird (Beatles song)",
+                "url": "https://en.wikipedia.org/wiki/Blackbird_(Beatles_song)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Written in Scotland, prompted by the civil rights struggle in the American South."
+      },
+      "recording": [
+        {
+          "date": "1968-06-11",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar",
+            "percussion"
+          ],
+          "note": "The tapping is his own foot.",
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "McCartney alone, with a recording of a blackbird."
+    },
+    {
+      "id": "piggies",
+      "position": 4,
+      "side": "B",
+      "title": "Piggies",
+      "duration": null,
+      "writing": {
+        "category": "harrison",
+        "credit": "George Harrison",
+        "shares": [
+          {
+            "person": "george-harrison",
+            "primary": true,
+            "percent": null,
+            "basis": "'Harrison wrote Piggies as an attack on greed and materialism in modern society'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-09-19",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-09-20",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-10-10",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Strings.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "sound-effects"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "tambourine"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "chris-thomas",
+          "instruments": [
+            "harpsichord"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "henry-datyner",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "eric-bowie",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "norman-lederman",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ronald-thomas",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "rocky-raccoon",
+      "position": 5,
+      "side": "B",
+      "title": "Rocky Raccoon",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'primarily written by Paul McCartney, although credited to the Lennon-McCartney partnership'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Rocky Raccoon",
+                "url": "https://en.wikipedia.org/wiki/Rocky_Raccoon",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": null,
+            "basis": "Contributed during the jam it grew out of.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Rocky Raccoon",
+                "url": "https://en.wikipedia.org/wiki/Rocky_Raccoon",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1968-02",
+          "end": "1968-04",
+          "precision": "month",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Written in Rishikesh during the group's stay with the Maharishi, February to April 1968. Grew out of a jam with Lennon and Donovan.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": "Donovan also contributed during the jam, but no source specifies what, so he is not listed as a sharer."
+      },
+      "recording": [
+        {
+          "date": "1968-08-15",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "harmonica",
+            "bass-guitar",
+            "harmonium"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "piano"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "dont-pass-me-by",
+      "position": 6,
+      "side": "B",
+      "title": "Don't Pass Me By",
+      "duration": null,
+      "writing": {
+        "category": "starkey",
+        "credit": "Richard Starkey",
+        "shares": [
+          {
+            "person": "ringo-starr",
+            "primary": true,
+            "percent": null,
+            "basis": "'Starr's first solo composition for the band'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1963",
+          "end": null,
+          "precision": "year",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Starr had been offering it to the group since 1963; it took five years to get recorded.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-06-05",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-06-06",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-07-12",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-07-22",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Jack Fallon’s fiddle.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "piano"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "lead-vocal",
+            "drums",
+            "piano",
+            "sleigh-bells"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "jack-fallon",
+          "instruments": [
+            "violin"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The first Beatles song written by Starr alone, and the only one credited to Richard Starkey by himself."
+    },
+    {
+      "id": "why-dont-we-do-it-in-the-road",
+      "position": 7,
+      "side": "B",
+      "title": "Why Don't We Do It in the Road?",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'McCartney wrote Why Don't We Do It in the Road? in India after he saw two monkeys'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1968-02",
+          "end": "1968-04",
+          "precision": "month",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Written in Rishikesh during the group's stay with the Maharishi, February to April 1968. Prompted by the sight of two monkeys mating in the street.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-10-09",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-10-10",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar",
+            "bass-guitar",
+            "piano",
+            "handclaps"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "handclaps"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "McCartney and Starr only. Lennon was reportedly hurt at not being asked."
+    },
+    {
+      "id": "i-will",
+      "position": 8,
+      "side": "B",
+      "title": "I Will",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'McCartney wrote and sang I Will, with Lennon and Starr accompanying on percussion'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1968-02",
+          "end": "1968-04",
+          "precision": "month",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Written in Rishikesh during the group's stay with the Maharishi, February to April 1968.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-09-16",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-67",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Sixty-seven takes.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-09-17",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "percussion"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar",
+            "vocal-bass"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "maracas",
+            "cymbals"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "julia",
+      "position": 9,
+      "side": "B",
+      "title": "Julia",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'Features Lennon on solo acoustic guitar... a tribute to his mother, Julia Lennon'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1968-02",
+          "end": "1968-04",
+          "precision": "month",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Written in Rishikesh during the group's stay with the Maharishi, February to April 1968.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": "About his mother, who died when he was seventeen, with lines borrowed from Yoko Ono."
+      },
+      "recording": [
+        {
+          "date": "1968-10-13",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Lennon alone - the only solo Lennon recording on a Beatles record."
+    },
+    {
+      "id": "birthday",
+      "position": 1,
+      "side": "C",
+      "title": "Birthday",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": false,
+            "percent": 50,
+            "basis": "McCartney: the authorship was '50-50 John and me, made up on the spot'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          },
+          {
+            "person": "john-lennon",
+            "primary": false,
+            "percent": 50,
+            "basis": "McCartney: the authorship was '50-50 John and me, made up on the spot'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1968-09-18",
+          "end": null,
+          "precision": "day",
+          "circa": false,
+          "confidence": "reported",
+          "notes": "Written on the spot in the studio on the day it was recorded.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": "One of only two songs in the catalogue where a source states an actual 50/50 split rather than describing the contributions."
+      },
+      "recording": [
+        {
+          "date": "1968-09-18",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Written and recorded in one evening, with a break to watch The Girl Can't Help It on television.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar",
+            "handclaps"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "bass-guitar",
+            "piano",
+            "handclaps"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar",
+            "handclaps"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "handclaps"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "yoko-ono",
+          "instruments": [
+            "backing-vocal"
+          ],
+          "role": "guest",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "pattie-boyd",
+          "instruments": [
+            "backing-vocal"
+          ],
+          "role": "guest",
+          "note": "Credited as Pattie Harrison.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "mal-evans",
+          "instruments": [
+            "handclaps"
+          ],
+          "role": "guest",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Written and recorded the same evening."
+    },
+    {
+      "id": "yer-blues",
+      "position": 2,
+      "side": "C",
+      "title": "Yer Blues",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'Lennon wrote Yer Blues in India'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1968-02",
+          "end": "1968-04",
+          "precision": "month",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Written in Rishikesh during the group's stay with the Maharishi, February to April 1968.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-08-13",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Cut in a room next to the control room barely bigger than a cupboard.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-08-14",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "mother-natures-son",
+      "position": 3,
+      "side": "C",
+      "title": "Mother Nature's Son",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'McCartney wrote Mother Nature's Son in India, and worked on it in isolation'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1968-02",
+          "end": "1968-04",
+          "precision": "month",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Written in Rishikesh during the group's stay with the Maharishi, February to April 1968.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-08-09",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-08-20",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Brass overdubbed late at night.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar",
+            "bass-drum",
+            "timpani"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "sound-effects"
+          ],
+          "role": "producer",
+          "note": "Arranged the brass; no instrument played.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "McCartney alone again; Lennon and Starr reportedly walked in during the session and the atmosphere curdled."
+    },
+    {
+      "id": "everybodys-got-something-to-hide-except-me-and-my-monkey",
+      "position": 4,
+      "side": "C",
+      "title": "Everybody's Got Something to Hide Except Me and My Monkey",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'written by John Lennon and credited to Lennon-McCartney'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Everybody's Got Something to Hide Except Me and My Monkey",
+                "url": "https://en.wikipedia.org/wiki/Everybody%27s_Got_Something_to_Hide_Except_Me_and_My_Monkey",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1968-02",
+          "end": "1968-04",
+          "precision": "month",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Written in Rishikesh during the group's stay with the Maharishi, February to April 1968.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-06-27",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-07-01",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "backing-vocal",
+            "handclaps"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar",
+            "backing-vocal"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "handclaps"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "sexy-sadie",
+      "position": 5,
+      "side": "C",
+      "title": "Sexy Sadie",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'Written as Maharishi by Lennon shortly after he decided to leave Rishikesh'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1968-02",
+          "end": "1968-04",
+          "precision": "month",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "Written in Rishikesh during the group's stay with the Maharishi, February to April 1968. Written in anger on leaving.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": "Originally titled Maharishi; Harrison persuaded Lennon to change it."
+      },
+      "recording": [
+        {
+          "date": "1968-07-19",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-07-24",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "remake",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-08-13",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "remake",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-08-21",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "piano",
+            "backing-vocal"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar",
+            "backing-vocal"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "tambourine"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "helter-skelter",
+      "position": 6,
+      "side": "C",
+      "title": "Helter Skelter",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'Written by McCartney and was initially recorded in July as a blues number'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Written after McCartney read the Who describe one of their singles as the loudest, rawest thing ever made, and decided to go further."
+      },
+      "recording": [
+        {
+          "date": "1968-07-18",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "A slow blues, one take running past twenty-seven minutes.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-09-09",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "remake",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-09-10",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "bass-guitar",
+            "saxophone",
+            "backing-vocal"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar",
+            "backing-vocal"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "mal-evans",
+          "instruments": [
+            "trumpet"
+          ],
+          "role": "guest",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "Starr’s shout at the end - \"I’ve got blisters on my fingers!\" - is on the released take."
+    },
+    {
+      "id": "long-long-long",
+      "position": 7,
+      "side": "C",
+      "title": "Long, Long, Long",
+      "duration": null,
+      "writing": {
+        "category": "harrison",
+        "credit": "George Harrison",
+        "shares": [
+          {
+            "person": "george-harrison",
+            "primary": true,
+            "percent": null,
+            "basis": "'Harrison's Long, Long, Long'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "The chord progression is lifted from Bob Dylan’s Sad Eyed Lady of the Lowlands, by Harrison’s own account."
+      },
+      "recording": [
+        {
+          "date": "1968-10-07",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": "1-67",
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-10-08",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-10-09",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "organ",
+            "backing-vocal"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "chris-thomas",
+          "instruments": [
+            "piano"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The rattle at the end is a wine bottle vibrating on a Leslie speaker cabinet, kept because it happened."
+    },
+    {
+      "ref": "revolution",
+      "position": 1,
+      "side": "D",
+      "note": "The album carries Revolution 1, the slower original recorded in May 1968 - not the faster remake issued on the Hey Jude single three months earlier."
+    },
+    {
+      "id": "honey-pie",
+      "position": 2,
+      "side": "D",
+      "title": "Honey Pie",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "paul-mccartney",
+            "primary": true,
+            "percent": null,
+            "basis": "'McCartney wrote Honey Pie as a pastiche of the 1920s flapper dance style'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-10-01",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-10-04",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "lead-vocal",
+            "piano",
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "sound-effects"
+          ],
+          "role": "producer",
+          "note": "Wrote the saxophone and clarinet arrangement; no instrument played.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "dennis-walton",
+          "instruments": [
+            "saxophone"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ronald-chamberlain",
+          "instruments": [
+            "saxophone"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "jim-chest",
+          "instruments": [
+            "saxophone"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "rex-morris",
+          "instruments": [
+            "saxophone"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "harry-klein",
+          "instruments": [
+            "saxophone"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "raymond-newman",
+          "instruments": [
+            "clarinet"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "david-smith",
+          "instruments": [
+            "clarinet"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "savoy-truffle",
+      "position": 3,
+      "side": "D",
+      "title": "Savoy Truffle",
+      "duration": null,
+      "writing": {
+        "category": "harrison",
+        "credit": "George Harrison",
+        "shares": [
+          {
+            "person": "george-harrison",
+            "primary": true,
+            "percent": null,
+            "basis": "'writer = George Harrison'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "Savoy Truffle",
+                "url": "https://en.wikipedia.org/wiki/Savoy_Truffle",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "A list of the chocolates in a box of Mackintosh’s Good News, written at Eric Clapton’s expense - he was ruining his teeth on them."
+      },
+      "recording": [
+        {
+          "date": "1968-10-03",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-10-05",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-10-11",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "The saxophones, deliberately distorted afterwards to Harrison’s annoyance.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-vocal",
+            "lead-guitar",
+            "organ"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "tambourine"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "chris-thomas",
+          "instruments": [
+            "electric-piano",
+            "organ"
+          ],
+          "role": "producer",
+          "note": "Also arranged the saxophones.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "art-ellefson",
+          "instruments": [
+            "tenor-saxophone"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "danny-moss",
+          "instruments": [
+            "tenor-saxophone"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "derek-collins",
+          "instruments": [
+            "tenor-saxophone"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ronnie-ross",
+          "instruments": [
+            "baritone-saxophone"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "bernard-george",
+          "instruments": [
+            "baritone-saxophone"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "harry-klein",
+          "instruments": [
+            "baritone-saxophone"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "cry-baby-cry",
+      "position": 4,
+      "side": "D",
+      "title": "Cry Baby Cry",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'Lennon began writing Cry Baby Cry in late 1967'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": "1967-11",
+          "end": null,
+          "precision": "month",
+          "circa": true,
+          "confidence": "reported",
+          "notes": "'Lennon began writing Cry Baby Cry in late 1967', from a television advertisement.",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        "notes": null
+      },
+      "recording": [
+        {
+          "date": "1968-07-16",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-07-18",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "lead-vocal",
+            "acoustic-guitar",
+            "piano",
+            "organ"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "paul-mccartney",
+          "instruments": [
+            "bass-guitar",
+            "piano"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "lead-guitar"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "drums",
+            "tambourine"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "harmonium"
+          ],
+          "role": "producer",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "revolution-9",
+      "position": 5,
+      "side": "D",
+      "title": "Revolution 9",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "Assembled largely by Lennon, with Ono and Harrison contributing tapes and voices.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Treated here as its own composition rather than a third Revolution master: it grew out of the Revolution 1 coda but shares no melody, lyric or structure with it."
+      },
+      "recording": [
+        {
+          "date": "1968-06-06",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "Built out of the six-minute coda of the Revolution 1 take, then extended with tape loops.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-06-20",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-06-25",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "mixing",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "john-lennon",
+          "instruments": [
+            "tape-loops",
+            "sound-effects",
+            "spoken-word"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-harrison",
+          "instruments": [
+            "spoken-word",
+            "sound-effects"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "yoko-ono",
+          "instruments": [
+            "spoken-word",
+            "tape-loops",
+            "sound-effects"
+          ],
+          "role": "guest",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "geoff-emerick",
+          "instruments": [
+            "spoken-word"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "At just over eight minutes, the longest thing the group released. McCartney does not appear."
+    },
+    {
+      "id": "good-night",
+      "position": 6,
+      "side": "D",
+      "title": "Good Night",
+      "duration": null,
+      "writing": {
+        "category": "lennon-mccartney",
+        "credit": "Lennon-McCartney",
+        "shares": [
+          {
+            "person": "john-lennon",
+            "primary": true,
+            "percent": null,
+            "basis": "'Lennon wrote Good Night as a lullaby for his son Julian'.",
+            "confidence": "reported",
+            "cite": [
+              {
+                "source": "wikipedia",
+                "locator": "The Beatles (album)",
+                "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+                "accessed": "2026-08-09"
+              }
+            ]
+          }
+        ],
+        "written": {
+          "start": null,
+          "end": null,
+          "precision": null,
+          "circa": true,
+          "confidence": "unknown",
+          "notes": "Composition date not established.",
+          "cite": []
+        },
+        "notes": "Written for Julian Lennon, and given to Starr to sing."
+      },
+      "recording": [
+        {
+          "date": "1968-06-28",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "basic track",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-07-02",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "remake",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": null,
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "date": "1968-07-22",
+          "precision": "day",
+          "studio": "emi-abbey-road",
+          "room": null,
+          "activity": "overdub",
+          "takes": null,
+          "producer": "george-martin",
+          "engineer": "norman-smith",
+          "confidence": "documented",
+          "notes": "The orchestra and choir.",
+          "cite": [
+            {
+              "source": "jpgr",
+              "locator": "PMC 7067/8 / PCS 7067/8",
+              "url": "https://jpgr.co.uk/pcs7067.html",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "personnel": [
+        {
+          "person": "ringo-starr",
+          "instruments": [
+            "lead-vocal"
+          ],
+          "confidence": "reported",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "george-martin",
+          "instruments": [
+            "sound-effects"
+          ],
+          "role": "producer",
+          "note": "Wrote and conducted the orchestral arrangement; no instrument played.",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        },
+        {
+          "person": "mike-sammes-singers",
+          "instruments": [
+            "backing-vocal"
+          ],
+          "role": "session",
+          "confidence": "documented",
+          "cite": [
+            {
+              "source": "wikipedia",
+              "locator": "The Beatles (album)",
+              "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+              "accessed": "2026-08-09"
+            }
+          ]
+        }
+      ],
+      "notes": "The only Beatle on it is Starr, singing. Lennon wrote it and kept his distance from it, thinking it too sentimental."
+    }
+  ]
+}
