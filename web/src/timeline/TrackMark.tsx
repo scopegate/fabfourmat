@@ -3,10 +3,12 @@ import { motion } from 'motion/react';
 
 import type { Row, RowGeometry, Writer } from './layout';
 
-// One drawn master. Three kinds of date, three marks: filled circle for writing, small dots
-// for sessions, open rings for releases. Dotted appears exactly twice and never ambiguously
-// - to the left of the first session it means "writing date unknown", to the right of the
-// first ring it means "same tape, issued again".
+// One drawn master. Three kinds of date, three marks: filled square for writing, small round
+// dots for sessions, open rings for releases. Three shapes rather than three sizes of circle,
+// so the writing date is told from a session at a glance and without counting pixels.
+// Dotted appears exactly twice and never ambiguously - to the left of the first session it
+// means "writing date unknown", to the right of the first ring it means "same tape, issued
+// again".
 //
 // A song with more than one writer stripes at 45 degrees in each of their colours, and its
 // dots are banded on the same diagonal. Two writers gives the diagonal split; three gives
@@ -23,7 +25,7 @@ export const paintFor = (writers: Writer[]) =>
 /** Paint servers cannot be used where a solid stroke is needed, so fall back to the first. */
 export const solidFor = (writers: Writer[]) => `var(--w-${writers[0]})`;
 
-/** A dot: solid for one writer, banded at 45 degrees for several. */
+/** A session dot: solid for one writer, banded at 45 degrees for several. */
 function Dot({ cx, r, writers }: { cx: number; r: number; writers: Writer[] }) {
   if (writers.length === 1) return <circle cx={cx} cy={0} r={r} fill={`var(--w-${writers[0]})`} />;
   const band = (r * 2) / writers.length;
@@ -32,6 +34,30 @@ function Dot({ cx, r, writers }: { cx: number; r: number; writers: Writer[] }) {
       <g transform="rotate(-45)">
         {writers.map((w, i) => (
           <rect key={w} x={-r + i * band} y={-r * 1.6} width={band} height={r * 3.2} fill={`var(--w-${w})`} />
+        ))}
+      </g>
+    </g>
+  );
+}
+
+/** Half the side of the writing square. A touch under the old 5.5 radius, because a square
+    of the same measure carries a third more ink and would outweigh the release ring. */
+const COMPOSITION = 5;
+
+/** The writing date: a square, so it is never mistaken for a session dot or release ring. */
+function Square({ cx, s, writers }: { cx: number; s: number; writers: Writer[] }) {
+  if (writers.length === 1)
+    return <rect x={cx - s} y={-s} width={s * 2} height={s * 2} fill={`var(--w-${writers[0]})`} />;
+  // Bands run perpendicular to the 45 degree axis, so they have to span the square's
+  // diagonal rather than its side. Plus a hair: at exactly the diagonal all four corners
+  // land on a band edge and antialiasing nicks them. The clip trims the excess.
+  const d = s * Math.SQRT2 + 1;
+  const band = (d * 2) / writers.length;
+  return (
+    <g transform={`translate(${cx} 0)`} clipPath="url(#tl-clip-square)">
+      <g transform="rotate(-45)">
+        {writers.map((w, i) => (
+          <rect key={w} x={-d + i * band} y={-d} width={band} height={d * 2} fill={`var(--w-${w})`} />
         ))}
       </g>
     </g>
@@ -56,7 +82,10 @@ function TrackMarkImpl({ row, geo, y, dimmed, suppressComposition, onHover, onSe
   const paint = paintFor(row.writers);
   const solid = solidFor(row.writers);
   const hitX = geo.x0 - 7;
-  const hitWidth = Math.max(20, geo.xLastRelease + 7 - hitX);
+  // 14 is the natural width of a mark written and released on the same day - both ends of
+  // the 7px overhang and nothing between. Padding it out further would have degenerate
+  // marks reach past their neighbour, since packing only clears 16px between the two.
+  const hitWidth = Math.max(14, geo.xLastRelease + 7 - hitX);
   const label = `${row.title}${row.masterLabel ? `, ${row.masterLabel}` : ''}`;
 
   return (
@@ -110,7 +139,7 @@ function TrackMarkImpl({ row, geo, y, dimmed, suppressComposition, onHover, onSe
             strokeLinejoin="round"
           />
         ) : (
-          <Dot cx={geo.x0} r={5.5} writers={row.writers} />
+          <Square cx={geo.x0} s={COMPOSITION} writers={row.writers} />
         )
       )}
 
@@ -157,4 +186,4 @@ function TrackMarkImpl({ row, geo, y, dimmed, suppressComposition, onHover, onSe
 }
 
 export const TrackMark = memo(TrackMarkImpl);
-export { LANE_HEIGHT };
+export { COMPOSITION, LANE_HEIGHT };

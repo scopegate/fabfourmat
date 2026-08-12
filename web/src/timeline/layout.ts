@@ -139,7 +139,12 @@ export function buildRows(catalogue: Catalogue): Row[] {
  */
 export const DOMAIN_FLOOR = Date.UTC(1962, 0, 1);
 
-/** The time window the rows actually occupy, padded so nothing sits on the edge. */
+/**
+ * The exact time window the rows occupy, deliberately unpadded. The clear space either side
+ * is a fixed pixel inset applied by the scale, so it stays the same width at every zoom -
+ * padding the *domain* instead made the gap before the 1962 tick grow with the plot, which
+ * is a lot of empty chart to scroll past at zoom 6.
+ */
 export function domainOf(rows: Row[]): [number, number] {
   const points: number[] = [];
   for (const row of rows) {
@@ -149,16 +154,16 @@ export function domainOf(rows: Row[]): [number, number] {
     for (const a of row.appearances) points.push(earliest(a.date)!);
   }
   if (points.length === 0) return [DOMAIN_FLOOR, Date.UTC(1970, 11, 31)];
-  const lo = Math.max(Math.min(...points), DOMAIN_FLOOR);
-  const hi = Math.max(...points);
-  const pad = Math.max((hi - lo) * 0.04, 30 * 86400000);
-  return [lo - pad, hi + pad];
+  return [Math.max(Math.min(...points), DOMAIN_FLOOR), Math.max(...points)];
 }
 
 export interface RowGeometry {
-  /** Composition dot, the pinned floor where the date predates it, or the first session. */
+  /** Composition mark, the pinned floor where the date predates it, or the first session. */
   x0: number;
-  /** Leftmost ink, including the dotted lead-in. Packing keys off this. */
+  /**
+   * Leftmost ink, including the dotted lead-in. Drawn extent only - packing deliberately
+   * ignores it, and it is not resolved until a lane has been chosen. See `packRows`.
+   */
   xLead: number;
   /** Ring on the release that first carried this master. */
   xFirstRelease: number;
@@ -172,22 +177,35 @@ export interface RowGeometry {
 }
 
 export interface PackOptions {
-  /** Pixels of clear space required between two marks sharing a lane. */
+  /**
+   * Pixels of clear space required between two marks sharing a lane. Sized so the hit
+   * rects, which overhang the mark by 7px each side, still cannot touch.
+   */
   gap?: number;
-  /** Length of the dotted lead-in drawn where no writing date is established. */
+  /** Longest dotted lead-in drawn where no writing date is established. */
   stub?: number;
+  /** Shortest lead-in still worth drawing, where the lane leaves less room than `stub`. */
+  minStub?: number;
 }
 
 /**
  * Places rows into lanes, packing left to right so unrelated tracks share horizontal space.
  * A song's masters are kept in adjacent lanes as one block, so they can share a single
- * composition dot with a short stem rather than a stem spanning the chart.
+ * composition mark with a short stem rather than a stem spanning the chart.
+ *
+ * Packing keys off `x0` - the composition mark, or the first session - and not off the
+ * dotted lead-in. The lead-in is a gesture, not a measurement: it says "written at some
+ * unknown earlier date" and its length carries nothing, so reserving lane space for it buys
+ * nothing and costs a great deal. Roughly half the catalogue has no established writing
+ * date, and at zoom 1 a 74px stub is ten months of phantom extent apiece: reserving it
+ * pushed the plot from 43 lanes to 72. Instead the stub is drawn into whatever room the
+ * lane happens to leave, which is why `xLead` is resolved here rather than above.
  */
 export function packRows(
   rows: Row[],
   x: (t: number) => number,
   floor: number,
-  { gap = 26, stub = 74 }: PackOptions = {}
+  { gap = 16, stub = 74, minStub = 12 }: PackOptions = {}
 ): { geometry: Map<string, RowGeometry>; laneCount: number } {
   const geometry = new Map<string, RowGeometry>();
 
@@ -203,7 +221,8 @@ export function packRows(
 
     geometry.set(row.key, {
       x0,
-      xLead: written !== null ? x0 : Math.max(0, x0 - stub),
+      // Provisional: a row with no writing date has its lead-in fitted to its lane below.
+      xLead: x0,
       xFirstRelease: rings[0] ?? x0,
       xLastRelease: rings[rings.length - 1] ?? x0,
       rings,
@@ -219,7 +238,7 @@ export function packRows(
     blocks.get(row.songId)!.push(row);
   }
 
-  const leadOf = (block: Row[]) => Math.min(...block.map((r) => geometry.get(r.key)!.xLead));
+  const leadOf = (block: Row[]) => Math.min(...block.map((r) => geometry.get(r.key)!.x0));
   const ordered = [...blocks.values()].sort((a, b) => leadOf(a) - leadOf(b));
 
   const laneEnds: number[] = [];
@@ -228,8 +247,16 @@ export function packRows(
     let base = 0;
     while (!block.every((_, i) => (laneEnds[base + i] ?? -Infinity) + gap < from)) base += 1;
     block.forEach((row, i) => {
-      geometry.get(row.key)!.row = base + i;
-      laneEnds[base + i] = geometry.get(row.key)!.xLastRelease;
+      const geo = geometry.get(row.key)!;
+      geo.row = base + i;
+      if (!row.writingStart) {
+        // Blocks arrive left to right, so whatever this lane already ends at is the mark
+        // immediately to the left. Fit the lead-in into the space before it.
+        const prev = laneEnds[base + i];
+        const room = prev === undefined ? geo.x0 : geo.x0 - prev - gap;
+        geo.xLead = Math.max(0, geo.x0 - Math.max(minStub, Math.min(stub, room)));
+      }
+      laneEnds[base + i] = geo.xLastRelease;
     });
   }
 

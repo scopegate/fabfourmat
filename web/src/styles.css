@@ -48,7 +48,8 @@ body {
 }
 
 main {
-  padding-top: 3.5rem;
+  /* No fixed chrome bar to clear any more; each view sets its own top padding. */
+  padding-top: 0;
 }
 
 .page {
@@ -59,32 +60,19 @@ main {
 
 /* -- chrome ------------------------------------------------------------------ */
 
-.chrome {
-  position: fixed;
-  inset: 0 0 auto;
-  z-index: 10;
-  display: flex;
-  align-items: baseline;
-  gap: 0.75rem;
-  padding: 0.75rem var(--gap);
-  padding-top: max(0.75rem, env(safe-area-inset-top));
-  background: color-mix(in srgb, var(--paper) 88%, transparent);
-  backdrop-filter: blur(8px);
-  border-bottom: 1px solid var(--rule);
-  will-change: transform;
-}
-
+/* The wordmark, now that no bar holds it: small and quiet, sitting in each view's own lede
+   where the page title used to be, and still the way back to the timeline from anywhere. */
 .wordmark {
+  display: inline-block;
   font-weight: 700;
-  letter-spacing: -0.02em;
-  color: inherit;
+  font-size: 0.8125rem;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  color: var(--ink);
   text-decoration: none;
 }
 
-.chrome-note {
-  font-size: 0.75rem;
-  color: var(--muted);
-}
+.wordmark:hover { text-decoration: underline; }
 
 .progress {
   position: fixed;

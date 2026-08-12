@@ -434,13 +434,14 @@
   <section class="col">
     <h2>The track mark</h2>
     <p>
-      One horizontal line per track. It starts at a <strong>large circle for the writing date</strong>,
-      passes through a <strong>small dot for every recording session</strong>, and ends at a
-      <strong>open ring on the release date</strong>. Three kinds of date, three marks, tellable
-      apart at a glance and without leaning on colour to do it.
+      One horizontal line per track. It starts at a <strong>filled square for the writing date</strong>,
+      passes through a <strong>small round dot for every recording session</strong>, and ends at
+      an <strong>open ring on the release date</strong>. Three kinds of date, three <em>shapes</em>
+      rather than three sizes of circle — tellable apart at a glance and without leaning on
+      colour to do it.
     </p>
     <p>
-      The writing circle is plotted at the <strong>earliest possible date</strong> the sources allow.
+      The writing square is plotted at the <strong>earliest possible date</strong> the sources allow.
       “Early 1962” is drawn on 1 January 1962, not in the middle of some invented range — the mark
       means “no earlier than here”, which is the only claim the data actually supports.
     </p>
@@ -504,7 +505,7 @@
 
   <div class="key col">
     <div class="key-row">
-      <svg width="40" height="16" aria-hidden="true"><circle cx="9" cy="8" r="5.5" fill="var(--w-paul)"></circle></svg>
+      <svg width="40" height="16" aria-hidden="true"><rect x="4" y="3" width="10" height="10" fill="var(--w-paul)"></rect></svg>
       <span>Writing date — earliest possible</span>
     </div>
     <div class="key-row">
@@ -542,12 +543,12 @@
             <rect width="3.5" height="7" fill="var(--w-john)"></rect>
             <rect x="3.5" width="3.5" height="7" fill="var(--w-paul)"></rect>
           </pattern>
-          <clipPath id="k-clip"><circle cx="49" cy="8" r="5.5"></circle></clipPath>
+          <clipPath id="k-clip"><rect x="44" y="3" width="10" height="10"></rect></clipPath>
         </defs>
         <line x1="2" y1="8" x2="40" y2="8" stroke="url(#k-stripe)" stroke-width="3"></line>
         <g clip-path="url(#k-clip)">
           <rect x="43" y="2" width="12" height="12" fill="var(--w-john)"></rect>
-          <path d="M 43 14 L 55 2 L 55 14 Z" fill="var(--w-paul)"></path>
+          <path d="M 44 3 L 54 3 L 54 13 Z" fill="var(--w-paul)"></path>
         </g>
       </svg>
       <span>John and Paul, jointly</span>
@@ -1066,11 +1067,16 @@
       stripe.appendChild(el("rect", { x: 2.5, width: 2.5, height: 5, fill: "var(--w-paul)" }));
       defs.appendChild(stripe);
 
-      for (const r of [3.5, 5.5]) {
+      for (const r of [3.5]) {
         const clip = el("clipPath", { id: `clip-dot-${r}` });
         clip.appendChild(el("circle", { cx: 0, cy: 0, r }));
         defs.appendChild(clip);
       }
+
+      const SQ = 5; // half the side of the writing square
+      const sqClip = el("clipPath", { id: "clip-square" });
+      sqClip.appendChild(el("rect", { x: -SQ, y: -SQ, width: SQ * 2, height: SQ * 2 }));
+      defs.appendChild(sqClip);
 
       // A dot for one writer, or split diagonally at 45 degrees for two.
       const dot = (cx, r, writer, col) => {
@@ -1078,6 +1084,16 @@
         const g = el("g", { transform: `translate(${cx} 0)`, "clip-path": `url(#clip-dot-${r})` });
         g.appendChild(el("rect", { x: -r, y: -r, width: r * 2, height: r * 2, fill: "var(--w-john)" }));
         g.appendChild(el("path", { d: `M ${-r} ${r} L ${r} ${-r} L ${r} ${r} Z`, fill: "var(--w-paul)" }));
+        return g;
+      };
+
+      // The writing date: a square, so it never reads as a session dot or a release ring.
+      const square = (cx, writer, col) => {
+        if (!WRITER[writer].split)
+          return el("rect", { x: cx - SQ, y: -SQ, width: SQ * 2, height: SQ * 2, fill: col });
+        const g = el("g", { transform: `translate(${cx} 0)`, "clip-path": "url(#clip-square)" });
+        g.appendChild(el("rect", { x: -SQ, y: -SQ, width: SQ * 2, height: SQ * 2, fill: "var(--w-john)" }));
+        g.appendChild(el("path", { d: `M ${-SQ} ${-SQ} L ${SQ} ${-SQ} L ${SQ} ${SQ} Z`, fill: "var(--w-paul)" }));
         return g;
       };
 
@@ -1153,7 +1169,7 @@
             "stroke-linecap": "round", "stroke-linejoin": "round",
           }));
         } else if (tr.ws && !shared.has(tr.s)) {
-          lane.appendChild(dot(g.x0, 5.5, tr.w, col));
+          lane.appendChild(square(g.x0, tr.w, col));
         }
 
         g.sessions.forEach((s) => lane.appendChild(dot(x(s), 3.5, tr.w, col)));
@@ -1237,7 +1253,7 @@
               fill: "none", stroke: col, "stroke-width": 2.5,
               "stroke-linecap": "round", "stroke-linejoin": "round",
             })
-          : dot(g.x0, 5.5, block[0].w, col));
+          : square(g.x0, block[0].w, col));
         forkLayer.appendChild(fork);
         forks.set(songId, { fork, stem, block });
       }

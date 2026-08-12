@@ -5,13 +5,18 @@ import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { artworkUrl, useCatalogue, useInstruments, usePeople, useStudios } from '../catalogue';
 import type { Release } from '../types';
 import { buildRows, DOMAIN_FLOOR, domainOf, packRows, yearTicks, type Row, type Writer } from './layout';
-import { LANE_HEIGHT, TrackMark, paintFor, stripeId } from './TrackMark';
+import { COMPOSITION, LANE_HEIGHT, TrackMark, paintFor, stripeId } from './TrackMark';
 
 const BASE_WIDTH = 960;
-const PAD_L = 34;
-const PAD_R = 40;
+// The clear space either side of the data, in pixels rather than in time: the domain is
+// unpadded (see `domainOf`) so these hold at every zoom. Sized to keep the earliest marks'
+// dotted lead-ins off the left edge and the last release ring off the right.
+const PAD_L = 66;
+const PAD_R = 72;
 const TOP_PAD = 30;
 const BOT_PAD = 18;
+
+const clamp = (v: number, lo: number, hi: number) => Math.min(Math.max(v, lo), hi);
 
 const WRITERS: { key: Writer; label: string }[] = [
   { key: 'john', label: 'John' },
@@ -31,9 +36,17 @@ export default function Timeline() {
   const [zoom, setZoom] = useState(1);
   const [showGaps, setShowGaps] = useState(false);
   const [selectedRelease, setSelectedRelease] = useState<string | null>(null);
+  // A release and a writer are two answers to the same question - "which tracks am I looking
+  // at" - so they are mutually exclusive rather than composable. Two live selections would
+  // need the bands to cross.
+  const [selectedWriter, setSelectedWriter] = useState<Writer | null>(null);
   const [openRow, setOpenRow] = useState<Row | null>(null);
   const [hover, setHover] = useState<{ label: string; x: number; y: number } | null>(null);
   const svgRef = useRef<SVGSVGElement>(null);
+  // The popover lives outside the scroller (see below), so it has to be told where the
+  // scroller has been scrolled to.
+  const scrollerRef = useRef<HTMLDivElement>(null);
+  const [scrollLeft, setScrollLeft] = useState(0);
 
   const rows = useMemo(() => buildRows(catalogue), [catalogue]);
   const domain = useMemo(() => domainOf(rows), [rows]);
@@ -63,8 +76,29 @@ export default function Timeline() {
     return new Map(mine.map((r, i) => [r.key, i]));
   }, [rows, selectedRelease]);
 
-  const height = TOP_PAD + laneCount * LANE_HEIGHT + BOT_PAD + 40;
+  // A writer's tracks gather at the top, earliest mark first, so the run reads as a career
+  // from the first row down. The bottom already belongs to the release band.
+  const bunched = useMemo(() => {
+    if (!selectedWriter) return new Map<string, number>();
+    const mine = rows
+      .filter((r) => r.writers.includes(selectedWriter))
+      .sort((a, b) => {
+        const d = geometry.get(a.key)!.x0 - geometry.get(b.key)!.x0;
+        return d !== 0 ? d : a.title.localeCompare(b.title);
+      });
+    return new Map(mine.map((r, i) => [r.key, i]));
+  }, [rows, geometry, selectedWriter]);
+
+  const isDimmed = (row: Row) =>
+    (selectedRelease !== null && !row.appearances.some((a) => a.releaseId === selectedRelease)) ||
+    (selectedWriter !== null && !row.writers.includes(selectedWriter));
+
+  // John and Paul carry 91 masters each, well past the 43 packed lanes, so the plot has to
+  // grow to hold a bunched writer rather than running them off the bottom.
+  const height = TOP_PAD + Math.max(laneCount, bunched.size) * LANE_HEIGHT + BOT_PAD + 40;
   const yFor = (row: Row) => {
+    const lift = bunched.get(row.key);
+    if (lift !== undefined) return TOP_PAD + lift * LANE_HEIGHT;
     const drop = dropped.get(row.key);
     if (drop === undefined) return TOP_PAD + geometry.get(row.key)!.row * LANE_HEIGHT;
     return height - BOT_PAD - 8 - (dropped.size - 1 - drop) * LANE_HEIGHT;
@@ -88,6 +122,51 @@ export default function Timeline() {
 
   const clearSelection = () => {
     setSelectedRelease(null);
+    setSelectedWriter(null);
+    setOpenRow(null);
+  };
+
+  /**
+   * Scroll the plot to the release just picked. Its tracks drop to the bottom band, which is
+   * no use at all if they sit off the side of a zoomed plot.
+   *
+   * Centres the release's own span - earliest session through to its ring - rather than the
+   * full extent of its marks. Composition dates reach back years (When I'm Sixty-Four is
+   * pinned to the 1962 floor on a 1967 album) and would drag the midpoint well off the
+   * cluster you clicked for.
+   */
+  const centreOnRelease = (releaseId: string) => {
+    const el = scrollerRef.current;
+    if (!el) return;
+    const overflow = el.scrollWidth - el.clientWidth;
+    if (overflow <= 0) return; // Nothing to scroll: the whole span is already on screen.
+
+    let lo = Infinity;
+    let hi = -Infinity;
+    for (const row of rows) {
+      if (!row.appearances.some((a) => a.releaseId === releaseId)) continue;
+      const geo = geometry.get(row.key)!;
+      lo = Math.min(lo, geo.sessions[0] ?? geo.x0);
+      hi = Math.max(hi, geo.xLastRelease);
+    }
+    if (lo > hi) return;
+
+    // Centre the span where it fits. Where it doesn't - the Let It Be single runs from a May
+    // 1967 session to a March 1970 release, two and a half years of chart - centring buries
+    // both ends off-screen, so anchor the release end instead: the ring is what ties the
+    // sleeve you clicked to the axis, and the history reads backwards from it.
+    // The SVG renders one user unit to the pixel, so geometry is already scroll coordinates.
+    const left =
+      hi - lo <= el.clientWidth
+        ? (lo + hi) / 2 - el.clientWidth / 2
+        : hi + 24 - el.clientWidth;
+
+    el.scrollTo({ left: clamp(left, 0, overflow), behavior: reduceMotion ? 'auto' : 'smooth' });
+  };
+
+  const onSelectWriter = (writer: Writer) => {
+    setSelectedWriter((current) => (current === writer ? null : writer));
+    setSelectedRelease(null);
     setOpenRow(null);
   };
 
@@ -96,6 +175,7 @@ export default function Timeline() {
     if (selectedRelease && !row.appearances.some((a) => a.releaseId === selectedRelease)) {
       setSelectedRelease(null);
     }
+    if (selectedWriter && !row.writers.includes(selectedWriter)) setSelectedWriter(null);
     setOpenRow(row);
   };
 
@@ -103,10 +183,12 @@ export default function Timeline() {
     <div className="tl">
       <header className="tl-head">
         <div>
-          <h1>The Beatles, written to released</h1>
+          {/* The chart is the headline. A display-size title on top of it only pushed the
+              first row of marks below the fold. */}
+          <h1 className="wordmark">fabfourmat</h1>
           <p className="tl-sub">
             {catalogue.totals.songs} songs, {catalogue.totals.covers} covers, {catalogue.totals.releases}{' '}
-            releases. <Link to="/releases">Browse as a list</Link>
+            releases, 1962–1970. <Link to="/releases">Browse as a list</Link>
           </p>
         </div>
 
@@ -133,11 +215,20 @@ export default function Timeline() {
           </label>
         </div>
 
+        {/* The legend is also the writer filter: the swatch already means "these marks", so
+            clicking it selecting them is the reading you would guess at. */}
         <ul className="tl-legend">
           {WRITERS.map((w) => (
             <li key={w.key}>
-              <i className="tl-swatch" style={{ background: `var(--w-${w.key})` }} />
-              {w.label}
+              <button
+                type="button"
+                className="tl-writer"
+                aria-pressed={selectedWriter === w.key}
+                onClick={() => onSelectWriter(w.key)}
+              >
+                <i className="tl-swatch" style={{ background: `var(--w-${w.key})` }} />
+                {w.label}
+              </button>
             </li>
           ))}
         </ul>
@@ -145,7 +236,15 @@ export default function Timeline() {
 
       <div className="tl-stage">
         <div className="tl-plot-wrap">
-          <div className="tl-scroller">
+          <div
+            className="tl-scroller"
+            ref={scrollerRef}
+            onScroll={(e) => {
+              // Only while a popover is up: otherwise every wheel tick re-renders the plot
+              // to move something that isn't on screen.
+              if (hover) setScrollLeft(e.currentTarget.scrollLeft);
+            }}
+          >
             <svg
               ref={svgRef}
               className="tl-plot"
@@ -175,11 +274,21 @@ export default function Timeline() {
                     ))}
                   </pattern>
                 ))}
-                {[3.5, 5.5].map((r) => (
+                {/* Clips for the banded multi-writer marks: a disc for the session dots,
+                    a square for the writing mark. */}
+                {[3.5].map((r) => (
                   <clipPath key={r} id={`tl-clip-${r}`}>
                     <circle cx={0} cy={0} r={r} />
                   </clipPath>
                 ))}
+                <clipPath id="tl-clip-square">
+                  <rect
+                    x={-COMPOSITION}
+                    y={-COMPOSITION}
+                    width={COMPOSITION * 2}
+                    height={COMPOSITION * 2}
+                  />
+                </clipPath>
                 {WRITERS.map((w) => (
                   <linearGradient key={w.key} id={`tl-fade-${w.key}`}>
                     <stop offset="0" stopColor={`var(--w-${w.key})`} stopOpacity={0} />
@@ -201,9 +310,7 @@ export default function Timeline() {
               {[...new Set(rows.filter((r) => r.multiMaster && r.writingStart).map((r) => r.songId))].map(
                 (songId) => {
                   const block = rows.filter((r) => r.songId === songId);
-                  const chosen = selectedRelease
-                    ? block.filter((r) => r.appearances.some((a) => a.releaseId === selectedRelease))
-                    : block;
+                  const chosen = block.filter((r) => !isDimmed(r));
                   const use = chosen.length ? chosen : block;
                   const ys = use.map(yFor);
                   const top = Math.min(...ys);
@@ -221,9 +328,7 @@ export default function Timeline() {
                       initial={false}
                       animate={{ y: top }}
                       transition={reduceMotion ? { duration: 0 } : { type: 'spring', stiffness: 260, damping: 32 }}
-                      data-dim={
-                        (selectedRelease !== null && chosen.length === 0) || undefined
-                      }
+                      data-dim={(chosen.length === 0 && block.some(isDimmed)) || undefined}
                     />
                   );
                 }
@@ -235,13 +340,11 @@ export default function Timeline() {
                   row={row}
                   geo={geometry.get(row.key)!}
                   y={yFor(row)}
-                  dimmed={
-                    selectedRelease !== null &&
-                    !row.appearances.some((a) => a.releaseId === selectedRelease)
-                  }
+                  dimmed={isDimmed(row)}
                   suppressComposition={row.multiMaster && compositionOwner.get(row.songId) !== row.key}
                   reduceMotion={reduceMotion}
-                  onHover={(r, geo, y) =>
+                  onHover={(r, geo, y) => {
+                    if (r) setScrollLeft(scrollerRef.current?.scrollLeft ?? 0);
                     setHover(
                       r
                         ? {
@@ -250,30 +353,44 @@ export default function Timeline() {
                             y,
                           }
                         : null
-                    )
-                  }
+                    );
+                  }}
                   onSelect={onSelectRow}
                 />
               ))}
             </svg>
-
-            {hover && (
-              <span
-                className="tl-pop"
-                style={{ left: `${hover.x}px`, top: `${hover.y}px` }}
-                role="status"
-              >
-                {hover.label}
-              </span>
-            )}
           </div>
+
+          {/* Outside the scroller on purpose. `overflow-x: auto` computes overflow-y to
+              `auto` as well, so a popover in there is clipped at the top edge - and the top
+              lane is exactly where it wants to sit. Out here it can overflow the plot, at
+              the cost of converting from scrolled to viewport coordinates. */}
+          {hover && (
+            <span
+              className="tl-pop"
+              style={{
+                left: `${clamp(
+                  hover.x - scrollLeft,
+                  12,
+                  (scrollerRef.current?.clientWidth ?? Infinity) - 12
+                )}px`,
+                top: `${hover.y}px`,
+              }}
+              role="status"
+            >
+              {hover.label}
+            </span>
+          )}
 
           <Rail
             releases={catalogue.releases}
             selected={selectedRelease}
             onSelect={(id) => {
-              setSelectedRelease((current) => (current === id ? null : id));
+              const next = selectedRelease === id ? null : id;
+              setSelectedRelease(next);
+              setSelectedWriter(null);
               setOpenRow(null);
+              if (next) centreOnRelease(next);
             }}
           />
         </div>

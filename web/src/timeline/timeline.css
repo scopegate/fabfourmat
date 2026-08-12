@@ -92,15 +92,41 @@
   color: var(--muted);
 }
 
-.tl-legend li { display: inline-flex; align-items: center; gap: 0.35rem; }
+.tl-legend li { display: inline-flex; }
+
+/* The legend doubles as the writer filter, so each entry is a real button. */
+.tl-writer {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0.15rem 0.4rem;
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.tl-writer:hover { background: color-mix(in srgb, var(--ink) 7%, transparent); }
+
+.tl-writer[aria-pressed='true'] {
+  color: var(--ink);
+  font-weight: 600;
+  background: color-mix(in srgb, var(--ink) 10%, transparent);
+}
+
 .tl-swatch { width: 10px; height: 10px; border-radius: 50%; }
+.tl-writer[aria-pressed='true'] .tl-swatch { box-shadow: 0 0 0 2px var(--tl-surface), 0 0 0 3px currentColor; }
 
 .tl { overflow-x: hidden; }
 .tl-stage { display: flex; align-items: flex-start; gap: 1rem; }
-.tl-plot-wrap { flex: 1 1 auto; min-width: 0; max-width: 100%; }
+/* Positions the hover popover, which sits out here rather than in the scroller so it is
+   free to overflow the top of the plot. */
+.tl-plot-wrap { position: relative; flex: 1 1 auto; min-width: 0; max-width: 100%; }
 
 .tl-scroller {
-  position: relative;
   /* The plot scrolls inside this box. Without the width cap the wide SVG pushes the page
      itself sideways, which is the one thing a scroll container exists to prevent. */
   max-width: 100%;
@@ -158,12 +184,20 @@
 
 /* -- rail: detached from the axis, evenly spaced, artwork-led ------------------ */
 
+/* One row that scrolls sideways rather than wrapping. Thirty-six sleeves wrapped into four
+   rows of artwork, which pushed the plot up the page and read as the main event; kept on one
+   line the rail stays a strip you skim. No `justify-content` - the sleeves always overflow,
+   and centring overflowing flex content puts the first one out of reach off the left edge. */
 .tl-rail {
   display: flex;
-  justify-content: space-evenly;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 1rem;
-  padding: 1.5rem 0 0;
+  padding: 1.5rem 0 0.5rem;
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x pan-y;
+  scroll-snap-type: x proximity;
 }
 
 .tl-sleeve {
@@ -171,7 +205,10 @@
   flex-direction: column;
   align-items: center;
   gap: 0.5rem;
+  /* Fixed basis: in a nowrap row the sleeves would otherwise squash to fit. */
+  flex: 0 0 120px;
   width: 120px;
+  scroll-snap-align: center;
   background: none;
   border: 0;
   padding: 0;
@@ -294,5 +331,6 @@
   .tl-stage { flex-direction: column; }
   .tl-panel { flex: 1 1 auto; width: 100%; max-height: none; }
   .tl-art, .tl-sleeve { width: 96px; }
+  .tl-sleeve { flex-basis: 96px; }
   .tl-art { height: 96px; }
 }

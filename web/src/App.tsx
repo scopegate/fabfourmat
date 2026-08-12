@@ -1,28 +1,16 @@
-import { Link, Outlet, useLocation } from 'react-router-dom';
+import { Outlet, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'motion/react';
 
 import { CatalogueProvider } from './catalogue';
-import { usePageProgress, useScrollDirection } from './hooks/scroll';
+import { usePageProgress } from './hooks/scroll';
 
-function Chrome() {
+// No site header: the plot is the page, and a fixed bar across the top of it was a band of
+// chrome competing with the chart for the first thing you look at. Each view carries the
+// wordmark in its own lede instead. The scroll progress line stays - it is a hairline, and
+// it is the only thing telling you how much chart is left.
+function Progress() {
   const progress = usePageProgress();
-  const direction = useScrollDirection();
-
-  return (
-    <>
-      <motion.header
-        className="chrome"
-        animate={{ y: direction === 'down' ? '-100%' : '0%' }}
-        transition={{ type: 'spring', stiffness: 320, damping: 34 }}
-      >
-        <Link to="/" className="wordmark">
-          fabfourmat
-        </Link>
-        <span className="chrome-note">1962–1970 · written, recorded, released</span>
-      </motion.header>
-      <motion.div className="progress" style={{ scaleX: progress }} aria-hidden />
-    </>
-  );
+  return <motion.div className="progress" style={{ scaleX: progress }} aria-hidden />;
 }
 
 export default function App() {
@@ -30,7 +18,7 @@ export default function App() {
 
   return (
     <CatalogueProvider>
-      <Chrome />
+      <Progress />
       <main>
         {/* Route transitions. mode="wait" keeps the two views from overlapping while
             we have no design; a crossfade or shared-element handoff can replace it. */}

@@ -14,6 +14,11 @@ export default function Chronology() {
   return (
     <div className="page">
       <section className="lede">
+        {/* Carries the wordmark now that there is no chrome bar - otherwise this view has
+            no way back to the timeline. */}
+        <Link to="/" className="wordmark">
+          fabfourmat
+        </Link>
         <h1>The Beatles, release by release</h1>
         <p>
           {totals.releases} releases, {totals.songs} songs, {totals.covers} of them covers.{' '}

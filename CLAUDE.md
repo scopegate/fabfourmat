@@ -376,10 +376,11 @@ view — the primary visualisation. Open it in a browser: it carries a working w
 built from the real entered data, not a picture of one. Settled there and binding on
 implementation:
 
-- **The track mark.** A line per track: filled circle at the writing date, small dots at
-  every recording session, open ring on the release date. Three kinds of date, three marks,
-  distinguishable without colour. Where a song appears on several releases the ring sits on
-  the first.
+- **The track mark.** A line per track: filled **square** at the writing date, small round
+  dots at every recording session, open ring on the release date. Three kinds of date, three
+  marks, distinguishable without colour — three *shapes* rather than three sizes of circle,
+  so writing is told from a session at a glance. Where a song appears on several releases
+  the ring sits on the first.
 - **A song with more than one writer stripes at 45°** in each of their colours, with its
   dots banded on the same diagonal. Two writers gives the red/blue diagonal split; three
   gives three bands. Not a gradient: a blend goes muddy at a 2.5px stroke. Not grey: grey
@@ -392,14 +393,14 @@ implementation:
   the chart can show the credit while the counts follow the evidence.
 - **Writing dates plot at the earliest possible day.** "Early 1962" is 1 January 1962. The
   mark means "no earlier than here", which is the only claim the data supports.
-- **No writing date → no terminal circle.** A dotted line fades in from the left and the
-  sessions stay small dots. The large circle means "end of a span that began somewhere
-  known"; a song without a writing date has not earned one. This is most covers.
+- **No writing date → no terminal square.** A dotted line fades in from the left and the
+  sessions stay small dots. The square means "end of a span that began somewhere known"; a
+  song without a writing date has not earned one. This is most covers.
 - **The axis floors at 1 January 1962.** A handful of songs were written years before the
   group existed — *When I'm Sixty-Four* in 1956, *I'll Follow the Sun* around 1958, *What
   Goes On* in 1959, *Hold Me Tight* in 1961 — and letting them set the scale squeezes the
   decade everything else happened in into the right-hand half. Those four are **pinned to
-  the floor and marked with a right-pointing chevron** instead of a composition dot: the
+  the floor and marked with a right-pointing chevron** instead of a composition square: the
   mark says "starts here or earlier, and runs this way".
 - **Writer is colour**: John red, Paul blue, George green, Ringo yellow, covers grey. This
   is a deliberate choice made against the measured advice — see the brief's colour section
@@ -407,9 +408,9 @@ implementation:
   present and hover and panel both name the writer.
 - **A row is a master, not a song.** *Love Me Do*'s two takes are two rows sharing one
   writing date. Selecting a release lights the master that release actually carries. A
-  song's masters pack into adjacent lanes and share **one** composition dot, forked down
+  song's masters pack into adjacent lanes and share **one** composition square, forked down
   into each lane — the song was written once however many times it was recorded. Selecting
-  a release moves that dot to the master being shown.
+  a release moves that square to the master being shown.
 - **Solid to the first release, dotted onward to a reissue.** The solid line runs from the
   first session to the ring on the release that first carried this master. Where the *same
   master* comes out again later — a single's A-side turning up on an album, or the reverse —
@@ -421,16 +422,41 @@ implementation:
   dots to the left of the first session are unknown writing, dots to the right of the first
   ring are a reissue.
 - **The hit area is the mark, not the row, and not the lead-in.** It runs from the
-  composition dot (or first session) to the last ring. The dotted stub is a statement about
-  what we don't know, not something to aim at.
+  composition square (or first session) to the last ring. The dotted stub is a statement
+  about what we don't know, not something to aim at.
 - **Reaching outside a selection drops it.** Clicking a track not on the selected release
   clears the release and opens that track; clicking empty background clears it too.
 - **The hit area is the track's own horizontal extent**, lead-in included, not the width of
   its row — rows are shared, so a full-width target picks up the neighbour.
 - **Lanes pack greedily**; vertical position means nothing and carries no labels. Within a
   release, tracks are ordered by running order.
-- **Artwork rail is detached from the axis** — evenly spaced 120px sleeves captioned with
-  the release name. Selecting one dims the rest and drops its tracks to the bottom.
+- **Packing ignores the dotted lead-in**, and clears 16px between marks sharing a lane. The
+  lead-in is a gesture, not a measurement — its length carries nothing — so it is drawn into
+  whatever room the lane happens to leave rather than reserving space. Reserving it in full
+  cost 29 of 72 lanes at zoom 1, for pixels that mean nothing; the plot now floors at 43,
+  which is the real maximum overlap of the catalogue.
+- **Artwork rail is detached from the axis** — 120px sleeves captioned with the release
+  name, in one row that **scrolls sideways**. Thirty-six sleeves wrapped into four rows of
+  artwork that pushed the plot up the page and read as the main event; on one line the rail
+  stays a strip you skim. Selecting one dims the rest and drops its tracks to the bottom.
+- **Selecting a release scrolls the plot to it.** Dropping its tracks to the bottom band is
+  no use if they sit off the side of a zoomed plot. Centres the release's own span — earliest
+  session through to its ring — rather than the full extent of its marks, because composition
+  dates reach back years (*When I'm Sixty-Four* is pinned to the 1962 floor on a 1967 album)
+  and would drag the midpoint off the cluster you clicked for. Where that span is wider than
+  the viewport — the *Let It Be* single runs from a May 1967 session to a March 1970 release —
+  centring buries both ends, so the release end is anchored instead and the history reads
+  backwards from the ring.
+- **The legend is also the writer filter.** The swatch already means "these marks", so
+  clicking it selects them: the rest dim and that writer's tracks gather **at the top**,
+  earliest mark first, so the run reads as a career from the first row down. Top rather than
+  bottom because the release band already owns the bottom. A release and a writer are two
+  answers to the same question, so they are mutually exclusive — picking one clears the
+  other — and the plot grows to hold the bunch where it is taller than the packed lanes
+  (John and Paul carry 91 masters each against 43 lanes).
+- **The clear space either side of the axis is fixed pixels, not padded time.** Padding the
+  domain made the gap before the 1962 tick scale with zoom, so at zoom 6 there was most of a
+  screen of empty chart before the first mark.
 - **A song on two releases is one line.** Selecting either release lights it, using that
   release's running-order position.
 
